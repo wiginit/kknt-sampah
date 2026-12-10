@@ -10,6 +10,19 @@
 
 ## History
 
+### #6 · 2026-12-10 · add reference.md and rewrite notes.md as guide-book meta-guide
+
+- Added `notes/reference.md` (reference list of books/guides) and rewrote `notes/notes.md` as a meta-guide for creating a waste-processing guide book.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/informasi-metode.md` — 1,898 words (+226)
+- `projects/tuntas-sampah-main/notes/notes.md` — 523 words (+513)
+- `projects/tuntas-sampah-main/notes/reference.md` — 600 words (+600)
+
+_5,373 words total (+1,339)_
+
+---
+
 ### #5 · 2026-12-10 · add informasi-metode.md with detailed method info
 
 - Added `informasi-metode.md` with detailed internet-sourced info for all waste processing methods mentioned.

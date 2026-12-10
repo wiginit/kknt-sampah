@@ -111,14 +111,14 @@ Karena aplikasi pencatatan tonase harian (WMS) sudah disediakan dinas, mahasiswa
 | **1\. Bata Terawang (Rumah Daun)** | Dinding bata disusun berongga untuk sirkulasi udara (aerob). Daun kering sapuan petugas Gober dimasukkan dan disiram larutan aktivator hingga terurai menjadi kompos media tanam kebun Buruan Sae. |
 | **2\. Rumah Kompos & Drum Komposter** | Bahan organik dicacah ukuran **3–4 cm**, disusun berlapis (unsur cokelat/karbon di dasar, unsur hijau/nitrogen di tengah, ditutup unsur cokelat/tanah), lalu disemprot larutan **EM4 \+ molase** yang telah diaktifkan minimal **1x24 jam**. Jika berbau/asam/berbelatung, ditaburi **kapur dolomit** dan diaduk. |
 | **3\. Komposter Buis Beton** | Penggalian tanah dan pemasangan buis beton tanam dengan target **3 lubang komposter per RW** sebagai fasilitas pengomposan komunal lingkungan. |
-| **4\. Biokonversi Maggot (BSF)** | Sampah organik dapur (SOD) yang dikumpulkan dan ditimbang petugas Gaslah dikirim ke Rumah Maggot (termasuk unit plasma RW 01 dan RW 02\) untuk pakan larva BSF. Hasil panen maggot menjadi pakan ternak/ikan, sedangkan sisa kotorannya (**kasgot**) menjadi pupuk. |
+| **4\. Biokonversi Maggot (BSF)** | Sampah Organik Dapur (SOD) yang dikumpulkan dan ditimbang petugas Gaslah dikirim ke Rumah Maggot (termasuk unit plasma RW 01 dan RW 02\) untuk pakan larva BSF. Hasil panen maggot menjadi pakan ternak/ikan, sedangkan sisa kotorannya (**kasgot**) menjadi pupuk. |
 | **5\. Fermentasi Pakan Ternak (Silase)** | Sayuran sisa dicacah menggunakan mesin *chopper* berpisau baja, dicampur dengan **dedak** dan **maggot**, lalu difermentasi menggunakan **EM4 peternakan** dan **molase (sari tebu)**. |
 
 B. Metode Pengolahan Mandiri oleh Warga (Skala Rumah Tangga)
 
 | Metode Pengolahan | Tahapan dan Proses Teknis |
 | :---- | :---- |
-| **1. Pemilahan SOD di Sumber** | Memisahkan sampah organik dapur dari anorganik/residu sejak di rumah untuk diambil petugas Gaslah. |
+| **1. Pemilahan SOD di Sumber** | Memisahkan Sampah Organik Dapur dari anorganik/residu sejak di rumah untuk diambil petugas Gaslah. |
 | **2. Kang Empos (Ember / Karung Pengomposan)** | Mengomposkan sisa dapur di dalam ember atau karung dengan teknik pelapisan unsur cokelat dan unsur hijau. |
 | **3. Ember Tumpuk** | Menggunakan dua ember bertingkat (dasar ember atas dilubangi); sampah buah/sayur di ember atas menghasilkan pupuk cair (**air lindi**) di ember bawah dan kompos padat di ember atas. |
 | **4. Loseda (Lodong Sesa Dapur)** | Menanam pipa paralon berlubang secara vertikal di halaman rumah (kapasitas **±3 kg**) untuk menampung dan mengomposkan sisa dapur dengan bantuan aktivator. |
