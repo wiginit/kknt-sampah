@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "checkpoints": [
+    {
+      "id": 1,
+      "date": "2026-12-10",
+      "label": "start my writing repo",
+      "notes": "",
+      "totalWords": 0,
+      "wordDelta": 0,
+      "files": {}
+    }
+  ]
+}
