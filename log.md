@@ -10,6 +10,19 @@
 
 ## History
 
+### #11 · 2026-12-10 · add cost column and user-friendly principle
+
+- Tambah kolom biaya alat/bahan/pemeliharaan pada tabel perbandingan di informasi-metode.md; tambah prinsip langkah ramah pengguna & minim istilah asing di notes.md dan guide-book.md.
+
+**Files**
+- `projects/tuntas-sampah-main/drafts/guide-book.md` — 1,383 words (+16)
+- `projects/tuntas-sampah-main/notes/informasi-metode.md` — 2,305 words (+47)
+- `projects/tuntas-sampah-main/notes/notes.md` — 292 words (+16)
+
+_7,144 words total (+79)_
+
+---
+
 ### #10 · 2026-12-10 · adjust guide-book terms and add timeline
 
 - Ubah checklist menjadi catatan kunci, tambah timeline pengolahan, ganti troubleshooting menjadi kemungkinan masalah di guide-book.md; sesuaikan istilah di notes.md.

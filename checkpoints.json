@@ -367,6 +367,52 @@
           "delta": 0
         }
       }
+    },
+    {
+      "id": 11,
+      "date": "2026-12-10",
+      "label": "add cost column and user-friendly principle",
+      "notes": "- Tambah kolom biaya alat/bahan/pemeliharaan pada tabel perbandingan di informasi-metode.md; tambah prinsip langkah ramah pengguna & minim istilah asing di notes.md dan guide-book.md.",
+      "totalWords": 7144,
+      "wordDelta": 79,
+      "files": {
+        "projects/tuntas-sampah-main/drafts/guide-book.md": {
+          "words": 1383,
+          "delta": 16
+        },
+        "projects/tuntas-sampah-main/drafts/main.md": {
+          "words": 6,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/informasi-metode.md": {
+          "words": 2305,
+          "delta": 47
+        },
+        "projects/tuntas-sampah-main/notes/notes.md": {
+          "words": 292,
+          "delta": 16
+        },
+        "projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md": {
+          "words": 0,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/rangkuman-info.md": {
+          "words": 2308,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/reference.md": {
+          "words": 600,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/outline.md": {
+          "words": 140,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/README.md": {
+          "words": 110,
+          "delta": 0
+        }
+      }
     }
   ]
 }

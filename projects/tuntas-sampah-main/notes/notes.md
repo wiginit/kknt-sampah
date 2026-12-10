@@ -13,6 +13,7 @@ Menyusun buku panduan pengolahan sampah yang:
 - detail dan konsisten.
 
 **Prinsip:** less teori, more praktek; visual gambaran (diagram & slot foto) untuk memudahkan pemahaman.
+**Prinsip tambahan:** langkah ramah pengguna (mudah diikuti), minim istilah asing yang tidak diketahui; gunakan bahasa sederhana.
 
 ---
 

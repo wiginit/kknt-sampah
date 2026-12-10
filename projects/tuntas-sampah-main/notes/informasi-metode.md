@@ -24,17 +24,17 @@ flowchart TD
 
 ## Perbandingan Singkat Metode
 
-| Metode | Skala | Waktu Panen | Produk Utama | Kapasitas |
-| :---- | :---- | :---- | :---- | :---- |
-| Bata Terawang | RW/Petugas | 5 minggu – 3 bulan | Kompos | ratusan kg/hari |
-| Rumah Kompos & Drum Komposter | RW/Rumah tangga | 4–8 minggu | Kompos (+POC) | drum 120 L |
-| Komposter Buis Beton | RW/Komunal | 1–3 bulan | Kompos | 5–10 kg/titik/hari |
-| Biokonversi Maggot (BSF) | RW/Rumah tangga | 7–14 hari | Maggot + Kasgot | 60–70% reduksi |
-| Silase | Peternakan/RW | 7–21 hari | Pakan ternak | drum/karung |
-| Pemilahan SOD | Rumah tangga | — | Bahan baku | — |
-| Kang Empos | Rumah tangga | ±1 bulan | Kompos | ember |
-| Ember Tumpuk | Rumah tangga | ±4 minggu | Kompos + POC | 2 ember 20 L |
-| Loseda | Rumah tangga | 1–3 bulan | Kompos | ±3 kg/pipa |
+| Metode | Skala | Waktu Panen | Produk Utama | Kapasitas | Biaya Alat/Bahan/Pemeliharaan |
+| :---- | :---- | :---- | :---- | :---- | :---- |
+| Bata Terawang | RW/Petugas | 5 minggu – 3 bulan | Kompos | ratusan kg/hari | Sedang–Tinggi (bata, seng, bioaktivator) |
+| Rumah Kompos & Drum Komposter | RW/Rumah tangga | 4–8 minggu | Kompos (+POC) | drum 120 L | Sedang (drum, bor, kran, EM4, molase) |
+| Komposter Buis Beton | RW/Komunal | 1–3 bulan | Kompos | 5–10 kg/titik/hari | Sedang–Tinggi (buis beton, gali, tutup) |
+| Biokonversi Maggot (BSF) | RW/Rumah tangga | 7–14 hari | Maggot + Kasgot | 60–70% reduksi | Sedang (wadah, seng, pakan, saringan) |
+| Silase | Peternakan/RW | 7–21 hari | Pakan ternak | drum/karung | Sedang (chopper, drum, terpal, EM4, molase) |
+| Pemilahan SOD | Rumah tangga | — | Bahan baku | — | Rendah (wadah berlabel) |
+| Kang Empos | Rumah tangga | ±1 bulan | Kompos | ember | Rendah (ember bekas, karung, gabah) |
+| Ember Tumpuk | Rumah tangga | ±4 minggu | Kompos + POC | 2 ember 20 L | Rendah–Sedang (2 ember, bor, kran) |
+| Loseda | Rumah tangga | 1–3 bulan | Kompos | ±3 kg/pipa | Rendah–Sedang (pipa PVC, bor, tutup) |
 
 ---
 

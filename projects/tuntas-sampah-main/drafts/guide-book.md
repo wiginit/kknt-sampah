@@ -5,6 +5,7 @@
 **Catatan:** Foto/gambar dokumentasi lapangan disediakan oleh pengguna (slot gambar ditandai `![...]`). Jangan menghasilkan gambar otomatis.
 
 **Prinsip:** less teori, more praktek; visual gambaran (diagram + slot foto) untuk memudahkan pemahaman.
+**Prinsip tambahan:** langkah ramah pengguna (mudah diikuti), minim istilah asing yang tidak diketahui; gunakan bahasa sederhana.
 
 **Uji coba draft:** cek setiap langkah bisa dipraktekan, Mermaid terbaca, checklist lengkap, troubleshooting sesuai kendala lapangan.
 
