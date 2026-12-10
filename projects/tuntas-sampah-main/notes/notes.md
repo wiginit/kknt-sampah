@@ -12,6 +12,8 @@ Menyusun buku panduan pengolahan sampah yang:
 - banyak visualisasi (diagram + slot foto),
 - detail dan konsisten.
 
+**Prinsip:** less teori, more praktek; visual gambaran (diagram & slot foto) untuk memudahkan pemahaman.
+
 ---
 
 ## 1. Alur Pembuatan (Visual)
@@ -38,7 +40,7 @@ flowchart TD
 ### b) Kumpulkan data & referensi
 - Sumber data: `notes/informasi-metode.md` (detail metode).
 - Sumber rujukan: `notes/reference.md` (buku/panduan).
-- Rangkum per metode: deskripsi, bahan, tahapan, keunggulan, troubleshooting.
+- Rangkum per metode: deskripsi, bahan, tahapan, keunggulan, kemungkinan masalah.
 
 ### c) Susun struktur bab
 Gunakan struktur berikut (visual):
@@ -73,7 +75,7 @@ Template tiap metode:
 ### f) Review teknis & uji coba
 - Review dengan pendamping (Pak Aang) & pengurus RW.
 - Uji coba langkah di lapangan; catat kendala.
-- Perbaiki troubleshooting.
+- Perbaiki kemungkinan masalah.
 
 ### g) Finalisasi & checkpoint
 - Pindahkan ke `final/` setelah disetujui pengguna.

@@ -4,6 +4,10 @@
 **Status:** Draft kerja (folder `drafts/`)  
 **Catatan:** Foto/gambar dokumentasi lapangan disediakan oleh pengguna (slot gambar ditandai `![...]`). Jangan menghasilkan gambar otomatis.
 
+**Prinsip:** less teori, more praktek; visual gambaran (diagram + slot foto) untuk memudahkan pemahaman.
+
+**Uji coba draft:** cek setiap langkah bisa dipraktekan, Mermaid terbaca, checklist lengkap, troubleshooting sesuai kendala lapangan.
+
 Panduan ini dirancang agar **mudah dipraktekan**: setiap metode memiliki langkah bernomor, diagram alur, checklist, troubleshooting, dan slot foto dokumentasi.
 
 ---
@@ -38,6 +42,22 @@ flowchart TD
 
 ---
 
+## 2. Timeline Pengolahan (Estimasi Panen)
+
+```mermaid
+flowchart LR
+    A["Kang Empos"] --> A1["±1 bulan"]
+    B["Ember Tumpuk"] --> B1["±4 minggu"]
+    C["Loseda"] --> C1["1-3 bulan"]
+    D["Bata Terawang"] --> D1["5 minggu-3 bulan"]
+    E["Drum Komposter"] --> E1["4-8 minggu"]
+    F["Buis Beton"] --> F1["1-3 bulan"]
+    G["Maggot BSF"] --> G1["7-14 hari"]
+    H["Silase"] --> H1["7-21 hari"]
+```
+
+---
+
 ## 2. Pemilahan SOD di Sumber (Wajib Sebelum Mengolah)
 
 **Tujuan:** memisahkan Sampah Organik Dapur (SOD) dari anorganik/residu sejak di rumah.
@@ -58,12 +78,12 @@ flowchart LR
     B -->|B3| F["Pengolahan khusus"]
 ```
 
-**Checklist:**
-- [ ] Wadah terpisah & berlabel
-- [ ] Warga konsisten memilah
-- [ ] Jadwal setor ke petugas jelas
+**Catatan Kunci:**
+- Wadah terpisah & berlabel
+- Warga konsisten memilah
+- Jadwal setor ke petugas jelas
 
-**Troubleshooting:**
+**Kemungkinan Masalah:**
 - Bau → tutup wadah organik rapat; kosongkan tiap hari.
 - Campur → tempel stiker contoh di tiap wadah.
 
@@ -95,12 +115,12 @@ flowchart LR
     E --> F["Kompos siap pakai"]
 ```
 
-**Checklist:**
-- [ ] Sampah dicacah kecil
-- [ ] Ember tertutup rapat
-- [ ] Diamkan 1 bulan
+**Catatan Kunci:**
+- Sampah dicacah kecil
+- Ember tertutup rapat
+- Diamkan 1 bulan
 
-**Troubleshooting:**
+**Kemungkinan Masalah:**
 - Bau → tambah tanah/gabah; pastikan tertutup.
 - Belum matang → perpanjang inkubasi 1–2 minggu.
 
@@ -128,12 +148,12 @@ flowchart LR
     C --> E["Kompos padat"]
 ```
 
-**Checklist:**
-- [ ] Lubang pengatusan cukup
-- [ ] Kran berfungsi
-- [ ] Kelembaban terjaga (tidak terlalu kering)
+**Catatan Kunci:**
+- Lubang pengatusan cukup
+- Kran berfungsi
+- Kelembaban terjaga (tidak terlalu kering)
 
-**Troubleshooting:**
+**Kemungkinan Masalah:**
 - Terlalu kering → tambah sampah basah/air.
 - Tidak ada lindi → cek lubang; tambah sampah buah.
 
@@ -162,12 +182,12 @@ flowchart LR
     E --> F["Panen kompos"]
 ```
 
-**Checklist:**
-- [ ] Lubang sirkulasi cukup
-- [ ] Kapasitas tidak overload (±3 kg)
-- [ ] Gas dibuang berkala
+**Catatan Kunci:**
+- Lubang sirkulasi cukup
+- Kapasitas tidak overload (±3 kg)
+- Gas dibuang berkala
 
-**Troubleshooting:**
+**Kemungkinan Masalah:**
 - Bau busuk → tambah daun kering (karbon); buka tutup gas.
 - Pipa penuh cepat → kurangi volume harian; cacah lebih kecil.
 
@@ -199,12 +219,12 @@ flowchart LR
     E --> F["Media tanam kebun"]
 ```
 
-**Checklist:**
-- [ ] Bak tertutup (seng)
-- [ ] Penyiraman bioaktivator rutin
-- [ ] Panen sesuai jadwal
+**Catatan Kunci:**
+- Bak tertutup (seng)
+- Penyiraman bioaktivator rutin
+- Panen sesuai jadwal
 
-**Troubleshooting:**
+**Kemungkinan Masalah:**
 - Bau → pastikan penutup & penyiraman bioaktivator.
 - Terlalu basah → kurangi siraman; tambah bahan kering.
 
@@ -235,12 +255,12 @@ flowchart LR
     F --> G["Panen 4-8 minggu"]
 ```
 
-**Checklist:**
-- [ ] EM4 diaktifkan 24 jam
-- [ ] Rasio C:N ≈ 3:1
-- [ ] Sirkulasi udara terjaga
+**Catatan Kunci:**
+- EM4 diaktifkan 24 jam
+- Rasio C:N ≈ 3:1
+- Sirkulasi udara terjaga
 
-**Troubleshooting:**
+**Kemungkinan Masalah:**
 - EM4 "tidur" → aktivasi dulu dengan molase 24 jam.
 - Berbelatung → taburi kapur dolomit & aduk.
 
@@ -266,12 +286,12 @@ flowchart LR
     D --> E["Panen kompos"]
 ```
 
-**Checklist:**
-- [ ] Kedalaman sesuai
-- [ ] Tutup terpasang
-- [ ] Pengecekan kelembaban rutin
+**Catatan Kunci:**
+- Kedalaman sesuai
+- Tutup terpasang
+- Pengecekan kelembaban rutin
 
-**Troubleshooting:**
+**Kemungkinan Masalah:**
 - Panen pertama belum optimal → perpanjang inkubasi.
 - Terlalu kering → siram air secukupnya.
 
@@ -301,12 +321,12 @@ flowchart LR
     E --> G["Kasgot: pupuk organik"]
 ```
 
-**Checklist:**
-- [ ] Sampah dicincang
-- [ ] Seng bergelombang (aerasi)
-- [ ] Panen sesuai fase (prepupa)
+**Catatan Kunci:**
+- Sampah dicincang
+- Seng bergelombang (aerasi)
+- Panen sesuai fase (prepupa)
 
-**Troubleshooting:**
+**Kemungkinan Masalah:**
 - Bau → fermentasi sampah dulu secara anaerob.
 - Maggot mati → cek kelembaban & suhu.
 
@@ -336,12 +356,12 @@ flowchart LR
     E --> F["Fermentasi 7-21 hari"]
 ```
 
-**Checklist:**
-- [ ] Wadah tertutup rapat (anaerob)
-- [ ] Tidak ada rongga udara
-- [ ] Fermentasi minimal 7 hari
+**Catatan Kunci:**
+- Wadah tertutup rapat (anaerob)
+- Tidak ada rongga udara
+- Fermentasi minimal 7 hari
 
-**Troubleshooting:**
+**Kemungkinan Masalah:**
 - Jamur → kontaminasi; buang bagian rusak; perbaiki seal.
 - Bau busuk → pastikan anaerob & rasio bahan.
 

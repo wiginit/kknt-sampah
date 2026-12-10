@@ -10,6 +10,17 @@
 
 ## History
 
+### #10 · 2026-12-10 · adjust guide-book terms and add timeline
+
+- Ubah checklist menjadi catatan kunci, tambah timeline pengolahan, ganti troubleshooting menjadi kemungkinan masalah di guide-book.md; sesuaikan istilah di notes.md.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/notes.md` — 276 words (+16)
+
+_7,065 words total (+16)_
+
+---
+
 ### #9 · 2026-12-10 · clarify Buruan Sae is utilization not processing method
 
 - Added note in `informasi-metode.md` clarifying Buruan Sae is a utilization program, not a processing method.
