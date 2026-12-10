@@ -62,6 +62,7 @@ flowchart LR
 
 - **Keunggulan:** semua jenis sampah organik bisa diolah; skala komunitas dengan kapasitas besar (hingga ratusan kg/hari); proses cepat karena aerasi baik; hasil kompos bagus; panen mudah; perawatan minimal; air hujan tidak masuk; tidak berbau busuk.
 - **Catatan:** perlu penutup dan penyiraman bioaktivator agar tidak berbau; kapasitas besar (contoh RW 14 Bandung: 4 unit bata terawang).
+- **Catatan (Buruan Sae):** Buruan Sae bukan metode pengolahan sampah, melainkan program pemanfaatan hasil (kebun produktif) yang memakai kompos/kasgot sebagai media tanam/pupuk (bagian integrasi Karaksa Sae).
 - **Sumber:** DLH Kota Bandung (infografis Bata Terawang), Kompas advertorial "Sampah Organik Rumah Tangga Metode Bata Terawang dan Biokonversi Maggot BSF", Jurnal JERNIH Vol. 3 No. 2 (2025).
 
 ### 2. Rumah Kompos & Drum Komposter
@@ -284,3 +285,26 @@ flowchart LR
 - Angka waktu panen (minggu/bulan) bervariasi tergantung volume, kelembaban, aktivator, dan jenis sampah.
 - Metode terpusat (bata terawang, drum komposter, buis beton, maggot, silase) cocok skala RW/petugas; metode mandiri (pemilahan, Kang Empos, ember tumpuk, loseda) cocok skala rumah tangga.
 - Keberhasilan pengolahan sangat dipengaruhi pemilahan di sumber, pencacahan, rasio C:N, kelembaban, aerasi, dan konsistensi warga/petugas.
+
+---
+
+## Perbandingan dengan Metode Populer Lain (di luar daftar utama)
+
+Metode-metode berikut populer dalam pengelolaan sampah, tetapi **mirip/tumpang tindih** dengan metode yang sudah dicatat di dokumen ini. Tabel ini memetakan kemiripan dan perbedaannya.
+
+| Metode Populer Lain | Mirip dengan (di dokumen ini) | Penjelasan Singkat Perbedaan |
+| :---- | :---- | :---- |
+| **Takakura** | Rumah Kompos & Drum Komposter | Sama-sama pengomposan dalam wadah aerob; Takakura lebih sederhana (keranjang berlubang, tanpa pembalikan, sampah ditambah tiap hari). |
+| **Biopori / Lubang Resapan Biopori** | Komposter Buis Beton (Teba Modern/Biopori Jumbo) | Sama konsep lubang tanah + buis beton; biopori skala kecil/rumah tangga (fokus resapan air). |
+| **Teba / Teba Modern (Bali)** | Komposter Buis Beton (Teba Modern/Biopori Jumbo) | **Alias/duplikat** — sama persis (lubang resapan organik diperkuat buis beton). |
+| **Komposter Bag / Compost Bag** | Kang Empos & Drum Komposter | Pengomposan dalam wadah tertutup; bag lebih cepat (14–21 hari) dan minim bau. |
+| **d'Wijaya** | Bata Terawang (Rumah Daun) | Keduanya komunal, sampah daun kering, inkubasi panjang, minim pembalikan; d'Wijaya memakai kantong volume besar + EM4. |
+| **Open Windrow** | Bata Terawang (Rumah Daun) | Skala besar/komunal aerob; open windrow berbentuk tumpukan trapesium yang dibalik berkala. |
+| **Vermikompos (Kascing)** | Biokonversi Maggot (BSF) | Keduanya biokonversi dengan organisme; beda organisme (cacing vs larva BSF) dan produk (kascing vs maggot/kasgot). |
+| **Eco Enzyme** | Silase (Fermentasi Pakan Ternak) | Keduanya fermentasi anaerob; Eco Enzyme: sampah dapur + gula + air → cairan pembersih/pupuk; Silase: hijauan → pakan ternak. |
+| **Biodigester / Biogas** | Silase (Fermentasi Pakan Ternak) | Fermentasi anaerob; biogas menghasilkan gas metana + digestat, silase menghasilkan pakan. |
+| **Bank Sampah** | Pemilahan SOD di Sumber | Keduanya pemilahan di sumber; Bank Sampah fokus anorganik bernilai ekonomi (bukan pengolahan organik). |
+| **TPS 3R** | Drum Komposter / Komposter Buis Beton | Sistem payung pengolahan komunal terpadu (bisa mencakup kedua metode). |
+| **Insinerator / PLTSa / RDF** | — (tidak mirip) | Perlakuan termal untuk residu/anorganik; bukan pengolahan organik kompos. |
+
+**Kesimpulan:** Beberapa metode populer adalah **varian/alias** (Teba Modern = Buis Beton) atau **varian skala** (Biopori = Buis Beton versi kecil; Takakura = Drum Komposter versi sederhana). Metode yang benar-benar berbeda prosesnya adalah Vermikompos (organisme berbeda), Eco Enzyme/Biogas (fermentasi anaerob produk cair/gas), dan Insinerator (termal).

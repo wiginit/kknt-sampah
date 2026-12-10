@@ -10,6 +10,17 @@
 
 ## History
 
+### #9 · 2026-12-10 · clarify Buruan Sae is utilization not processing method
+
+- Added note in `informasi-metode.md` clarifying Buruan Sae is a utilization program, not a processing method.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/informasi-metode.md` — 2,258 words (+360)
+
+_7,049 words total (+360)_
+
+---
+
 ### #8 · 2026-12-10 · update README and outline for guide-book project
 
 - Updated `README.md` and `outline.md` to describe the actual guide-book project (goals, status, outline).
