@@ -10,6 +10,18 @@
 
 ## History
 
+### #7 · 2026-12-10 · rewrite notes.md as visual meta-guide for guide-book
+
+- Rewrote `notes/notes.md` as a visual meta-guide for creating `guide-book.md` (steps a–g, Mermaid diagrams, template, image slots).
+
+**Files**
+- `projects/tuntas-sampah-main/drafts/guide-book.md` — 1,367 words (+1,367)
+- `projects/tuntas-sampah-main/notes/notes.md` — 260 words (-263)
+
+_6,477 words total (+1,104)_
+
+---
+
 ### #6 · 2026-12-10 · add reference.md and rewrite notes.md as guide-book meta-guide
 
 - Added `notes/reference.md` (reference list of books/guides) and rewrote `notes/notes.md` as a meta-guide for creating a waste-processing guide book.

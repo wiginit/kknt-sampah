@@ -183,6 +183,52 @@
           "delta": 0
         }
       }
+    },
+    {
+      "id": 7,
+      "date": "2026-12-10",
+      "label": "rewrite notes.md as visual meta-guide for guide-book",
+      "notes": "- Rewrote `notes/notes.md` as a visual meta-guide for creating `guide-book.md` (steps a–g, Mermaid diagrams, template, image slots).",
+      "totalWords": 6477,
+      "wordDelta": 1104,
+      "files": {
+        "projects/tuntas-sampah-main/drafts/guide-book.md": {
+          "words": 1367,
+          "delta": 1367
+        },
+        "projects/tuntas-sampah-main/drafts/main.md": {
+          "words": 6,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/informasi-metode.md": {
+          "words": 1898,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/notes.md": {
+          "words": 260,
+          "delta": -263
+        },
+        "projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md": {
+          "words": 0,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/rangkuman-info.md": {
+          "words": 2308,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/reference.md": {
+          "words": 600,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/outline.md": {
+          "words": 11,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/README.md": {
+          "words": 27,
+          "delta": 0
+        }
+      }
     }
   ]
 }

@@ -1,103 +1,103 @@
-# Panduan Cara Membuat Buku Panduan Informasi Metode Pengolahan Sampah
+# Panduan Cara Membuat Buku Panduan (guide-book.md)
 
-Dokumen ini adalah panduan (meta-guide) untuk menyusun **buku panduan (guide book)** tentang metode-metode pengolahan sampah, berbasis data yang sudah dirangkum di `informasi-metode.md` dan referensi di `reference.md`.
-
----
-
-## 1. Tujuan & Ruang Lingkup
-
-- **Tujuan:** menyediakan panduan praktis bagi warga, pengurus RW, petugas (Gaslah/Gober), dan mahasiswa KKN untuk memilih dan mempraktikkan metode pengolahan sampah yang sesuai.
-- **Ruang lingkup:** metode terpusat (skala RW/petugas) dan mandiri (skala rumah tangga), plus pemilahan di sumber.
-- **Luaran:** buku panduan (cetak/digital) dengan langkah-langkah, gambar/diagram, troubleshooting, dan sumber.
+Dokumen ini adalah **panduan (meta-guide)** untuk menyusun `drafts/guide-book.md`.  
+Fokus: langkah praktis a), b), c) + visualisasi agar proses pembuatan mudah dipahami.
 
 ---
 
-## 2. Target Pembaca
+## 0. Tujuan
 
-- Warga umum (pemula) — bahasa sederhana, langkah visual.
-- Pengurus RW / kader Buruan Sae — fokus skala komunal.
-- Petugas lapangan (Gaslah/Gober) — fokus SOP & kapasitas.
-- Mahasiswa KKN — fokus edukasi & inovasi.
-
----
-
-## 3. Struktur Buku (Outline)
-
-1. **Kata Pengantar & Tujuan**
-2. **Pengantar Pengelolaan Sampah Berbasis Sumber** (pemilahan, 3R, RW KBS)
-3. **Peta Metode** (klasifikasi terpusat vs mandiri) + diagram
-4. **Bagian A: Metode Terpusat (Skala RW/Petugas)**
-   - Bata Terawang (Rumah Daun)
-   - Rumah Kompos & Drum Komposter
-   - Komposter Buis Beton (Teba Modern)
-   - Biokonversi Maggot (BSF)
-   - Silase (Fermentasi Pakan Ternak)
-5. **Bagian B: Metode Mandiri (Skala Rumah Tangga)**
-   - Pemilahan SOD di Sumber
-   - Kang Empos
-   - Ember Tumpuk
-   - Loseda
-6. **Perbandingan Metode** (tabel: skala, waktu panen, produk, kapasitas)
-7. **Panduan Pemilihan Metode** (decision tree: ruang, waktu, tujuan)
-8. **Troubleshooting / Kesalahan Umum & Solusi** (Benar vs Salah)
-9. **Glosarium** (SOD, BSF, POC, kasgot, EM4, molase, RW KBS, Gaslah, Gober)
-10. **Daftar Referensi** (dari `reference.md`)
-11. **Lampiran** (template checklist, jadwal edukasi, format laporan)
+Menyusun buku panduan pengolahan sampah yang:
+- mudah dipraktekan (langkah bernomor),
+- banyak visualisasi (diagram + slot foto),
+- detail dan konsisten.
 
 ---
 
-## 4. Template Isi per Metode
+## 1. Alur Pembuatan (Visual)
 
-Untuk setiap metode, gunakan struktur berikut:
-
-- **Nama Metode** (+ alias)
-- **Deskripsi singkat** (1–2 kalimat)
-- **Bahan & Alat** (daftar)
-- **Tahapan** (langkah bernomor)
-- **Diagram alur** (Mermaid / gambar)
-- **Keunggulan**
-- **Catatan & Kesalahan Umum**
-- **Waktu panen & produk**
-- **Sumber referensi**
+```mermaid
+flowchart TD
+    A["a Tentukan tujuan & audience"] --> B["b Kumpulkan data & referensi"]
+    B --> C["c Susun struktur bab"]
+    C --> D["d Tulis per metode template"]
+    D --> E["e Tambah visualisasi Mermaid + slot foto"]
+    E --> F["f Review teknis & uji coba"]
+    F --> G["g Finalisasi & simpan checkpoint"]
+```
 
 ---
 
-## 5. Visualisasi & Format
+## 2. Langkah Detail
 
-- Gunakan **Mermaid** untuk diagram alur (flowchart) agar mudah dipelihara.
-- Gunakan **tabel** untuk perbandingan dan bahan/alat.
-- Tambahkan **infografis Benar vs Salah** (foto nyata) untuk troubleshooting.
-- Konsisten: satu `#` heading per file/bab, blank line sekitar heading/list/code block.
-- Gunakan bahasa Indonesia yang sederhana; hindari jargon tanpa penjelasan.
+### a) Tentukan tujuan & audience
+- Tujuan: panduan praktis pengolahan sampah (rumah tangga & RW).
+- Audience: warga, pengurus RW, petugas, mahasiswa KKN.
+- Output: `drafts/guide-book.md` (draft) → nanti `final/`.
+
+### b) Kumpulkan data & referensi
+- Sumber data: `notes/informasi-metode.md` (detail metode).
+- Sumber rujukan: `notes/reference.md` (buku/panduan).
+- Rangkum per metode: deskripsi, bahan, tahapan, keunggulan, troubleshooting.
+
+### c) Susun struktur bab
+Gunakan struktur berikut (visual):
+
+```mermaid
+flowchart LR
+    A["Pendahuluan"] --> B["Peta Pilihan Metode"]
+    B --> C["Pemilahan SOD"]
+    C --> D["Metode Mandiri"]
+    D --> E["Metode Terpusat"]
+    E --> F["Perbandingan"]
+    F --> G["Glosarium"]
+    G --> H["Referensi"]
+```
+
+### d) Tulis per metode dengan template
+Template tiap metode:
+1. **Tujuan**
+2. **Bahan/Alat**
+3. **Langkah** (bernomor)
+4. **Diagram alur** (Mermaid)
+5. **Checklist**
+6. **Troubleshooting**
+7. **Slot foto** `![...]`
+
+### e) Tambah visualisasi
+- Mermaid: flowchart langkah (mudah dibaca).
+- Tabel: perbandingan metode.
+- Slot foto: `![Ilustrasi ...](images/nama.png)` (foto disediakan pengguna).
+- Jangan generate gambar otomatis.
+
+### f) Review teknis & uji coba
+- Review dengan pendamping (Pak Aang) & pengurus RW.
+- Uji coba langkah di lapangan; catat kendala.
+- Perbaiki troubleshooting.
+
+### g) Finalisasi & checkpoint
+- Pindahkan ke `final/` setelah disetujui pengguna.
+- Simpan checkpoint via CLI saat pengguna meminta ("save"/"checkpoint").
 
 ---
 
-## 6. Proses Penyusunan (Workflow)
+## 3. Contoh Template Metode (Visual)
 
-1. **Kumpulkan data** dari `informasi-metode.md` dan `reference.md`.
-2. **Draft per metode** di `drafts/` (satu file per bab/metode).
-3. **Review teknis** dengan pendamping (Pak Aang) dan pengurus RW.
-4. **Edit & format** (Mermaid, tabel, glosarium).
-5. **Uji coba lapangan** (validasi langkah dengan warga).
-6. **Finalisasi** ke `final/` setelah disetujui pengguna.
-7. **Simpan checkpoint** via CLI setelah setiap bab selesai.
-
----
-
-## 7. Checklist Kualitas
-
-- [ ] Setiap metode punya deskripsi, bahan, tahapan, keunggulan, catatan.
-- [ ] Diagram alur (Mermaid) valid dan terbaca.
-- [ ] Tabel perbandingan konsisten.
-- [ ] Glosarium mencakup semua singkatan.
-- [ ] Sumber dicantumkan per metode.
-- [ ] Tidak ada meta-komentar AI dalam teks final.
-- [ ] Bahasa konsisten dengan voice penulis (lihat `README.md` & `outline.md`).
+```mermaid
+flowchart LR
+    A["Tujuan"] --> B["Bahan/Alat"]
+    B --> C["Langkah 1..n"]
+    C --> D["Diagram Alur"]
+    D --> E["Checklist"]
+    E --> F["Troubleshooting"]
+    F --> G["Slot Foto"]
+```
 
 ---
 
-## 8. Catatan
+## 4. Catatan
 
+- Konsisten: satu `#` heading per file; blank line sekitar heading/list/code block.
+- Bahasa Indonesia sederhana; hindari jargon tanpa penjelasan.
 - Word count berbasis `projects/**/*.md`; jangan menambah filler.
-- Pindahkan ke `final/` hanya setelah pengguna menyetujui.
-- Checkpoint hanya disimpan saat pengguna meminta ("save"/"checkpoint").
+- Gambar/foto adalah dokumentasi pengguna (bukan generate).
