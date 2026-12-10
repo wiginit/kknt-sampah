@@ -10,6 +10,17 @@
 
 ## History
 
+### #5 · 2026-12-10 · add informasi-metode.md with detailed method info
+
+- Added `informasi-metode.md` with detailed internet-sourced info for all waste processing methods mentioned.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/informasi-metode.md` — 1,672 words (+1,672)
+
+_4,034 words total (+1,672)_
+
+---
+
 ### #4 · 2026-12-10 · rename notes file to rangkuman-info.md
 
 - Renamed the long-named notes file to `rangkuman-info.md`.
