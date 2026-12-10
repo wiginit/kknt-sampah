@@ -10,6 +10,18 @@
 
 ## History
 
+### #8 · 2026-12-10 · update README and outline for guide-book project
+
+- Updated `README.md` and `outline.md` to describe the actual guide-book project (goals, status, outline).
+
+**Files**
+- `projects/tuntas-sampah-main/outline.md` — 140 words (+129)
+- `projects/tuntas-sampah-main/README.md` — 110 words (+83)
+
+_6,689 words total (+212)_
+
+---
+
 ### #7 · 2026-12-10 · rewrite notes.md as visual meta-guide for guide-book
 
 - Rewrote `notes/notes.md` as a visual meta-guide for creating `guide-book.md` (steps a–g, Mermaid diagrams, template, image slots).
