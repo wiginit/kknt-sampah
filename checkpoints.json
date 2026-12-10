@@ -39,6 +39,36 @@
           "delta": 27
         }
       }
+    },
+    {
+      "id": 3,
+      "date": "2026-12-10",
+      "label": "reformat section B table and add related-method column to section C",
+      "notes": "- Reformatted section B (Metode Pengolahan Mandiri oleh Warga) into a table matching section A's columns.\n- Added \"Metode Pengolahan Terkait\" column to section C (Kesalahan Teknis Warga) mapping each practice error to its related processing method.",
+      "totalWords": 2362,
+      "wordDelta": 58,
+      "files": {
+        "projects/tuntas-sampah-main/drafts/main.md": {
+          "words": 6,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/notes.md": {
+          "words": 10,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md": {
+          "words": 2308,
+          "delta": 58
+        },
+        "projects/tuntas-sampah-main/outline.md": {
+          "words": 11,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/README.md": {
+          "words": 27,
+          "delta": 0
+        }
+      }
     }
   ]
 }

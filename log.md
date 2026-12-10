@@ -10,6 +10,18 @@
 
 ## History
 
+### #3 · 2026-12-10 · reformat section B table and add related-method column to section C
+
+- Reformatted section B (Metode Pengolahan Mandiri oleh Warga) into a table matching section A's columns.
+- Added "Metode Pengolahan Terkait" column to section C (Kesalahan Teknis Warga) mapping each practice error to its related processing method.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md` — 2,308 words (+58)
+
+_2,362 words total (+58)_
+
+---
+
 ### #2 · 2026-12-10 · first inisialisasi project main
 
 **Files**

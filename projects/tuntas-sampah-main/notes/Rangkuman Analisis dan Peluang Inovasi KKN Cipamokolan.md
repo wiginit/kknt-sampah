@@ -116,22 +116,24 @@ Karena aplikasi pencatatan tonase harian (WMS) sudah disediakan dinas, mahasiswa
 
 B. Metode Pengolahan Mandiri oleh Warga (Skala Rumah Tangga)
 
-* **Pemilahan SOD di Sumber:** Memisahkan sampah organik dapur dari anorganik/residu sejak di rumah untuk diambil petugas Gaslah.  
-* **Kang Empos (Ember / Karung Pengomposan):** Mengomposkan sisa dapur di dalam ember atau karung dengan teknik pelapisan unsur cokelat dan unsur hijau.  
-* **Ember Tumpuk:** Menggunakan dua ember bertingkat (dasar ember atas dilubangi); sampah buah/sayur di ember atas menghasilkan pupuk cair (**air lindi**) di ember bawah dan kompos padat di ember atas.  
-* **Loseda (Lodong Sesa Dapur):** Menanam pipa paralon berlubang secara vertikal di halaman rumah (kapasitas **±3 kg**) untuk menampung dan mengomposkan sisa dapur dengan bantuan aktivator.
+| Metode Pengolahan | Tahapan dan Proses Teknis |
+| :---- | :---- |
+| **1. Pemilahan SOD di Sumber** | Memisahkan sampah organik dapur dari anorganik/residu sejak di rumah untuk diambil petugas Gaslah. |
+| **2. Kang Empos (Ember / Karung Pengomposan)** | Mengomposkan sisa dapur di dalam ember atau karung dengan teknik pelapisan unsur cokelat dan unsur hijau. |
+| **3. Ember Tumpuk** | Menggunakan dua ember bertingkat (dasar ember atas dilubangi); sampah buah/sayur di ember atas menghasilkan pupuk cair (**air lindi**) di ember bawah dan kompos padat di ember atas. |
+| **4. Loseda (Lodong Sesa Dapur)** | Menanam pipa paralon berlubang secara vertikal di halaman rumah (kapasitas **±3 kg**) untuk menampung dan mengomposkan sisa dapur dengan bantuan aktivator. |
 
 ### C. Pendalaman Masalah: Kesalahan Teknis Warga Saat Praktik
 
 Bimbingan teknis yang terlalu singkat membuat banyak warga gagal saat mempraktikkan pengomposan mandiri di rumah:
 
-| Jenis Kesalahan Praktik | Penyebab Miskonsepsi | Dampak di Lapangan |
-| :---- | :---- | :---- |
-| **Memasukkan Cangkang Telur Keras** | Instruksi unsur cokelat menyebut "bekas cangkang telur", yang seharusnya berarti **dus karton wadah telur (*egg tray* 30 butir)**. | Air sampah tidak terserap; kompos di dapur menjadi becek, bau busuk, mengundang tikus, dan akhirnya dibuang warga. |
-| **Menuang EM4 Tanpa Aktivasi** | Warga langsung menyiramkan EM4 dari botol tanpa mencampurnya dengan **molase** dan mendiamkannya **1x24 jam**. | Bakteri pengurai masih dalam kondisi "tidur" sehingga proses pembusukan berjalan lambat dan menimbulkan bau. |
-| **Menutup Drum Komposter Terlalu Rapat** | Warga terus mengisi drum tanpa membuka atau menjaga lubang sirkulasi udara (kasus di Arya Graha). | Proses pengomposan aerob terhenti karena kekurangan oksigen; setelah 2 bulan sampah tidak kunjung menjadi kompos. |
-| **Overload Kapasitas Loseda** | Kapasitas pipa Loseda hanya **±3 kg**, sedangkan waktu panen kompos membutuhkan **1–2 bulan**. | Pipa cepat penuh sebelum kompos matang sehingga warga bingung menampung sisa dapur harian berikutnya. |
-| **Tidak Mencacah & Tanpa Kapur Dolomit** | Bahan dimasukkan dalam potongan besar dan warga tidak tahu fungsi penetralan pH/bau saat sisa ikan memicu belatung. | Penguraian lambat, adonan terlalu asam, berbau tajam, dan memicu trauma warga untuk mengompos kembali. |
+| Jenis Kesalahan Praktik | Penyebab Miskonsepsi | Dampak di Lapangan | Metode Pengolahan Terkait |
+| :---- | :---- | :---- | :---- |
+| **Memasukkan Cangkang Telur Keras** | Instruksi unsur cokelat menyebut "bekas cangkang telur", yang seharusnya berarti **dus karton wadah telur (*egg tray* 30 butir)**. | Air sampah tidak terserap; kompos di dapur menjadi becek, bau busuk, mengundang tikus, dan akhirnya dibuang warga. | Drum Komposter & Kang Empos (pelapisan unsur cokelat) |
+| **Menuang EM4 Tanpa Aktivasi** | Warga langsung menyiramkan EM4 dari botol tanpa mencampurnya dengan **molase** dan mendiamkannya **1x24 jam**. | Bakteri pengurai masih dalam kondisi "tidur" sehingga proses pembusukan berjalan lambat dan menimbulkan bau. | Rumah Kompos & Drum Komposter (aktivasi EM4 + molase 1×24 jam) |
+| **Menutup Drum Komposter Terlalu Rapat** | Warga terus mengisi drum tanpa membuka atau menjaga lubang sirkulasi udara (kasus di Arya Graha). | Proses pengomposan aerob terhenti karena kekurangan oksigen; setelah 2 bulan sampah tidak kunjung menjadi kompos. | Rumah Kompos & Drum Komposter (sirkulasi udara aerob) |
+| **Overload Kapasitas Loseda** | Kapasitas pipa Loseda hanya **±3 kg**, sedangkan waktu panen kompos membutuhkan **1–2 bulan**. | Pipa cepat penuh sebelum kompos matang sehingga warga bingung menampung sisa dapur harian berikutnya. | Loseda (Lodong Sesa Dapur) |
+| **Tidak Mencacah & Tanpa Kapur Dolomit** | Bahan dimasukkan dalam potongan besar dan warga tidak tahu fungsi penetralan pH/bau saat sisa ikan memicu belatung. | Penguraian lambat, adonan terlalu asam, berbau tajam, dan memicu trauma warga untuk mengompos kembali. | Rumah Kompos & Drum Komposter (cacahan 3–4 cm & kapur dolomit) |
 
 ### D. Peluang Kontribusi Mahasiswa: Panduan Visual & Manajemen Media Sosial
 
