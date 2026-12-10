@@ -10,6 +10,18 @@
 
 ## History
 
+### #4 · 2026-12-10 · rename notes file to rangkuman-info.md
+
+- Renamed the long-named notes file to `rangkuman-info.md`.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md` — 0 words (-2,308)
+- `projects/tuntas-sampah-main/notes/rangkuman-info.md` — 2,308 words (+2,308)
+
+_2,362 words total (0)_
+
+---
+
 ### #3 · 2026-12-10 · reformat section B table and add related-method column to section C
 
 - Reformatted section B (Metode Pengolahan Mandiri oleh Warga) into a table matching section A's columns.
