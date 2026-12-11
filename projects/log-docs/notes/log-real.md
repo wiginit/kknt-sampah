@@ -1,3 +1,5 @@
+# log kegiatan ke-1
+
 Tanggal: 25/11/2026
 
 Kategori Kegiatan: Sosialisasi
@@ -13,6 +15,8 @@ Satuan: pertemuan
 Tautan bukti (opsional): -
 
 ---
+
+# log kegiatan ke-2
 
 Tanggal: 1/12/2026
 
@@ -30,6 +34,8 @@ Tautan bukti (opsional): -
 
 ---
 
+# log kegiatan ke-3
+
 Tanggal: 3/12/2026
 
 Kategori Kegiatan: Koordinasi
@@ -46,6 +52,8 @@ Tautan bukti (opsional): https://drive.google.com/file/d/134PM0JqASl9n591P7Z23WW
 
 ---
 
+# log kegiatan ke-4
+
 Tanggal: 11/12/2026
 
 Kategori Kegiatan: Koordinasi
@@ -61,6 +69,8 @@ Satuan: pertemuan
 Tautan bukti (opsional): -
 
 ---
+
+# log kegiatan ke-x
 
 Tanggal: 
 

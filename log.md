@@ -10,6 +10,28 @@
 
 ## History
 
+### #13 · 2026-12-11 · draft awal project baru kegiatan-docs and its files rough draft
+
+- buat structur projects/kegiatan-docs baru awal.
+- isi file dari projects/kegiatan-docs masih rough, nanti next checkpoint refine.
+- sedikit fix terkait log-docs, karena terkait dengan project baru tsb.
+
+**Files**
+- `projects/kegiatan-docs/drafts/main.md` — 5 words (+5)
+- `projects/kegiatan-docs/notes/dk2-diskusiInternalAwal.md` — 1,814 words (+1,814)
+- `projects/kegiatan-docs/notes/dk3-koordinasiAwal.md` — 2,676 words (+2,676)
+- `projects/kegiatan-docs/notes/dk4-koordinasiKedua.md` — 2,253 words (+2,253)
+- `projects/kegiatan-docs/notes/k3-koordinasiAwal.md` — 4,641 words (+4,641)
+- `projects/kegiatan-docs/notes/k4-koodinasiKedua.md` — 7,164 words (+7,164)
+- `projects/kegiatan-docs/notes/notes.md` — 96 words (+96)
+- `projects/kegiatan-docs/outline.md` — 10 words (+10)
+- `projects/kegiatan-docs/README.md` — 26 words (+26)
+- `projects/log-docs/notes/log-real.md` — 234 words (+15)
+
+_26,184 words total (+18,700)_
+
+---
+
 ### #12 · 2026-12-11 · init log-docs and add 11/12 log entry
 
 - Inisialisasi proyek `log-docs` dan lengkapi entri log tanggal 11/12/2026 di `notes/log-real.md` (koordinasi awal dengan Petugas DLH Kecamatan/Kelurahan).
