@@ -2,18 +2,19 @@
 
 Working notes, sources, and fragments.
 
-file names info:
+## Konvensi penamaan berkas
 
-k1-asdfasdf.md
-...
+- `k*.md` — kegiatan. Berisi transkrip mentah atau dokumentasi asli terkait kegiatan.
+- `dk*.md` — dokumen kegiatan. Berisi hasil diskusi yang sudah didokumentasikan dengan baik; berkas ini penting agar progress kegiatan dan titik terakhir pekerjaan tidak hilang.
 
-dk1-asdfasdf.md
-...
+## Berkas yang ada
 
-k = kegiatan, di file ini hanya raw transkrip atau file dokumentasi asli terkait kegiatan
-dk = dokumen kegiatan, di file ini adalah hasil diskusi yang sudah terdokumentasi dengan baik, so this is kinda important, biar nanti ga lupa progress kegiatan or where it left off or something.
+- `k3-koordinasiAwal.md` — transkrip koordinasi awal dengan Kasi Ekbang Kelurahan Cipamokolan.
+- `k4-koodinasiKedua.md` — transkrip koordinasi kedua dengan Pendamping Kecamatan/Kelurahan (Pak Aang).
+- `dk2-diskusiInternalAwal.md` — arah kegiatan KKN Tematik "Sampah Tuntas".
+- `dk3-koordinasiAwal.md` — laporan hasil koordinasi I: pemetaan awal sistem pengelolaan sampah Kelurahan Cipamokolan.
+- `dk4-koordinasiKedua.md` — rangkuman pemetaan wilayah, masalah lapangan, dan peluang inovasi KKN Tematik.
 
-> there are missing k and dk, but that's ok, not all kegiatan have or need related files anyway..
+> Ada nomor yang hilang (k1, k2, dk1), itu wajar — tidak semua kegiatan memiliki atau memerlukan berkas terkait.
 
-> ini juga menyambung ke projects/log-docs/notes/log-real.md yang dimana k1... = kegiatan ke-1 and so on..
-
+> Berkas ini menyambung ke `projects/log-docs/notes/log-real.md`, di mana `k1...` = kegiatan ke-1 dan seterusnya.

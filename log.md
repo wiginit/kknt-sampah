@@ -10,6 +10,23 @@
 
 ## History
 
+### #14 · 2026-12-11 · refine kegiatan-docs placeholder files
+
+- Refine berkas placeholder proyek kegiatan-docs: README, outline, notes/notes.md, dan drafts/main.md.
+- Tambahkan deskripsi singkat pada log-docs/notes/notes.md.
+- Tidak mengubah berkas k*.md dan dk*.md (dokumentasi kegiatan tetap verbatim).
+
+**Files**
+- `projects/kegiatan-docs/drafts/main.md` — 77 words (+72)
+- `projects/kegiatan-docs/notes/notes.md` — 133 words (+37)
+- `projects/kegiatan-docs/outline.md` — 96 words (+86)
+- `projects/kegiatan-docs/README.md` — 122 words (+96)
+- `projects/log-docs/notes/notes.md` — 24 words (+15)
+
+_26,490 words total (+306)_
+
+---
+
 ### #13 · 2026-12-11 · draft awal project baru kegiatan-docs and its files rough draft
 
 - buat structur projects/kegiatan-docs baru awal.
