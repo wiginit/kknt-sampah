@@ -10,6 +10,22 @@
 
 ## History
 
+### #12 · 2026-12-11 · init log-docs and add 11/12 log entry
+
+- Inisialisasi proyek `log-docs` dan lengkapi entri log tanggal 11/12/2026 di `notes/log-real.md` (koordinasi awal dengan Petugas DLH Kecamatan/Kelurahan).
+
+**Files**
+- `projects/log-docs/drafts/main.md` — 5 words (+5)
+- `projects/log-docs/notes/log-real.md` — 219 words (+219)
+- `projects/log-docs/notes/log-template.md` — 71 words (+71)
+- `projects/log-docs/notes/notes.md` — 9 words (+9)
+- `projects/log-docs/outline.md` — 10 words (+10)
+- `projects/log-docs/README.md` — 26 words (+26)
+
+_7,484 words total (+340)_
+
+---
+
 ### #11 · 2026-12-10 · add cost column and user-friendly principle
 
 - Tambah kolom biaya alat/bahan/pemeliharaan pada tabel perbandingan di informasi-metode.md; tambah prinsip langkah ramah pengguna & minim istilah asing di notes.md dan guide-book.md.
