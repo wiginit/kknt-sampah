@@ -8,6 +8,7 @@ import * as git from '../lib/git.js';
 import * as log from '../lib/log.js';
 import * as projects from '../lib/projects.js';
 import * as store from '../lib/store.js';
+import * as update from '../lib/update.js';
 import { exportProjectPdf } from '../lib/pdf.js';
 import {
   bold, dim, green, red, yellow, num, signed, slugify, table, today, truncate,
@@ -18,25 +19,28 @@ const TEMPLATE_DIR = path.join(TOOL_ROOT, 'templates', 'project');
 const IGNORED_ENTRIES = ['.checkpoints/', '.ai/', 'exports/', 'node_modules/'];
 
 const HELP = [
-  'writing checkpoints — a git-native writing journal',
+  'write-in-git checkpoints',
   '',
   'Usage:',
-  '  node bin/checkpoint.js new <slug> ["Title"]        scaffold projects/<slug>/',
-  '  node bin/checkpoint.js save "<label>"              commit a checkpoint (notes from log.md)',
-  '  node bin/checkpoint.js list [slug]                 checkpoint history',
-  '  node bin/checkpoint.js show <id>                   export a checkpoint to .checkpoints/<id>/',
-  '  node bin/checkpoint.js diff <id>                   word + text diff since a checkpoint',
-  '  node bin/checkpoint.js restore <id> <file>         bring one file back from a checkpoint',
-  '  node bin/checkpoint.js stats                       word-count progress over time',
-  '  node bin/checkpoint.js export <slug> [--out f]     print projects/<slug>/final/ to PDF',
+  '  npm run save "<label>"              commit a checkpoint (notes from LOG.md)',
+  '  npm run new <slug> ["Title"]        scaffold projects/<slug>/',
+  '  npm run list [slug]                 checkpoint history',
+  '  npm run show <id>                   export a checkpoint to .checkpoints/<id>/',
+  '  npm run diff <id>                   word + text diff since a checkpoint',
+  '  npm run restore <id> <file>         bring one file back from a checkpoint',
+  '  npm run stats                       word-count progress over time',
+  '  npm run update                      check or apply WIG template updates',
+  '  npm run about                       refresh ABOUT-PROJECTS.md project index',
+  '  npm run export <slug> [-- --out f]  print projects/<slug>/final/ to PDF',
   '',
   'AI (optional, OpenAI-compatible endpoint):',
-  '  node bin/checkpoint.js ai label                    suggest label + notes from the diff',
-  '  node bin/checkpoint.js ai review <file>            editorial review into .ai/',
-  '  node bin/checkpoint.js ai draft <slug> "<premise>" draft into .ai/',
+  '  npm run ai:label                    suggest label + notes from the diff',
+  '  npm run ai:review <file>            editorial review into .ai/',
+  '  npm run ai:draft <slug> "<premise>" draft into .ai/',
   '',
-  'Checkpoint ids are the numbers shown by "checkpoint list" (1, 2, 3, …).',
-  'Describe what you are changing under "## Pending" in log.md before saving.',
+  'The full CLI form works too: node bin/checkpoint.js <command> [args].',
+  'Checkpoint ids are the numbers shown by "npm run list" (1, 2, 3, …).',
+  'Describe what you are changing under "## Pending" in LOG.md before saving.',
   'AI: set AI_API_KEY, optionally AI_BASE_URL and AI_MODEL (OPENAI_API_KEY works too).',
   'PDF: needs Chrome, Edge, or Chromium; set CHROME_PATH if it is not found.',
 ].join('\n');
@@ -94,12 +98,16 @@ function ensureSetup(root) {
     fs.writeFileSync(ignorePath, `${prefix}# checkpoint scratch space\n${missing.join('\n')}\n`);
   }
 
-  const logPath = path.join(root, 'log.md');
+  const logPath = path.join(root, 'LOG.md');
   if (!fs.existsSync(logPath)) fs.writeFileSync(logPath, log.PREAMBLE);
+
+  const aboutPath = path.join(root, projects.ABOUT_FILE);
+  if (!fs.existsSync(aboutPath)) fs.writeFileSync(aboutPath, projects.ABOUT_PREAMBLE);
+  projects.updateAboutProjects(root);
 }
 
 function snapshotFiles(root) {
-  return ['checkpoints.json', 'CHECKPOINTS.md', 'log.md', '.gitignore'].map((relative) => {
+  return ['checkpoints.json', 'CHECKPOINTS.md', 'LOG.md', 'ABOUT-PROJECTS.md', '.gitignore'].map((relative) => {
     const full = path.join(root, relative);
     return { relative, text: fs.existsSync(full) ? fs.readFileSync(full, 'utf8') : null };
   });
@@ -217,7 +225,7 @@ function cmdNew(args) {
   ensureSetup(root);
 
   console.log(`${green('✓')} Created projects/${slug}/ (${title})`);
-  console.log(dim('  Next: write, add notes under "## Pending" in log.md, then save a checkpoint.'));
+  console.log(dim('  Next: write, add notes under "## Pending" in LOG.md, then save a checkpoint.'));
 }
 
 function cmdSave(args) {
@@ -277,7 +285,7 @@ function cmdSave(args) {
   console.log(`${green('✓')} Checkpoint #${id} saved ${dim(`(${hash})`)} — ${label}`);
   console.log(`  ${num(totalWords)} words (${signed(wordDelta)}) · ${changedFiles} file${changedFiles === 1 ? '' : 's'} changed`);
   if (!notes) {
-    console.log(dim('  Tip: describe what you changed under "## Pending" in log.md before saving.'));
+    console.log(dim('  Tip: describe what you changed under "## Pending" in LOG.md before saving.'));
   }
 }
 
@@ -383,6 +391,42 @@ function cmdRestore(args) {
   console.log(dim('  Review it, then save a new checkpoint if you want to keep it.'));
 }
 
+function cmdUpdate(args) {
+  const { flags } = parseFlags(args, { values: ['remote'] });
+  const root = git.root();
+  const remoteOverride = flags.remote;
+  const apply = flags.apply === true || flags.yes === true;
+  const noBackup = flags['no-backup'] === true;
+
+  const info = update.checkUpdate(root, remoteOverride);
+
+  console.log(bold('WIG update check'));
+  console.log(`  Remote: ${info.remote}`);
+  console.log(`  Current: ${info.localVersion || '?'} (${info.localHash.slice(0, 12)})`);
+  console.log(`  Latest:  ${info.remoteVersion || '?'} (${info.remoteHash.slice(0, 12)})`);
+
+  if (info.upToDate) {
+    console.log(green('  Local is up to date or ahead of the remote.'));
+    return;
+  }
+
+  console.log(yellow(`  ${info.changed.length} system file${info.changed.length === 1 ? '' : 's'} would change.`));
+  for (const file of info.changed) console.log(dim(`    ${file}`));
+
+  if (!apply) {
+    console.log('');
+    console.log(dim('Run `npm run update -- --apply` to apply this update.'));
+    console.log(dim('Use `--no-backup` to skip creating a backup branch.'));
+    return;
+  }
+
+  const result = update.applyUpdate(root, { remote: info.remote, noBackup });
+  console.log('');
+  console.log(`${green('✓')} Updated WIG system files.`);
+  if (result.backup) console.log(dim(`  Backup branch: ${result.backup}`));
+  console.log(dim('  Review with `git diff --cached`, then commit normally.'));
+}
+
 function cmdStats() {
   const root = git.root();
   const entries = store.load(root);
@@ -472,7 +516,7 @@ async function cmdAiLabel(args) {
 
   console.log(`${bold('Suggested label:')} ${suggestion.label}`);
   if (suggestion.notes) console.log(`${bold('Notes:')} ${suggestion.notes}`);
-  console.log(dim('Saved to .ai/label.md — copy the notes into "## Pending" in log.md, then save.'));
+  console.log(dim('Saved to .ai/label.md — copy the notes into "## Pending" in LOG.md, then save.'));
   printUsage(result);
 }
 
@@ -609,6 +653,15 @@ async function main() {
         break;
       case 'restore':
         cmdRestore(args);
+        break;
+      case 'about':
+      case 'about-projects':
+      case 'projects':
+        projects.updateAboutProjects(git.root());
+        console.log(`${green('✓')} Updated ${projects.ABOUT_FILE}`);
+        break;
+      case 'update':
+        cmdUpdate(args);
         break;
       case 'stats':
         cmdStats();
