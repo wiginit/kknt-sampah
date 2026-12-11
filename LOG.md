@@ -10,6 +10,21 @@
 
 ## History
 
+### #15 · 2026-12-11 · refine project README/outline and ABOUT-PROJECTS connections
+
+- Refine placeholder README dan outline pada semua proyek: kegiatan-docs, log-docs, dan tuntas-sampah-main.
+- Tambahkan catatan koneksi kegiatan-docs ↔ log-docs dan kegiatan-docs → tuntas-sampah-main di ABOUT-PROJECTS.md.
+- Tambahkan subsection per proyek pada bagian ## Projects di ABOUT-PROJECTS.md.
+- Perbarui ABOUT-PROJECTS.md (project index otomatis).
+
+**Files**
+- `projects/log-docs/outline.md` — 81 words (+71)
+- `projects/log-docs/README.md` — 82 words (+56)
+
+_26,617 words total (+127)_
+
+---
+
 ### #14 · 2026-12-11 · refine kegiatan-docs placeholder files
 
 - Refine berkas placeholder proyek kegiatan-docs: README, outline, notes/notes.md, dan drafts/main.md.
