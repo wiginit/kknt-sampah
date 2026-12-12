@@ -10,6 +10,17 @@
 
 ## History
 
+### #16 · 2026-12-12 · rough draft apa yang aku pelajari
+
+- rough draft in mynotes.md project tuntas-sampah-main, untuk menuliskan apa yang saya dapat dari belajar terkait pengelolaan sampah metode dan proses cara buatnya.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 128 words (+128)
+
+_26,745 words total (+128)_
+
+---
+
 ### #15 · 2026-12-11 · refine project README/outline and ABOUT-PROJECTS connections
 
 - Refine placeholder README dan outline pada semua proyek: kegiatan-docs, log-docs, dan tuntas-sampah-main.
