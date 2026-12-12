@@ -10,6 +10,21 @@
 
 ## History
 
+### #18 · 2026-12-12 · expand mynotes.md with molase, brown material, leachate, and comparisons
+
+- Lanjutkan `projects/tuntas-sampah-main/notes/mynotes.md` bagian *Hal yang perlu dicari tahu kembali* dengan penjelasan AI format poin `a, b, c`:
+  1. **Molase:** pengertian, asal, contoh/alternatif gula merah, cara pakai pada ember tumpuk, dan peluang edukasi.
+  2. **Bahan coklat (unsur karbon):** perbedaan dengan molase, contoh bahan kering, peran sebagai alas/penutup ember atas, serta cek kelembapan & temperatur kompos.
+  3. **Air lidi (lindi / POC):** pengenceran vs fotolisis, estimasi waktu, pengaruh jenis bahan organik, dan kecukupan tes pH vs TDS/fisik.
+  4. **Perbandingan metode mirip** (berdasarkan `informasi-metode.md`): tabel dan penjelasan Loseda vs Biopori serta Drum Komposter vs Ember Tumpuk.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 3,051 words (+1,725)
+
+_29,668 words total (+1,725)_
+
+---
+
 ### #17 · 2026-12-12 · refine mynotes.md as bullet learnings and pH/POC details
 
 - Refine `projects/tuntas-sampah-main/notes/mynotes.md`: ubah catatan campuran menjadi poin-poin "yang saya pelajari" dalam Bahasa Indonesia dengan redaksi yang lebih rapi; pertanyaan terbuka dipisahkan sebagai hal yang perlu dilanjutkan.
