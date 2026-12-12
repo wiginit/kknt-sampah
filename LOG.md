@@ -10,6 +10,18 @@
 
 ## History
 
+### #17 · 2026-12-12 · refine mynotes.md as bullet learnings and pH/POC details
+
+- Refine `projects/tuntas-sampah-main/notes/mynotes.md`: ubah catatan campuran menjadi poin-poin "yang saya pelajari" dalam Bahasa Indonesia dengan redaksi yang lebih rapi; pertanyaan terbuka dipisahkan sebagai hal yang perlu dilanjutkan.
+- Melanjutkan pembelajaran: tambahkan penjelasan dekomposisi vs fermentasi POC (tabel), EM4, pH & ppm (pengukuran dan penafsiran sederhana), serta fotolisis air lidi dan dampaknya pada tanaman.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 1,326 words (+1,198)
+
+_27,943 words total (+1,198)_
+
+---
+
 ### #16 · 2026-12-12 · rough draft apa yang aku pelajari
 
 - rough draft in mynotes.md project tuntas-sampah-main, untuk menuliskan apa yang saya dapat dari belajar terkait pengelolaan sampah metode dan proses cara buatnya.
