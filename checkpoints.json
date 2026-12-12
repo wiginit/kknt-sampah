@@ -1131,6 +1131,116 @@
           "delta": 0
         }
       }
+    },
+    {
+      "id": 19,
+      "date": "2026-12-12",
+      "label": "standardize lindi, add ember tumpuk variations and advanced theory notes",
+      "notes": "- Perbaiki dan seragamkan kata `lidi` menjadi `lindi` di seluruh `projects/tuntas-sampah-main/notes/mynotes.md`.\n- Tambahkan poin **5. Variasi Ember Tumpuk (tanpa EM4/BSF & hanya sampah organik)** beserta **Penjelasan AI** (`a, b, c`) mengenai hasil pupuk padat + POC, penggunaan tanpa maggot BSF/EM4, peran sedikit unsur coklat, risiko jika hanya berisi sampah organik, dan solusi minimal rumah tangga.\n- Refine dan jelaskan bagian **Hal teori lebih lanjut** (poin `1–4` dengan penjelasan sains sederhana: proses kimia/biologi air lindi & fotolisis, kelembapan spons diperas & pembuatan kasgot tanpa wajib tanah, aerob vs anaerob, serta pentingnya takaran rasio C:N, aktivator, dan pengenceran).",
+      "totalWords": 31200,
+      "wordDelta": 1532,
+      "files": {
+        "projects/kegiatan-docs/drafts/main.md": {
+          "words": 77,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk2-diskusiInternalAwal.md": {
+          "words": 1814,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk3-koordinasiAwal.md": {
+          "words": 2676,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk4-koordinasiKedua.md": {
+          "words": 2253,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/k3-koordinasiAwal.md": {
+          "words": 4641,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/k4-koodinasiKedua.md": {
+          "words": 7164,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/notes.md": {
+          "words": 133,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/outline.md": {
+          "words": 96,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/README.md": {
+          "words": 122,
+          "delta": 0
+        },
+        "projects/log-docs/drafts/main.md": {
+          "words": 5,
+          "delta": 0
+        },
+        "projects/log-docs/notes/log-real.md": {
+          "words": 234,
+          "delta": 0
+        },
+        "projects/log-docs/notes/log-template.md": {
+          "words": 71,
+          "delta": 0
+        },
+        "projects/log-docs/notes/notes.md": {
+          "words": 24,
+          "delta": 0
+        },
+        "projects/log-docs/outline.md": {
+          "words": 81,
+          "delta": 0
+        },
+        "projects/log-docs/README.md": {
+          "words": 82,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/guide-book.md": {
+          "words": 1383,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/main.md": {
+          "words": 6,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/informasi-metode.md": {
+          "words": 2305,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/mynotes.md": {
+          "words": 4583,
+          "delta": 1532
+        },
+        "projects/tuntas-sampah-main/notes/notes.md": {
+          "words": 292,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md": {
+          "words": 0,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/rangkuman-info.md": {
+          "words": 2308,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/reference.md": {
+          "words": 600,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/outline.md": {
+          "words": 140,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/README.md": {
+          "words": 110,
+          "delta": 0
+        }
+      }
     }
   ]
 }

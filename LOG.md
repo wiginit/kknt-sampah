@@ -10,6 +10,19 @@
 
 ## History
 
+### #19 · 2026-12-12 · standardize lindi, add ember tumpuk variations and advanced theory notes
+
+- Perbaiki dan seragamkan kata `lidi` menjadi `lindi` di seluruh `projects/tuntas-sampah-main/notes/mynotes.md`.
+- Tambahkan poin **5. Variasi Ember Tumpuk (tanpa EM4/BSF & hanya sampah organik)** beserta **Penjelasan AI** (`a, b, c`) mengenai hasil pupuk padat + POC, penggunaan tanpa maggot BSF/EM4, peran sedikit unsur coklat, risiko jika hanya berisi sampah organik, dan solusi minimal rumah tangga.
+- Refine dan jelaskan bagian **Hal teori lebih lanjut** (poin `1–4` dengan penjelasan sains sederhana: proses kimia/biologi air lindi & fotolisis, kelembapan spons diperas & pembuatan kasgot tanpa wajib tanah, aerob vs anaerob, serta pentingnya takaran rasio C:N, aktivator, dan pengenceran).
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 4,583 words (+1,532)
+
+_31,200 words total (+1,532)_
+
+---
+
 ### #18 · 2026-12-12 · expand mynotes.md with molase, brown material, leachate, and comparisons
 
 - Lanjutkan `projects/tuntas-sampah-main/notes/mynotes.md` bagian *Hal yang perlu dicari tahu kembali* dengan penjelasan AI format poin `a, b, c`:
