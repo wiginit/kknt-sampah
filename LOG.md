@@ -10,6 +10,17 @@
 
 ## History
 
+### #20 · 2026-12-12 · add pH meter uses, nutrient lockout, and limits to mynotes.md
+
+- Tambahkan poin **5. Kegunaan, cara pakai, dan batasan pH meter (serta bedanya dengan TDS meter)** pada bagian *Hal teori lebih lanjut* di `projects/tuntas-sampah-main/notes/mynotes.md`.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 5,036 words (+453)
+
+_31,653 words total (+453)_
+
+---
+
 ### #19 · 2026-12-12 · standardize lindi, add ember tumpuk variations and advanced theory notes
 
 - Perbaiki dan seragamkan kata `lidi` menjadi `lindi` di seluruh `projects/tuntas-sampah-main/notes/mynotes.md`.
