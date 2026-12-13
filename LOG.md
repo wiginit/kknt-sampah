@@ -10,6 +10,22 @@
 
 ## History
 
+### #27 · 2026-12-13 · add practice-understanding book draft and guide
+
+- Buat `projects/tuntas-sampah-main/notes/guide-ilmupratekbook.md`: meta-guide penyusunan `drafts/book-praktik.md` (pemahaman praktik pengomposan), sejajar dengan `guide-metodebook.md`.
+- Buat `projects/tuntas-sampah-main/drafts/book-praktik.md`: *body copy* buku pemahaman praktik (empat unsur, perawatan harian, dekomposisi vs fermentasi POC, pengelolaan lanjutan POC, atasi masalah, istilah ringkas).
+- Perbarui `notes/notes.md` (rencana output) dan `outline.md` (bagian 3) agar mencakup buku pemahaman praktik.
+
+**Files**
+- `projects/tuntas-sampah-main/drafts/book-praktik.md` — 1,520 words (+1,520)
+- `projects/tuntas-sampah-main/notes/guide-ilmupratekbook.md` — 700 words (+700)
+- `projects/tuntas-sampah-main/notes/notes.md` — 819 words (+28)
+- `projects/tuntas-sampah-main/outline.md` — 279 words (+71)
+
+_43,580 words total (+2,319)_
+
+---
+
 ### #26 · 2026-12-13 · refactor book-metode.md and update guide/notes/outline structure
 
 - Refaktor `projects/tuntas-sampah-main/drafts/book-metode.md` sesuai arahan terbaru: hapus *Peta Pilihan & Pemilahan Wajib*, seluruh diagram Mermaid, seluruh checklist (`- [ ]`), serta istilah internal (*Gober*, *Buruan Sae*, *Gaslah*); seragamkan struktur tiap metode (*Pembuatan Media → Struktur Media → Cara Memasukkan Sampah → Cara Pengelolaan & Panen → Atasi Masalah*).

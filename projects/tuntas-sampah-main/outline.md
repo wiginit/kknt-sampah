@@ -24,6 +24,17 @@
 3. Pemahaman praktik proses kompos & pengelolaan lanjutan POC
 4. Perbandingan cepat, atasi masalah (*troubleshooting*), dan istilah ringkas
 
+## 3. Draft Buku Pemahaman Praktik (`drafts/book-praktik.md`)
+
+*(Format non-formal, tanpa pembuka/Mermaid/checklist, langsung ke pemahaman praktis: baca → paham → aksi)*
+
+1. Empat unsur penting pengomposan (bahan hijau, bahan coklat, aktivator EM4+molase, kapur dolomit)
+2. Merawat media kompos sehari-hari (kelembapan, udara & suhu, tanda matang)
+3. Proses dekomposisi vs fermentasi POC
+4. Pengelolaan lanjutan air lindi / POC (fotolisis, buka tutup, pengenceran)
+5. Atasi masalah cepat (Benar vs Salah)
+6. Istilah ringkas
+
 ## Open questions
 
 - Buku/media edukasi apa saja yang akan dibuat selain `book-metode.md` (misalnya poster/infografis atau buku pemahaman praktik terpisah)?

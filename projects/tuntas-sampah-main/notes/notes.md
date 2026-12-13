@@ -5,6 +5,7 @@ Proyek ini berfokus pada penyusunan **body copy dan materi edukasi pengomposan s
 ## Rencana Output Buku / Media
 
 - **Buku Metode Pengolahan Sampah** (`drafts/book-metode.md`) — panduan praktis mengelola media kompos & POC (panduan penyusunan *body copy* ada di `notes/guide-metodebook.md`).
+- **Buku Pemahaman Praktik Pengomposan** (`drafts/book-praktik.md`) — pemahaman praktis unsur, perawatan, proses dekomposisi vs fermentasi POC, dan pengelolaan lanjutan POC (panduan penyusunan *body copy* ada di `notes/guide-ilmupratekbook.md`).
 - *(Media edukasi lainnya — dalam perencanaan)*
 
 **Gaya & format buku yang diinginkan:**
