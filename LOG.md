@@ -10,6 +10,23 @@
 
 ## History
 
+### #23 · 2026-12-13 · expand mynotes methods, elements, and add compressed-mynotes
+
+- Buat `projects/tuntas-sampah-main/notes/compressed-mynotes.md`: versi ringkas (TL;DR) dari `mynotes.md` yang menggabungkan inti pembelajaran (EM4, dekomposisi vs fermentasi POC, air lindi/POC, fotolisis, kelembapan, rasio C:N, bahan coklat, molase, kapur dolomit, EM4 jenis, maggot vs belatung liar, gas botol, pH/TDS, aerob vs anaerob, pengaruh jenis bahan, sains cepat, pertanyaan terbuka singkat, dan catatan penting), plus cheat sheet pilih metode dan cara pakai air lindi aman.
+- Tambahkan kolom **Tipe Proses** (`Aerob`, `Anaerob`, atau `Kombinasi`) pada tabel metode terpusat (`a`) dan metode mandiri (`b`) di `projects/tuntas-sampah-main/notes/mynotes.md`.
+- Lengkapi bagian **d. Proses Dekomposisi vs Fermentasi per Metode (*What / Where / When*)** pada poin *1* di `projects/tuntas-sampah-main/notes/mynotes.md`.
+- Lanjutkan bagian **3. Unsur-unsur penting pengomposan** (`a–f`: unsur hijau, unsur coklat, mikroorganisme, tanah, oksigen, dan air/kelembapan) di `projects/tuntas-sampah-main/notes/mynotes.md`.
+- Tambahkan catatan soal **molase** dan **limbah cair dapur (air leri & air kelapa)** beserta cara fermentasi MOL/POC di bawah poin *3.c. Mikroorganisme* pada `projects/tuntas-sampah-main/notes/mynotes.md`.
+- Tambahkan tautan silang antar-bagian terkait di `projects/tuntas-sampah-main/notes/mynotes.md`.
+
+**Files**
+- `projects/tuntas-sampah-main/notes/compressed-mynotes.md` — 2,670 words (+2,670)
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 8,891 words (+1,445)
+
+_38,178 words total (+4,115)_
+
+---
+
 ### #22 · 2026-12-13 · add kapur dolomit and EM4 notes to mynotes.md
 
 - Tambahkan poin **2. Kapur dolomit** (fungsi penetral asam/bau, pemakaian kondisional, hal yang dihindari, serta alasan & cara kerja mengatasi belatung liar) dan **3. EM4 (Effective Microorganism 4)** (jenis pertanian vs peternakan, aktivasi 1×24 jam dengan molase, kesalahan umum, dan alternatif sederhana) setelah poin 1 di bagian *Hal yang perlu dicari tahu kembali* pada `projects/tuntas-sampah-main/notes/mynotes.md`, serta sesuaikan penomoran poin berikutnya (`4–7`).

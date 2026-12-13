@@ -153,7 +153,7 @@ Refine mynotes.md into Indonesian bullet points of what I learned, with open que
 - Jangan menabur berlebihan atau terlalu sering jika komposter dalam kondisi normal/tidak bau, karena kompos bisa menjadi terlalu basa.
 - Pada budidaya **maggot BSF** (atau ember tumpuk yang memakai maggot BSF), hindari menabur dolomit langsung ke media maggot jika tidak diperlukan karena sifatnya basa dan mengeringkan.
 
-**d. Mengapa & bagaimana kapur dolomit membantu mengatasi belatung liar?**
+**d. Mengapa & bagaimana kapur dolomit membantu mengatasi belatung liar?** ([Perbedaan maggot BSF vs belatung liar](#6-perbedaan-maggot-bsf-vs-belatung-liar-lalat-rumah--lalat-hijau))
 - **Mengapa efektif (*why*):** kapur dolomit **bukan racun serangga**, melainkan mengubah kondisi lingkungan yang disukai lalat dan belatung liar:
   1. **Menghilangkan bau asam/busuk (memutus daya tarik lalat):** lalat rumah/lalat hijau tertarik bertelur oleh bau pembusukan asam; sifat **basa** dolomit menetralkan keasaman dan menekan bau tersebut.
   2. **Mengeringkan media yang becek:** bubuk dolomit membantu menyerap kelembapan berlebih di permukaan sampah yang disukai belatung liar.
@@ -223,7 +223,7 @@ Refine mynotes.md into Indonesian bullet points of what I learned, with open que
 - **Benar sebagian, tetapi ada risikonya jika lindi masih "mentah".**
 - **Efek pengenceran:** mencampur air lindi dengan air bersih (umumnya 1:10 hingga 1:20, atau sekitar 5% pada panduan ember tumpuk) memang **menurunkan kepekatan zat terlarut (ppm/TDS)** agar akar tidak terbakar dan **sedikit menggeser pH mendekati netral** karena tercampur air (pH ~7).
 - **Mengapa fotolisis (jemur ±1 bulan) tetap dianjurkan?** Air lindi yang baru keluar dari proses anaerob aktif biasanya masih "mentah": mengandung gas hasil fermentasi, amonia tinggi, asam organik yang belum stabil, bau menyengat, dan potensi patogen. Pengenceran **tidak menghilangkan amonia/patogen tersebut**. Penjemuran dalam botol transparan (fotolisis) membantu mengeluarkan gas perlahan, menstabilkan nutrisi, menghilangkan bau busuk, dan menekan patogen lewat paparan sinar matahari.
-- **Praktik amannya:** jika air lindi masih berbau busuk/menyengat, **matangkan dulu dengan fotolisis**, baru encerkan sebelum disiram.
+- **Praktik amannya:** jika air lindi masih berbau busuk/menyengat, **matangkan dulu dengan fotolisis**, baru encerkan sebelum disiram. ([Proses kimia & biologi fotolisis](#1-proses-kimia--biologi-air-lindi-dari-mentah-hingga-matang-lewat-fotolisis))
 
 **b. Berapa lama waktu mendapatkannya, dan apakah jenis sampah organik memengaruhi hasil?**
 - **Lama waktu:**
@@ -239,7 +239,7 @@ Refine mynotes.md into Indonesian bullet points of what I learned, with open que
 - **Bagus sebagai langkah awal, tetapi belum cukup jika berdiri sendiri.**
 - **Fungsi tes pH:** memastikan cairan berada di rentang aman (**pH 4–9** sesuai standar Permentan 261/2019) agar tidak merusak akar atau mengganggu serapan hara.
 - **Yang tidak bisa dibaca oleh pH:** pH tidak menunjukkan seberapa pekat garam/zat terlarut (itu diukur oleh **TDS/ppm** untuk mencegah akar terbakar), dan tidak mengukur kadar hara NPK maupun patogen.
-- **Kontrol kualitas praktis di rumah tangga/RT:** gabungkan **cek pH (target 4–9) + cek TDS (ppm) + cek fisik** (warna kehitaman, tidak bau busuk menyengat, tidak berminyak). Itu sudah cukup kuat tanpa harus uji laboratorium.
+- **Kontrol kualitas praktis di rumah tangga/RT:** gabungkan **cek pH (target 4–9) + cek TDS (ppm) + cek fisik** (warna kehitaman, tidak bau busuk menyengat, tidak berminyak). Itu sudah cukup kuat tanpa harus uji laboratorium. ([Cara pakai & batasan pH/TDS meter](#5-kegunaan-cara-pakai-dan-batasan-ph-meter-serta-bedanya-dengan-tds-meter))
 
 ---
 
@@ -303,7 +303,7 @@ Refine mynotes.md into Indonesian bullet points of what I learned, with open que
 - **Tetap berjalan, tetapi sering memunculkan 5 kendala:**
   1. **Sangat lambat:** kompos padat bisa memakan waktu 2–3 bulan lebih.
   2. **Becek & bau busuk:** sampah sayur/buah berkadar air tinggi cepat memadat, kekurangan oksigen, lalu membusuk dengan bau menyengat.
-  3. **Mengundang lalat rumah & belatung liar:** bau busuk memancing lalat hijau/lalat rumah bertelur (berbeda dengan maggot BSF). [*Pembahasan terkait*](#6-perbedaan-maggot-bsf-vs-belatung-liar-lalat-rumah--lalat-hijau)
+  3. **Mengundang lalat rumah & belatung liar:** bau busuk memancing lalat hijau/lalat rumah bertelur (berbeda dengan maggot BSF). ([Pembahasan terkait](#6-perbedaan-maggot-bsf-vs-belatung-liar-lalat-rumah--lalat-hijau))
   4. **Lubang dasar mudah tersumbat:** bubur sampah basah mudah menutup lubang ember atas sehingga air lindi macet atau menggenang.
   5. **Air lindi lebih "mentah" & tajam:** lebih keruh, berbau, dan tinggi amonia—sehingga **wajib dimatangkan (fotolisis) + diencerkan** sebelum dipakai ke tanaman.
 
@@ -496,26 +496,42 @@ Bagian ini membahas proses secara ilmiah dengan bahasa yang sederhana dan mudah 
 
 **a. Metode Terpusat (Skala RW / Petugas)**
 
-| Metode | Fokus Pengelolaan Teknis di Lapangan | Waktu Panen |
-| :--- | :--- | :--- |
-| **Bata Terawang (Rumah Daun)** | Susun bata berongga (±1 m³) agar oksigen masuk alami; tutup atap seng supaya air hujan tidak masuk; siram larutan bioaktivator setiap sore; panen dari pintu bawah. | 5 minggu – 3 bulan |
-| **Rumah Kompos & Drum Komposter** | Cacah bahan 3–4 cm; susun berlapis C:N (3:1); semprot EM4+molase aktif (1×24 jam); **aduk 1×/minggu** untuk aerasi agar tidak membusuk bau; tabur **kapur dolomit** bila bau/asam/berbelatung; panen POC dari kran bawah (botol POC-nya perlu dibuka berkala agar gas keluar). | 4–8 minggu |
-| **Komposter Buis Beton (Teba Modern / Biopori Jumbo)** | Tanam buis beton Ø 80–100 cm sedalam ±100 cm; masukkan sampah bertahap; jaga kelembapan, tutup rapat dari hujan/hama, dan cek rutin. | 1–3 bulan |
-| **Biokonversi Maggot (BSF)** | Cacah SOD agar mudah dimakan larva; beri tutup seng bergelombang (celah lalat BSF masuk/keluar); jaga media tidak terlalu becek atau berminyak; pisahkan maggot & kasgot dengan saringan. | 7–14 hari (prepupa 14–24 hari) |
-| **Fermentasi Pakan Ternak (Silase)** | Cacah sayur/hijauan 3–5 cm; layukan hingga kadar air 40–50%; campur dedak + molase + EM4 peternakan; **padatkan tanpa rongga udara** dan **tutup rapat** (anaerob) di tempat teduh; cek warna, aroma asam segar, dan jamur sebelum diberikan. | 7–21 hari |
+| Metode | Tipe Proses | Fokus Pengelolaan Teknis di Lapangan | Waktu Panen |
+| :--- | :--- | :--- | :--- |
+| **Bata Terawang (Rumah Daun)** | **Aerob** (berongga udara) | Susun bata berongga (±1 m³) agar oksigen masuk alami; tutup atap seng supaya air hujan tidak masuk; siram larutan bioaktivator setiap sore; panen dari pintu bawah. | 5 minggu – 3 bulan |
+| **Rumah Kompos & Drum Komposter** | **Aerob** (+ **Anaerob** pada lindi/POC) | Cacah bahan 3–4 cm; susun berlapis C:N (3:1); semprot EM4+molase aktif (1×24 jam); **aduk 1×/minggu** untuk aerasi agar tidak membusuk bau; tabur **kapur dolomit** bila bau/asam/berbelatung; panen POC dari kran bawah (botol POC-nya perlu dibuka berkala agar gas keluar). | 4–8 minggu |
+| **Komposter Buis Beton (Teba Modern / Biopori Jumbo)** | **Aerob** | Tanam buis beton Ø 80–100 cm sedalam ±100 cm; masukkan sampah bertahap; jaga kelembapan, tutup rapat dari hujan/hama, dan cek rutin. | 1–3 bulan |
+| **Biokonversi Maggot (BSF)** | **Aerob** | Cacah SOD agar mudah dimakan larva; beri tutup seng bergelombang (celah lalat BSF masuk/keluar); jaga media tidak terlalu becek atau berminyak; pisahkan maggot & kasgot dengan saringan. | 7–14 hari (prepupa 14–24 hari) |
+| **Fermentasi Pakan Ternak (Silase)** | **Anaerob** (kedap udara) | Cacah sayur/hijauan 3–5 cm; layukan hingga kadar air 40–50%; campur dedak + molase + EM4 peternakan; **padatkan tanpa rongga udara** dan **tutup rapat** (anaerob) di tempat teduh; cek warna, aroma asam segar, dan jamur sebelum diberikan. | 7–21 hari |
 
 **b. Metode Mandiri (Skala Rumah Tangga)**
 
-| Metode | Fokus Pengelolaan Teknis di Lapangan | Waktu Panen |
-| :--- | :--- | :--- |
-| **Pemilahan SOD di Sumber** | Sediakan minimal 3 wadah berlabel (organik, anorganik daur ulang, residu; opsional B3) sejak di dapur sebelum disetor ke petugas Gaslah atau diolah mandiri. | — (harian) |
-| **Kang Empos** | Masukkan karung ke dalam ember bekas cat + gabah + kompos starter + sampah cacah; tutup dengan lapisan tanah lalu tutup rapat embernya; jaga agar tidak terlalu basah/kering. | ±1 bulan |
-| **Ember Tumpuk** | 2 ember 20 L bertingkat (atas berlubang dasar 5–8 mm, bawah berkran); masukkan buah/sayur ke ember atas (+ maggot BSF; EM4+molase opsional); jaga kelembapan (tambah sedikit bahan kering bila becek); panen lindi dari kran bawah (**buka tutup botol lindi tiap 1–2 hari saat fotolisis** agar gas keluar & tidak meledak). | ±4 minggu |
-| **Loseda (Lodong Sesa Dapur)** | Tanam pipa PVC (Ø 4–6/10 inci) sedalam 30–40 cm ke tanah/pot; isi sampah dapur + selingi daun kering + siram aktivator; jangan *overload* (±3 kg/pipa); **buka tutup pipa secara berkala agar gas keluar**; cabut pipa untuk panen kompos. | 1–3 bulan (±2 bulan) |
+| Metode | Tipe Proses | Fokus Pengelolaan Teknis di Lapangan | Waktu Panen |
+| :--- | :--- | :--- | :--- |
+| **Pemilahan SOD di Sumber** | — (persiapan) | Sediakan minimal 3 wadah berlabel (organik, anorganik daur ulang, residu; opsional B3) sejak di dapur sebelum disetor ke petugas Gaslah atau diolah mandiri. | — (harian) |
+| **Kang Empos** | **Aerob** | Masukkan karung ke dalam ember bekas cat + gabah + kompos starter + sampah cacah; tutup dengan lapisan tanah lalu tutup rapat embernya; jaga agar tidak terlalu basah/kering. | ±1 bulan |
+| **Ember Tumpuk** | **Kombinasi** (atas **Aerob**, lindi bawah **Anaerob**) | 2 ember 20 L bertingkat (atas berlubang dasar 5–8 mm, bawah berkran); masukkan buah/sayur ke ember atas (+ maggot BSF; EM4+molase opsional); jaga kelembapan (tambah sedikit bahan kering bila becek); panen lindi dari kran bawah (**buka tutup botol lindi tiap 1–2 hari saat fotolisis** agar gas keluar & tidak meledak). | ±4 minggu |
+| **Loseda (Lodong Sesa Dapur)** | **Aerob** | Tanam pipa PVC (Ø 4–6/10 inci) sedalam 30–40 cm ke tanah/pot; isi sampah dapur + selingi daun kering + siram aktivator; jangan *overload* (±3 kg/pipa); **buka tutup pipa secara berkala agar gas keluar**; cabut pipa untuk panen kompos. | 1–3 bulan (±2 bulan) |
 
 **c. Catatan penting soal "mengaduk" vs "meledak"**
 - **Drum komposter** diaduk 1×/minggu tujuannya untuk **memasukkan oksigen (aerasi)** agar tidak terjadi pembusukan anaerob liar yang bau (drum sudah punya lubang aerasi, jadi umumnya tidak meledak).
-- Yang **berisiko menggembung/meledak** adalah **wadah/botol tertutup rapat berisi cairan fermentasi (air lindi/POC atau larutan EM4+molase)** karena gas $CO_2$/$CH_4$ terperangkap tanpa lubang keluar—sehingga tutup botol perlu dibuka perlahan setiap 1–2 hari sekali, atau disisakan ruang udara 20–30%.
+- Yang **berisiko menggembung/meledak** adalah **wadah/botol tertutup rapat berisi cairan fermentasi (air lindi/POC atau larutan EM4+molase)** karena gas $CO_2$/$CH_4$ terperangkap tanpa lubang keluar—sehingga tutup botol perlu dibuka perlahan setiap 1–2 hari sekali, atau disisakan ruang udara 20–30%. ([Penjelasan detail botol meledak & aerob/anaerob](#3-aerobik-vs-anaerobik-peran-udara-dalam-pengolahan-sampah))
+
+**d. Proses Dekomposisi vs Fermentasi per Metode (*What / Where / When*)**
+
+- **Ringkasan cepat:** hampir semua metode kompos padat di lapangan mengandalkan **dekomposisi (aerob)**; **fermentasi (anaerob)** terjadi khusus pada **silase**, pembuatan **POC**, serta **cairan lindi** di bagian bawah **Ember Tumpuk** dan **Drum Komposter**. ([Perbedaan dasar dekomposisi vs fermentasi POC](#perbedaan-dekomposisi-dan-fermentasi-poc) · [Perbandingan metode mirip](#6-perbedaan-metode-yang-mirip))
+
+| Metode | Proses yang Terjadi | *What* (Apa yang terjadi) | *Where* (Di mana terjadi) | *When* (Kapan berlangsung & tanda selesai) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Bata Terawang (Rumah Daun)** | **Dekomposisi** (Aerob) | Daun kering + bioaktivator diurai mikroba aerob menjadi kompos media tanam. | Di dalam **bilik bata berongga** (±1 m³) beratap seng. | Sejak daun dimasukkan & disiram bioaktivator tiap sore hingga panen dari pintu bawah (**5 minggu – 3 bulan**; matang saat suhu turun & berbau tanah). |
+| **Rumah Kompos & Drum Komposter** | **Dekomposisi** (utama) + **Fermentasi** (lindi) | Bahan C:N diurai mikroba aerob (EM4+molase aktif) menjadi kompos padat; cairan tetesan di dasar terfermentasi anaerob menjadi POC. | Dekomposisi di **dalam drum/bak**; fermentasi lindi di **dasar drum & botol kran bawah**. | Dekomposisi sejak lapis bahan disusun & diaduk 1×/minggu hingga panen (**4–8 minggu**); fermentasi lindi saat menetes hingga matang (**±1 bulan fotolisis**). |
+| **Komposter Buis Beton** | **Dekomposisi** (Aerob) | Sampah organik diurai mikroba tanah & udara menjadi kompos sekaligus resapan air. | Di dalam **lubang buis beton** tanam (Ø 80–100 cm, dalam ±100 cm). | Sejak sampah dimasukkan bertahap & ditutup rapat hingga matang (**1–3 bulan**). |
+| **Biokonversi Maggot (BSF)** | **Dekomposisi biologis** (Aerob oleh larva) | Larva BSF mencerna SOD segar menjadi biomassa maggot dan residu padat (**kasgot**). | Di dalam **bak/biopond BSF** terlindung atap seng bergelombang. | Sejak SOD cacah diberikan ke larva hingga panen maggot/kasgot (**7–14 hari**; prepupa **14–24 hari**). |
+| **Silase (Pakan Ternak)** | **Fermentasi** (Anaerob) | Mikroba **EM4 peternakan + molase** memfermentasi sayur/hijauan secara asam laktat menjadi pakan ternak awet beraroma asam segar. | Di dalam **wadah/drum tertutup rapat** tanpa rongga udara di tempat teduh. | Sejak bahan layu dipadatkan & ditutup kedap udara hingga siap diberikan ke ternak (**7–21 hari**; tercium aroma asam segar, tidak berjamur). |
+| **Pemilahan SOD di Sumber** | — *(Persiapan)* | Pemisahan sampah organik dapur dari anorganik & residu sebelum masuk proses pengolahan. | Di **dapur/rumah warga** (minimal 3 wadah terpisah). | **Setiap hari** sebelum disetor ke Gaslah atau diolah mandiri. |
+| **Kang Empos** | **Dekomposisi** (Aerob) | Sampah dapur cacah diurai mikroba starter kompos & udara di sela gabah/tanah menjadi kompos padat. | Di dalam **karung di dalam ember bekas cat** (beralas gabah & kompos starter, tertutup tanah). | Sejak sampah dimasukkan & ditutup lapisan tanah hingga panen (**±1 bulan**). |
+| **Ember Tumpuk** | **Dekomposisi** (atas) + **Fermentasi** (bawah) | Di atas, maggot BSF/mikroba mengurai buah/sayur menjadi kompos/kasgot; di bawah, cairan tetesan terfermentasi anaerob menjadi **air lindi (POC)**. | Dekomposisi di **ember atas** (berlubang dasar); fermentasi di **ember bawah** (berkran) & **botol lindi**. | Dekomposisi hingga panen padat (**±4 minggu**); fermentasi lindi sejak cairan menetes hingga matang di botol (**±1 bulan fotolisis**). |
+| **Loseda (Lodong Sesa Dapur)** | **Dekomposisi** (Aerob) | Sampah dapur + daun kering + aktivator diurai mikroba & organisme tanah menjadi kompos padat. | Di dalam **pipa PVC/paralon** yang ditanam 30–40 cm ke tanah/pot. | Sejak sampah dimasukkan bertahap (tanpa *overload* ±3 kg/pipa) hingga pipa dicabut (**1–3 bulan**, rata-rata **±2 bulan**). |
 
 ---
 
@@ -529,7 +545,7 @@ Bagian ini membahas proses secara ilmiah dengan bahasa yang sederhana dan mudah 
 **a. Unsur Coklat / Karbon (C): *Egg tray*, daun kering, sekam, kardus polos**
 - **Kenapa masuk unsur Karbon (C)?** Bahan-bahan kering dan berserat ini tersusun dari **selulosa dan lignin** (serat tumbuhan/kayu) yang kaya atom **Karbon (C)**.
   - ***Egg tray* (kertas daur ulang tanpa lapisan plastik/lilin):** berasal dari bubur kertas (*pulp*) kayu, sehingga mudah hancur bila dirobek kecil, cepat menyerap air berlebih dari sampah dapur, dan memberi rongga udara.
-  - **Daun kering:** kadar airnya sudah sangat rendah dan kaya serat karbon—membantu mencegah tumpukan memadat/becek sekaligus menjadi sumber energi ("nasi/kalori") bagi mikroba pengurai.
+  - **Daun kering:** kadar airnya sudah sangat rendah dan kaya serat karbon—membantu mencegah tumpukan memadat/becek sekaligus menjadi sumber energi ("nasi/kalori") bagi mikroba pengurai. ([Fungsi bahan coklat & cek suhu/kelembapan](#4-bahan-coklat-unsur-karbon))
 
 **b. Unsur Hijau / Nitrogen (N): Sisa sayuran, kulit buah, sisa makanan**
 - **Kenapa masuk unsur Nitrogen (N)?** Bahan organik yang masih segar, lunak, dan berair umumnya kaya **protein, asam amino, dan klorofil**, yang banyak mengandung unsur **Nitrogen (N)** serta mineral lain (seperti Kalium dan Fosfor).
@@ -541,5 +557,66 @@ Bagian ini membahas proses secara ilmiah dengan bahasa yang sederhana dan mudah 
   - **Yang perlu diwaspadai (efek asam & antimikroba):** *limonene* dan asam sitrat dalam jumlah **terlalu banyak** bersifat **menghambat mikroba pengurai** dan membuat media/air lindi menjadi **terlalu asam** (juga kurang disukai maggot BSF atau cacing jika terlalu dominan).
   - **Kesimpulan praktis:** kulit/sisa jeruk **aman dan bagus sebagai campuran** (porsi wajar, dicacah kecil, dicampur sampah sayur/buah lain dan bahan coklat), tetapi **jangan mendominasi** isi komposter.
 
+---
+
+#### ***3. Unsur-unsur penting pengomposan***
+
+- Apa saja unsur utama yang wajib ada agar proses pengomposan berjalan lancar, cepat matang, dan tidak berbau busuk?
+
+**Penjelasan AI:**
+
+**a. Unsur Hijau (Nitrogen / N)**
+- **Contoh bahan:** sisa sayuran, kulit/sisa buah, sisa nasi/makanan segar, rumput hijau, atau ampas kopi/teh.
+- **Fungsi:** menjadi **"lauk/protein"** bagi mikroba agar cepat berkembang biak dan aktif mengurai sampah.
+- **Catatan praktis:** cacah ukuran **3–4 cm** agar cepat lapuk; batasi sisa daging, ikan, atau minyak berlebih pada komposter rumah tangga karena memicu bau busuk dan lalat liar. ([Rasio C:N & porsi bahan](#4-mengapa-takaran--rasio-penting-dalam-pembuatan-kasgotkompos-dan-air-lindi))
+
+**b. Unsur Coklat (Karbon / C)**
+- **Contoh bahan:** daun kering, sekam/gabah, serbuk gergaji, sobekan kardus polos/*egg tray* kertas, atau ranting kecil.
+- **Fungsi:** menjadi **"nasi/energi"** bagi mikroba, menyerap kelebihan air dari sampah dapur basah, serta menjaga rongga udara agar tumpukan tidak memadat dan bau.
+- **Catatan praktis:** pada pengomposan mikroba biasa (seperti Drum Komposter), gunakan perbandingan volume bahan coklat : hijau sekitar **3:1**. ([Detail bahan coklat](#4-bahan-coklat-unsur-karbon) · [Alasan masuk unsur C](#2-material-kompos-kandungan-c--n-serta-cek-fakta-kulit-jeruk))
+
+**c. Mikroorganisme (Pengurai / Bioaktivator)**
+- **Contoh:**
+  - **EM4** (botol kuning **Pertanian** untuk kompos/POC; botol coklat **Peternakan** untuk silase) — perlu diaktifkan dulu dengan **molase/gula merah + air selama 1×24 jam** ([Pembahasan terkait jika tidak](#3-em4-effective-microorganism-4)).
+  - **MOL (Mikroorganisme Lokal):** cairan starter buatan sendiri dari fermentasi bahan lokal (seperti air cucian beras/leri, bonggol pisang, atau buah busuk + gula/molase).
+  - **Starter alami:** sedikit kompos jadi atau tanah subur.
+  - **Pengurai makro (tambahan):** **maggot BSF** dan cacing tanah yang mempercepat penghancuran sampah organik segar.
+- **Fungsi:** mempercepat penguraian bahan organik dan menekan pertumbuhan bakteri pembusuk liar.
+
+  > Catatan tambahan di bawah ini masih berkaitan dengan mikroorganisme karena molase dan limbah cair dapur (air leri/air kelapa) berperan sebagai sumber energi dan media untuk mengaktifkan maupun menumbuhkan mikroba pengurai.
+
+- **Catatan penting soal bahan pendukung cair:**
+  - **Molase (tetes tebu):** ([Detail lengkap molase](#1-molase))
+    - Bukan termasuk **unsur hijau (N)** karena isinya hampir murni gula/karbohidrat (C), bukan protein.
+    - Molase **saja** tidak bisa disebut **bioaktivator/mikroorganisme** karena tidak mengandung mikroba hidup; perannya hanya sebagai **makanan/sumber energi** untuk membangunkan mikroba (seperti EM4 atau MOL).
+    - Jika disiram tanpa mikroba, gula hanya akan memancing bakteri liar, semut, atau lalat.
+  - **Limbah cair dapur (air cucian beras / leri & air kelapa):**
+    - Bukan unsur hijau maupun unsur coklat padat, melainkan **media cair kaya pati/gula & mineral** sebagai **bahan baku pembuat MOL/POC**.
+    - **Saat masih segar (mentah, baru dari dapur):**
+      - *Asal & bentuknya:* air leri berasal dari bilasan mencuci beras (mengandung tepung/pati halus, vitamin B, dan mineral), sedangkan air kelapa berasal dari buah kelapa (mengandung gula alami dan kalium).
+      - *Manfaatnya:* masih berupa **air nutrisi/makanan mentah**—belum menjadi bioaktivator penuh, tetapi bisa langsung dipakai secukupnya untuk membantu menyuburkan tanah dan memberi makanan bagi mikroba tanah.
+      - *Yang harus diperhatikan:* **jangan dituang terlalu banyak** ke komposter padat (bikin becek dan bau busuk) maupun ke pot tanaman (gula/pati mentah yang menumpuk bisa mengundang semut, lalat, dan jamur); selain itu **jangan dibiarkan mengendap mentah terlalu lama** karena cepat basi dan bau.
+    - **Proses fermentasi menjadi MOL (bioaktivator) atau POC (pupuk cair):**
+      1. Masukkan air leri/air kelapa ke botol atau jeriken bersih (sisakan **20–30% ruang kosong** di atas untuk gas).
+      2. Campurkan sedikit **gula merah cair / molase** (±1–2 sendok makan per liter) sebagai makanan awal mikroba (boleh ditambah sedikit EM4/ragi bila ada).
+      3. **Tutup wadah** dan simpan di tempat teduh selama **±7–14 hari**.
+      4. **Buka tutup botol sebentar setiap 1–2 hari** untuk mengeluarkan gas agar botol tidak menggembung atau meledak.
+      5. **Tanda berhasil:** muncul aroma **asam segar seperti tape** (bukan bau busuk menyengat).
+    - **Cara pakai setelah difermentasi:** sebagai **MOL** disemprotkan secukupnya ke tumpukan komposter; sebagai **POC** wajib diencerkan dulu dengan air bersih (misalnya **1:10**) sebelum disiram ke tanah sekitar akar tanaman.
+
+**d. Tanah**
+- **Fungsi dalam pengomposan:**
+  1. **Starter mikroba alami:** mengandung beragam mikroorganisme pengurai bawaan.
+  2. **Penutup & penahan bau/lalat:** ditaburkan tipis di lapisan atas (seperti pada **Kang Empos** atau komposter rumahan) agar bau tidak keluar dan lalat tidak bertelur.
+  3. **Campuran media tanam:** saat kompos/kasgot sudah panen, dicampur dengan tanah (mis. 1:1 atau 2:1) agar gembur dan siap ditanami.
+- **Catatan:** tidak wajib pada budidaya **maggot BSF / kasgot murni**, tetapi sangat membantu pada komposter mikroba konvensional. ([Detail perlu tidaknya tanah pada kompos & kasgot](#2-kelembapan-spons-diperas-kualitas-komposkasgot-dan-perlu-tidaknya-tanah))
+
+**e. Oksigen (Udara / Aerasi)**
+- **Peran:** menentukan arah proses (**aerob vs anaerob**):
+  - **Aerob (dengan oksigen):** dibutuhkan untuk pengomposan padat (**Bata Terawang, Drum Komposter, Buis Beton, Kang Empos, Loseda**) agar mikroba bekerja optimal, suhu hangat, dan hasilnya berbau tanah (tidak bau busuk). Dijaga dengan rongga udara wadah, bahan coklat, dan pengadukan berkala.
+  - **Anaerob (tanpa oksigen):** hanya dipakai secara **terkontrol** untuk fermentasi **Silase** atau **POC/lindi** di wadah tertutup rapat. Jika terjadi secara **liar** karena sampah padat tergenang air, muncul bau menyengat ($NH_3$, $H_2S$) dan belatung liar. ([Penjelasan lengkap aerob vs anaerob](#3-aerobik-vs-anaerobik-peran-udara-dalam-pengolahan-sampah))
+
+**f. Air / Kelembapan (Pelengkap penting)**
+- **Kondisi ideal:** lembap seperti **"spons diperas"** (kadar air ±40–60%)—cukup basah agar mikroba bisa hidup dan bergerak, tetapi tidak menggenang agar oksigen tetap bisa masuk. ([Mengapa kelembapan spons diperas penting](#2-kelembapan-spons-diperas-kualitas-komposkasgot-dan-perlu-tidaknya-tanah))
 
  
