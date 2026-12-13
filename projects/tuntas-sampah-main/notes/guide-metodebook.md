@@ -8,11 +8,11 @@ Dokumen ini adalah **panduan (meta-guide)** untuk menyusun `drafts/book-metode.m
 ## 0. Tujuan & Prinsip
 
 Menyusun *body copy* dan struktur buku panduan metode pengolahan sampah yang:
-- **Bukan buku formal:** tanpa bab *Pendahuluan* panjang atau basa-basi akademik—langsung masuk ke poin praktik.
-- **Alur *baca → paham → aksi*:** ditujukan untuk warga dan petugas praktisi langsung di lapangan; bukan sekadar membaca teori, melainkan membaca untuk langsung mengerti apa yang harus dilakukan dan langsung mempraktikkannya.
-- **Fokus pada *body copy*:** kalimat padat, jelas, langsung ke aksi (langkah bernomor), dan siap dipindahkan ke desain buku asli.
-- **Struktur ringkas & jelas:** alur bagian mengikuti prioritas lapangan di `notes/notes.md`.
-- **Visual secukupnya untuk pengembangan:** diagram **Mermaid** dipakai untuk membantu keterbacaan (*readability*) saat penyusunan dan review konten sebelum masuk ke desain visual asli; penanda foto/ilustrasi (`![...]`) cukup sebagai *placeholder* kebutuhan gambar.
+- **Bukan buku formal & tanpa pembuka panjang:** tanpa bab *Pendahuluan*, tanpa *Peta Pilihan*, dan tanpa bab *Pemilahan* terpisah—langsung masuk ke metode yang dicari warga/petugas pendamping.
+- **Alur *baca → paham → aksi*:** buku ini mendampingi petugas saat mengedukasi warga di lapangan, sehingga warga bisa langsung mencari metode yang diinginkan dan melihat cara membuat, mengisi, mengelola, hingga memanennya.
+- **Fokus penuh pada *body copy*:** kalimat padat, jelas, langsung ke aksi, dan siap dipindahkan ke desain buku asli.
+- **Tanpa Mermaid & tanpa Checklist:** tidak memakai diagram Mermaid dan tidak memakai daftar centang (`- [ ]`) di dalam buku; penanda foto/ilustrasi (`![...]`) cukup sebagai *placeholder* kebutuhan gambar untuk buku asli.
+- **Tanpa istilah internal program:** hindari penyebutan istilah internal (seperti *Gober*, *Buruan Sae*, *Gaslah*); gunakan bahasa umum yang langsung dipahami warga (misalnya *petugas*, *media tanam kebun*).
 
 **Prinsip penulisan:** *less teori, more praktek*; bahasa Indonesia sederhana, ramah warga, langsung ke aksi, dan minim istilah asing tanpa penjelasan.
 
@@ -25,7 +25,7 @@ flowchart TD
     A["a Tentukan scope & audience"] --> B["b Pangkas & pilah data dari notes/"]
     B --> C["c Susun struktur bab buku"]
     C --> D["d Tulis body copy per metode"]
-    D --> E["e Tambah Mermaid (bantu baca dev) & penanda foto"]
+    D --> E["e Tambah penanda slot foto & tabel ringkas"]
     E --> F["f Review teknis & uji coba"]
     F --> G["g Finalisasi & simpan checkpoint"]
 ```
@@ -46,32 +46,29 @@ flowchart TD
 - Sumber rujukan: `notes/reference.md` (buku/panduan) dan `notes/mynotes.md` (pemahaman praktik & detail teknis).
 - Rangkum per metode menjadi *body copy* inti: tujuan/hasil, bahan, langkah praktis, catatan kunci, dan kendala lapangan.
 
-### c) Susun struktur bagian buku (langsung ke praktik)
-Hindari bab pembuka formal; langsung mulai dari peta pilihan cepat & aksi praktik:
+### c) Susun struktur bagian buku (langsung ke metode)
+Langsung mulai dari metode yang dicari warga/petugas tanpa pembuka formal:
 
-```mermaid
-flowchart LR
-    A["Peta Pilihan Cepat"] --> B["Pemilahan SOD"]
-    B --> C["Praktik Skala RW"]
-    C --> D["Praktik Skala Rumah Tangga"]
-    D --> E["Pemahaman Praktik & Atasi Masalah"]
-    E --> F["Perbandingan & Istilah Ringkas"]
-```
+1. **Praktik Skala RW** (Bata Terawang, Komposter Buis Beton)
+2. **Praktik Skala Rumah Tangga** (Kang Empos, Drum Komposter, Loseda, Ember Tumpuk)
+3. **Pemahaman Praktik Proses Kompos & Pengelolaan POC** (4 unsur penting, perawatan harian, pengelolaan lanjutan air lindi)
+4. **Perbandingan Cepat, Atasi Masalah, & Istilah Ringkas**
 
 ### d) Tulis *body copy* per metode dengan template
 Template *body copy* tiap metode:
-1. **Tujuan & Hasil Akhir** (kompos padat atau kompos + POC)
-2. **Bahan & Alat**
-3. **Langkah Praktis** (*body copy* bernomor, singkat, dan jelas)
-4. **Diagram Alur (Mermaid)** — opsional sebagai alat bantu keterbacaan saat pengembangan
-5. **Checklist / Poin Kunci**
-6. **Kendala Lapangan (*Troubleshooting*)**
-7. **Penanda Slot Foto/Ilustrasi** `![...]` (catatan kebutuhan visual untuk buku asli)
+1. **Tujuan & Hasil** (kompos padat atau kompos + POC) + **Estimasi Panen**
+2. **Bahan/Alat**
+3. **Pembuatan Media** (persiapan wadah/unit & susunan awal)
+4. **Struktur Media** (susunan lapisan dari dasar ke atas dan fungsi tiap lapisan)
+5. **Cara Memasukkan Sampah Organik** (aturan pengisian harian + penutup unsur coklat)
+6. **Cara Pengelolaan & Panen** (perawatan berkala per X hari, tanda matang berdurasi X, dan cara mengambil hasil kompos/POC)
+7. **Atasi Masalah** (*troubleshooting* ringkas)
+8. **Penanda Slot Foto/Ilustrasi** `![...]` (catatan kebutuhan visual untuk buku asli)
 
-### e) Peran visualisasi saat pengembangan
-- **Mermaid:** dipakai untuk mempermudah penulis dan tim membaca alur proses/struktur selama tahap *drafting*, bukan sebagai hasil cetak akhir.
-- **Tabel:** dipakai untuk perbandingan ringkas metode atau takaran.
-- **Slot foto:** `![Ilustrasi ...](images/nama.png)` sebagai penanda aset visual yang disediakan pengguna. Jangan generate gambar otomatis.
+### e) Penanda visual & tabel
+- **Tanpa diagram Mermaid** di dalam `book-metode.md`.
+- **Tabel:** dipakai hanya untuk ringkasan unsur, perbandingan metode, dan *Benar vs Salah*.
+- **Slot foto:** `![Foto: ...](images/nama.png)` sebagai penanda aset visual yang disediakan pengguna. Jangan generate gambar otomatis.
 
 ### f) Review teknis & uji coba
 - Review dengan pendamping (Pak Aang) & pengurus RW.
@@ -88,10 +85,10 @@ Template *body copy* tiap metode:
 
 ```mermaid
 flowchart LR
-    A["Tujuan & Hasil"] --> B["Bahan/Alat"]
-    B --> C["Body Copy Langkah 1..n"]
-    C --> D["Mermaid (Bantu Baca Dev)"]
-    D --> E["Checklist & Troubleshooting"]
+    A["Tujuan & Bahan"] --> B["Pembuatan & Struktur Media"]
+    B --> C["Cara Memasukkan Sampah"]
+    C --> D["Pengelolaan & Panen"]
+    D --> E["Atasi Masalah"]
     E --> F["Penanda Slot Foto"]
 ```
 

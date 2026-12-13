@@ -11,19 +11,18 @@
 
 ## 2. Draft Buku Panduan Metode (`drafts/book-metode.md`)
 
-*(Format non-formal, langsung ke poin praktik: baca → paham → aksi)*
+*(Format non-formal, tanpa pembuka/Mermaid/checklist, langsung ke metode & praktik: baca → paham → aksi)*
 
-1. Peta pilihan cepat & pemilahan SOD di sumber (wajib)
-2. Praktik Skala RW (fokus kompos padat)
+1. Praktik Skala RW (fokus kompos padat)
    - Bata Terawang (Rumah Daun)
    - Komposter Buis Beton (3 lubang per RW)
-3. Praktik Skala Rumah Tangga (urutan relevansi lapangan)
+2. Praktik Skala Rumah Tangga (urutan relevansi lapangan)
    - Kang Empos
    - Drum Komposter *(+ pengelolaan lanjutan POC air lindi)*
    - Loseda (Lodong Sesa Dapur)
    - Ember Tumpuk *(+ pengelolaan lanjutan POC air lindi)*
-4. Pemahaman praktik proses kompos (unsur penting, takaran awal, dekomposisi vs fermentasi POC)
-5. Perbandingan metode, atasi masalah (*troubleshooting*), dan istilah ringkas
+3. Pemahaman praktik proses kompos & pengelolaan lanjutan POC
+4. Perbandingan cepat, atasi masalah (*troubleshooting*), dan istilah ringkas
 
 ## Open questions
 

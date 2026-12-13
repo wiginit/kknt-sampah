@@ -8,9 +8,10 @@ Proyek ini berfokus pada penyusunan **body copy dan materi edukasi pengomposan s
 - *(Media edukasi lainnya — dalam perencanaan)*
 
 **Gaya & format buku yang diinginkan:**
-- **Bukan buku formal** (tanpa bab *Pendahuluan* panjang atau gaya penulisan akademik).
-- **Langsung ke poin praktik:** ditujukan untuk warga dan petugas praktisi langsung di lapangan.
+- **Bukan buku formal** (tanpa bab *Pendahuluan*, *Peta Pilihan*, atau *Pemilahan* terpisah). Buku ini mendampingi petugas saat mengedukasi warga, sehingga pembaca langsung membuka metode yang dicari.
+- **Langsung ke poin praktik:** ditujukan untuk warga dan petugas praktisi langsung di lapangan, dengan struktur per metode yang jelas (*Pembuatan Media → Struktur Media/Lapisan → Cara Memasukkan Sampah → Pengelolaan & Panen → Atasi Masalah*).
 - **Alur *baca → paham → aksi*:** bukan untuk sekadar membaca teori, melainkan membaca agar langsung mengerti apa yang perlu dilakukan dan langsung mempraktikkannya.
+- **Bersih & fokus *body copy*:** tanpa diagram Mermaid, tanpa checklist (`- [ ]`), dan tanpa penyebutan istilah internal program (seperti *Gober*, *Buruan Sae*, *Gaslah*) di dalam isi buku; cukup teks praktis + penanda slot foto.
 
 ---
 

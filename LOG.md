@@ -10,6 +10,21 @@
 
 ## History
 
+### #26 · 2026-12-13 · refactor book-metode.md and update guide/notes/outline structure
+
+- Refaktor `projects/tuntas-sampah-main/drafts/book-metode.md` sesuai arahan terbaru: hapus *Peta Pilihan & Pemilahan Wajib*, seluruh diagram Mermaid, seluruh checklist (`- [ ]`), serta istilah internal (*Gober*, *Buruan Sae*, *Gaslah*); seragamkan struktur tiap metode (*Pembuatan Media → Struktur Media → Cara Memasukkan Sampah → Cara Pengelolaan & Panen → Atasi Masalah*).
+- Perbarui `notes/guide-metodebook.md`, `notes/notes.md`, dan `outline.md` agar selaras dengan gaya dan struktur buku terbaru.
+
+**Files**
+- `projects/tuntas-sampah-main/drafts/book-metode.md` — 3,173 words (+463)
+- `projects/tuntas-sampah-main/notes/guide-metodebook.md` — 691 words (+89)
+- `projects/tuntas-sampah-main/notes/notes.md` — 791 words (+79)
+- `projects/tuntas-sampah-main/outline.md` — 208 words (-11)
+
+_41,261 words total (+620)_
+
+---
+
 ### #25 · 2026-12-13 · draft book-metode.md body copy following notes.md priorities
 
 - Susun draft *body copy* dan kerangka struktur buku panduan metode di `projects/tuntas-sampah-main/drafts/book-metode.md` mengikuti `notes/notes.md` dan `notes/guide-metodebook.md` (format non-formal langsung ke poin praktik *baca → paham → aksi*, prioritas skala RW & rumah tangga, pemahaman praktik kompos + pengelolaan lanjutan POC, perbandingan cepat, *troubleshooting*, dan istilah ringkas).

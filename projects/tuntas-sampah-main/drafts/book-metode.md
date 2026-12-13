@@ -1,147 +1,103 @@
 # Buku Panduan Praktis Metode Pengolahan Sampah Organik (`book-metode.md`)
 
 **Status:** Draft *body copy* & kerangka struktur buku (`drafts/`)  
-**Target Pembaca:** Warga, pengurus RW, serta petugas lapangan (Gober/Gaslah)  
-**Alur Baca:** **Baca → Paham → Langsung Praktik** *(tanpa teori berat, langsung ke aksi)*  
-**Catatan Visual:** Diagram **Mermaid** dipakai untuk membantu alur baca saat pengembangan; penanda `![...]` adalah slot foto/ilustrasi untuk buku asli.
+**Target Pembaca:** Warga, pengurus RW, dan petugas lapangan  
+**Alur Baca:** **Baca → Paham → Langsung Praktik** *(langsung ke metode yang dicari, tanpa pembuka panjang)*  
+**Catatan Visual:** Penanda `![...]` adalah slot foto/ilustrasi untuk buku asli.
 
 ---
 
-## 1. Peta Pilihan Cepat & Pemilahan Wajib
-
-### 1.1 Pilih Metode Sesuai Skala & Kebutuhan
-
-```mermaid
-flowchart TD
-    A["Mulai: Sampah Organik"] --> B{"Skala Pengolahan?"}
-    B -->|"Skala RW / Petugas"| C["Fokus Kompos Padat"]
-    B -->|"Skala Rumah Tangga"| D["Pilih Sesuai Lahan & Alat"]
-
-    C --> C1["Bata Terawang (Rumah Daun)"]
-    C --> C2["Komposter Buis Beton (3 Lubang/RW)"]
-
-    D --> D1["Kang Empos (Paling mudah & minim alat)"]
-    D --> D2["Drum Komposter (Kapasitas sedang + POC)"]
-    D --> D3["Loseda (Lahan/pot sempit, ±3 kg/pipa)"]
-    D --> D4["Ember Tumpuk (Panen kompos + POC rutin)"]
-```
-
-![Ilustrasi: peta pilihan cepat metode skala RW dan rumah tangga](images/peta-pilihan-cepat.png)
-
-### 1.2 Pemilahan Sampah di Sumber (Wajib Sebelum Mengolah)
-
-**Tujuan:** Memisahkan Sampah Organik Dapur (SOD) dari plastik/residu sejak dari dapur agar kompos tidak tercemar dan mudah diolah.
-
-**Bahan/Alat:** 3 wadah terpisah berlabel (**Organik**, **Anorganik Daur Ulang**, **Residu**) + wadah khusus B3 bila ada.
-
-**Langkah Praktik:**
-1. Siapkan 3 wadah berlabel di dapur atau pekarangan rumah.
-2. Pilah sampah setiap hari langsung saat membuang:
-   - **Organik:** sisa sayur, kulit buah, sisa makanan, daun kering.
-   - **Anorganik Daur Ulang:** botol plastik, kardus bersih, kaleng, kaca.
-   - **Residu & B3:** popok sekali pakai, tisu kotor, pembalut, baterai, lampu.
-3. Olah sampah organik secara mandiri di rumah atau setorkan ke petugas **Gaslah** / komposter RW.
-
-```mermaid
-flowchart LR
-    A["Sampah Rumah Tangga"] --> B{"Pilah di Dapur"}
-    B -->|"Organik (SOD & Daun)"| C["Komposter Rumah / RW"]
-    B -->|"Anorganik Daur Ulang"| D["Bank Sampah / Pengepul"]
-    B -->|"Residu"| E["Angkut ke TPA"]
-```
-
-**Poin Kunci:**
-- Tempel stiker/gambar contoh di tiap wadah agar seluruh anggota keluarga tidak salah buang.
-- Tutup rapat wadah sampah organik dan kosongkan rutin setiap hari agar tidak bau.
-
-![Foto: tiga wadah pemilahan sampah di rumah tangga](images/pemilahan-sod.png)
-
----
-
-## 2. Praktik Skala RW (Fokus Kompos Padat)
+## 1. Praktik Skala RW (Fokus Kompos Padat)
 
 > **Catatan Hasil:** Kedua metode skala RW di bawah ini difokuskan untuk menghasilkan **kompos padat** yang langsung menyuburkan tanah dan media tanam (tidak perlu diperumit menjadi pupuk cair).
 
-### 2.1 Bata Terawang (Rumah Daun)
+### 1.1 Bata Terawang (Rumah Daun)
 
-**Tujuan & Hasil:** Mengolah daun kering sapuan petugas (Gober) dan sampah organik warga dalam jumlah besar menjadi **kompos padat** untuk media tanam kebun (seperti bedengan sayuran di Buruan Sae).  
+**Tujuan & Hasil:** Mengolah daun kering dan sampah organik warga dalam jumlah besar menjadi **kompos padat** untuk media tanam kebun.  
 **Estimasi Panen:** 5 minggu – 3 bulan.
 
 **Bahan/Alat:**
 - Bak susunan bata merah berongga (±1 m³) dengan pintu panen kecil di bawah
 - Atap penutup seng/asbes agar air hujan tidak masuk
-- Daun kering dan sampah organik harian
+- Daun kering, sekam/bahan kering kasar, kotoran hewan atau kompos starter (opsional)
+- Sampah organik harian (sisa sayur, kulit buah, daun)
 - Larutan bioaktivator (EM4 + molase yang sudah diaktifkan 1×24 jam)
 
-**Langkah Praktik:**
-1. Pastikan bak bata berongga memiliki atap penutup agar tumpukan tidak tergenang hujan.
-2. Masukkan daun kering hasil sapuan dan sampah organik warga setiap hari ke dalam bak.
-3. Siramkan atau semprotkan larutan bioaktivator secara merata setiap sore agar penguraian cepat berjalan.
-4. Jaga kelembapan tumpukan (lembap seperti spons diperas, tidak becek).
-5. Panen kompos matang melalui pintu bawah setelah ±5 minggu (atau 2–3 bulan bila volume penuh).
+**Pembuatan Media:**
+1. Bangun bak dari susunan bata merah yang diberi celah rongga antar bata agar udara (oksigen) bisa masuk alami.
+2. Buat pintu panen kecil di bagian bawah bak untuk mengambil kompos matang, dan pasang atap penutup di atasnya agar tidak kehujanan.
+3. Siapkan susunan lapisan awal di dalam bak sebelum pengisian rutin harian.
 
-```mermaid
-flowchart LR
-    A["Siapkan bak bata berongga + atap"] --> B["Masukkan daun kering & organik harian"]
-    B --> C["Siram bioaktivator tiap sore"]
-    C --> D["Panen lewat pintu bawah (5 minggu–3 bulan)"]
-```
+**Struktur Media (dari dasar ke atas):**
+1. **Lapisan 1 (Dasar):** daun kering sebagai alas agar tidak langsung menggenang di tanah/lantai.
+2. **Lapisan 2:** sekam atau bahan kering kasar lain untuk membantu rongga udara dan menahan air berlebih.
+3. **Lapisan 3:** kotoran hewan matang atau kompos jadi sebagai *starter* (bibit mikroba pengurai).
+4. **Lapisan 4:** daun kering / unsur coklat sebagai penahan di bagian bawah sampah basah.
+5. **Lapisan 5:** sampah organik dapur (unsur hijau seperti sisa sayur dan kulit buah).
+6. **Lapisan 6 (Penutup atas):** daun kering / unsur coklat lagi.
 
-**Checklist:**
-- [ ] Rongga antar bata tidak tertutup rapat (oksigen masuk lancar)
-- [ ] Atap penutup terpasang baik saat hujan
-- [ ] Penyiraman aktivator rutin dilakukan
+> **Kenapa Lapisan 4 & 6 mengapit Lapisan 5?** Kedua lapisan unsur coklat ini berfungsi menekan dan menyelimuti sampah organik basah agar baunya tidak keluar, lalat tidak datang bertelur, air berlebih terserap, dan rasio Karbon–Nitrogen tetap seimbang.
+
+**Cara Memasukkan Sampah Organik:**
+1. Tuangkan sampah organik dapur dari bagian atas bak (sebaiknya sudah dicacah kecil agar cepat lapuk).
+2. Setelah menuangkan sampah basah, segera tutup permukaannya dengan lapisan unsur coklat (daun kering atau sekam) agar bau tertahan dan keseimbangan karbon–nitrogen terjaga.
+3. Siramkan atau semprotkan larutan bioaktivator secara merata setelah pengisian.
+
+**Cara Pengelolaan & Panen:**
+1. **Perawatan rutin (tiap 1–2 hari / setiap sore):** siramkan larutan bioaktivator secukupnya bila tumpukan terlihat kering; jaga kelembapan agar terasa lembap seperti spons diperas (tidak becek).
+2. **Pengecekan suhu (tiap minggu):** saat proses penguraian aktif, bagian tengah tumpukan terasa hangat.
+3. **Panen (setelah 5 minggu – 3 bulan):** kompos siap diambil jika suhunya sudah kembali dingin (suhu ruang), berwarna coklat kehitaman, teksturnya remah, dan berbau seperti tanah. Buka pintu panen di bagian bawah bak dan ambil kompos matang dari bawah (tumpukan baru di atas tetap berlanjut).
 
 **Atasi Masalah:**
 - **Tumpukan terlalu kering & lambat lapuk** → siram air + aktivator lebih merata.
-- **Muncul bau busuk** → cek apakah ada sampah basah menumpuk tanpa daun kering; tambah lapisan daun kering dan kurangi siraman air.
+- **Muncul bau busuk** → sampah basah menumpuk tanpa unsur coklat; tambah lapisan daun kering di atasnya dan kurangi siraman air.
 
-![Foto: unit Bata Terawang dan proses pengisian daun kering](images/bata-terawang.png)
+![Foto: unit Bata Terawang dan susunan lapisan media](images/bata-terawang.png)
 
 ---
 
-### 2.2 Komposter Buis Beton (3 Lubang per RW / Teba Modern)
+### 1.2 Komposter Buis Beton (3 Lubang per RW)
 
 **Tujuan & Hasil:** Mengolah sampah organik skala komunal RW (5–10 kg/titik/hari) langsung di dalam tanah menjadi **kompos padat** sekaligus membantu resapan air hujan.  
 **Estimasi Panen:** 1 – 3 bulan.
 
 **Bahan/Alat:**
-- Buis beton (diameter ±80–100 cm, kedalaman ±100 cm) + tutup kuat
-- Sampah organik warga (sayur, buah, daun kering)
-- Air dan aktivator (EM4 + molase atau kompos starter bila tersedia)
+- Buis beton (diameter ±80–100 cm, kedalaman ±100 cm) + tutup kuat dan rapat
+- Sampah organik warga (sayur, buah, sisa dapur) + daun kering/sekam
+- Air dan aktivator (EM4 + molase aktif 1×24 jam atau kompos starter bila tersedia)
 
-**Langkah Praktik:**
-1. Gali lubang tanah sesuai ukuran buis beton (kedalaman ±100 cm) di titik yang tidak tergenang banjir.
-2. Pasang buis beton secara vertikal dan siapkan tutup rapat agar aman dari hujan dan hewan liar.
-3. Masukkan sampah organik warga secara bertahap; selingi sampah dapur basah dengan daun kering/bahan coklat.
-4. Siram sedikit aktivator bila perlu, jaga kondisi tetap lembap (tidak menggenang), dan tutup kembali.
-5. Setelah 1–3 bulan (saat bagian bawah menghitam dan remah seperti tanah), panen kompos dari dalam lubang.
+**Pembuatan Media:**
+1. Gali lubang tanah sedalam ±100 cm di lokasi yang tidak tergenang banjir saat hujan deras.
+2. Masukkan buis beton secara vertikal ke dalam lubang dan pasang tutup yang kuat serta rapat agar aman dari air hujan dan hewan liar.
 
-```mermaid
-flowchart LR
-    A["Gali & pasang buis beton ±100 cm"] --> B["Isi sampah organik + daun kering bertahap"]
-    B --> C["Tutup rapat & cek kelembapan rutin"]
-    C --> D["Panen kompos padat (1–3 bulan)"]
-```
+**Struktur Media (dari dasar ke atas):**
+1. **Lapisan 1 (Dasar):** daun kering atau ranting kecil untuk menjaga resapan air dan mencegah dasar lubang memadat.
+2. **Lapisan 2:** sedikit tanah atau kompos jadi sebagai *starter* mikroba alami.
+3. **Lapisan 3:** sampah organik dapur warga (unsur hijau) yang sudah dicacah/tidak terlalu besar.
+4. **Lapisan 4 (Penutup atas):** daun kering / unsur coklat untuk menyerap basah dan mencegah bau serta lalat.
 
-**Checklist:**
-- [ ] Lokasi lubang tidak tergenang air saat hujan deras
-- [ ] Tutup lubang terpasang aman dan rapat
-- [ ] Sampah basah selalu diimbangi daun kering
+**Cara Memasukkan Sampah Organik:**
+1. Masukkan sampah organik warga secara bertahap dari atas (jangan langsung penuh sekaligus tanpa jeda).
+2. Setiap kali selesai memasukkan sampah basah, selingi atau tutup bagian atasnya dengan daun kering/unsur coklat.
+3. Siram sedikit larutan aktivator bila tumpukan terlihat terlalu kering, lalu tutup lubang kembali dengan rapat.
+
+**Cara Pengelolaan & Panen:**
+1. **Perawatan rutin (tiap 3–7 hari):** cek kelembapan di dalam lubang; jika terlalu becek tambah daun kering dan aduk bagian atas, jika terlalu kering percikkan air/aktivator.
+2. **Panen (setelah 1 – 3 bulan):** saat tumpukan menyusut, berwarna coklat kehitaman, remah, dan berbau tanah (tidak berbau sampah), ambil kompos dari dalam lubang menggunakan sekop. Sisakan sedikit kompos di dasar sebagai *starter* pengisian berikutnya.
 
 **Atasi Masalah:**
-- **Lubang bau & becek** → taburkan daun kering/sekam atau kapur dolomit tipis-tipis, lalu aduk bagian atasnya.
-- **Panen pertama terasa belum merata** → wajar pada siklus awal; sisakan sedikit kompos di dasar sebagai starter untuk pengisian berikutnya.
+- **Lubang bau & becek** → taburkan daun kering/sekam atau kapur dolomit tipis-tipis, lalu aduk bagian atasnya dan pastikan tutup rapat.
+- **Panen pertama belum merata** → wajar pada siklus awal; pisahkan bagian atas yang belum lapuk untuk dilanjutkan ke siklus berikutnya.
 
 ![Foto: komposter buis beton 3 lubang di tingkat RW](images/buis-beton.png)
 
 ---
 
-## 3. Praktik Skala Rumah Tangga (Sesuai Prioritas Lapangan)
+## 2. Praktik Skala Rumah Tangga (Sesuai Prioritas Lapangan)
 
-> **Catatan Lanjutan POC:** Metode **Kang Empos** dan **Loseda** fokus menghasilkan **kompos padat**. Khusus metode **Drum Komposter** dan **Ember Tumpuk**, selain kompos padat juga menghasilkan **air lindi (POC)** sehingga perlu proses lanjutan pada **Bagian 4.3** sebelum disiram ke tanaman.
+> **Catatan Lanjutan POC:** Metode **Kang Empos** dan **Loseda** fokus menghasilkan **kompos padat**. Khusus metode **Drum Komposter** dan **Ember Tumpuk**, selain kompos padat juga menghasilkan **air lindi (POC)** sehingga perlu proses lanjutan pada **Bagian 3.3** sebelum disiram ke tanaman.
 
-### 3.1 Kang Empos (Karung Ember Pengomposan)
+### 2.1 Kang Empos (Karung Ember Pengomposan)
 
 **Tujuan & Hasil:** Cara paling mudah dan murah mengolah sampah dapur harian di rumah menjadi **kompos padat**.  
 **Estimasi Panen:** ±1 bulan.
@@ -153,25 +109,24 @@ flowchart LR
 - Kompos starter / sedikit tanah subur
 - Sampah organik dapur (dicacah kecil)
 
-**Langkah Praktik:**
-1. Masukkan karung ke dalam ember bekas cat sebagai wadah dalam.
-2. Isi dasar karung dengan lapisan gabah/daun kering dan kompos starter atau sedikit tanah.
-3. Masukkan sampah organik dapur yang sudah dicacah kecil agar cepat terurai.
-4. Taburi kembali sedikit tanah/bahan kering di atas sampah, lalu tutup ember dengan rapat.
-5. Ulangi pengisian secara berlapis setiap ada sampah dapur; setelah penuh, diamkan ±1 bulan hingga menghitam dan berbau tanah.
+**Pembuatan Media:**
+1. Siapkan ember bekas cat yang bersih beserta tutupnya.
+2. Masukkan karung ke dalam ember (ujung karung dilipat keluar bibir ember agar mudah diisi).
 
-```mermaid
-flowchart LR
-    A["Karung dalam ember"] --> B["Alas gabah/daun kering + starter"]
-    B --> C["Sampah dapur cacah + tutup tanah"]
-    C --> D["Tutup ember rapat (±1 bulan)"]
-    D --> E["Panen kompos padat"]
-```
+**Struktur Media (dari dasar ke atas):**
+1. **Lapisan 1 (Dasar):** gabah/sekam atau daun kering sebagai penyerap air dan rongga udara bawah.
+2. **Lapisan 2:** kompos starter atau sedikit tanah subur sebagai bibit mikroba.
+3. **Lapisan 3:** sampah organik dapur yang sudah dicacah kecil.
+4. **Lapisan 4 (Penutup atas):** tanah tipis atau bahan kering (gabah/daun kering) untuk menahan bau dan lalat.
 
-**Checklist:**
-- [ ] Sampah dapur sudah dicacah kecil (tidak dimasukkan utuh besar-besar)
-- [ ] Selalu ada lapisan bahan kering/tanah agar tidak becek
-- [ ] Tutup ember rapat agar lalat tidak masuk
+**Cara Memasukkan Sampah Organik:**
+1. Cacah kecil sampah dapur harian agar lebih cepat terurai.
+2. Tuangkan sampah ke dalam karung di atas lapisan dasar, lalu taburi sedikit tanah atau gabah/daun kering di atasnya.
+3. Tutup ember dengan rapat setiap selesai mengisi.
+
+**Cara Pengelolaan & Panen:**
+1. **Perawatan rutin (tiap 3–5 hari):** cek kondisi di dalam karung; bila terlihat becek, taburkan gabah/daun kering tambahan.
+2. **Panen (setelah ±1 bulan dari ember penuh):** buka tutup ember; jika isi sudah menghitam, remah, tidak panas, dan berbau tanah, angkat karung atau tuangkan kompos matang untuk langsung dipakai ke tanaman.
 
 **Atasi Masalah:**
 - **Becek, bau busuk, atau muncul belatung liar** → terlalu banyak sampah basah tanpa bahan kering; tambahkan gabah/daun kering lalu tutup rapat.
@@ -181,46 +136,44 @@ flowchart LR
 
 ---
 
-### 3.2 Drum Komposter *(+ Menghasilkan POC Air Lindi)*
+### 2.2 Drum Komposter *(+ Menghasilkan POC Air Lindi)*
 
 **Tujuan & Hasil:** Mengolah sampah organik skala rumah tangga besar/kelompok dalam wadah tertutup untuk menghasilkan **kompos padat** (utama) serta **POC air lindi**.  
 **Estimasi Panen:** 4 – 8 minggu.
 
 **Bahan/Alat:**
-- 1 drum plastik/logam (misalnya ±120 L) dengan lubang aerasi dan kran di bagian bawah
+- 1 drum plastik/logam (misalnya ±120 L) dengan lubang aerasi di dinding/tutup dan kran di bagian bawah
 - Sampah organik dapur (dicacah 3–4 cm) + bahan coklat (daun kering, sobekan kardus/*egg tray*)
 - Tanah/kompos jadi, EM4 + molase, dan kapur dolomit (disiapkan untuk berjaga-jaga)
 
-**Langkah Praktik:**
-1. Siapkan drum berlubang aerasi dan pasang kran di bagian bawah untuk menampung air lindi.
-2. Aktifkan larutan **EM4 + molase + air selama 1×24 jam** sebelum dipakai.
-3. Cacah sampah dapur ukuran 3–4 cm, lalu susun berlapis: **bahan coklat di dasar → sampah dapur (hijau) di tengah → tutup kembali dengan bahan coklat/tanah** (perbandingan volume coklat : hijau sekitar 3:1).
-4. Semprotkan larutan EM4+molase yang sudah aktif (±250–500 ml) secara merata, lalu tutup drum.
-5. **Aduk isi drum 1× seminggu** agar oksigen masuk merata (mencegah pembusukan bau).
-6. Panen kompos padat setelah 4–8 minggu; tampung air lindi dari kran bawah lalu matangkan sesuai panduan **Bagian 4.3**.
+**Pembuatan Media:**
+1. Siapkan drum, buat lubang-lubang aerasi kecil agar oksigen masuk, dan pasang kran di bagian bawah untuk mengambil air lindi.
+2. Aktifkan larutan **EM4 + molase + air selama 1×24 jam** sebelum mulai mengisi drum.
 
-```mermaid
-flowchart LR
-    A["Aktifkan EM4+molase 24 jam"] --> B["Cacah 3–4 cm & susun lapis C:N (3:1)"]
-    B --> C["Semprot aktivator & tutup drum"]
-    C --> D["Aduk 1x/minggu (4–8 minggu)"]
-    D --> E["Kompos Padat & Air Lindi (POC)"]
-```
+**Struktur Media (dari dasar ke atas):**
+1. **Lapisan 1 (Dasar):** bahan coklat (daun kering, sekam, atau sobekan kardus/*egg tray*) agar kran tidak tersumbat dan udara bawah tetap ada.
+2. **Lapisan 2:** sampah organik dapur (unsur hijau) yang sudah dicacah 3–4 cm.
+3. **Lapisan 3 (Penutup atas):** bahan coklat + taburan tipis tanah/kompos jadi (perbandingan volume total coklat : hijau sekitar 3:1).
 
-**Checklist:**
-- [ ] EM4 sudah diaktifkan dengan molase minimal 1×24 jam (tidak langsung tuang dari botol)
-- [ ] Sampah sudah dicacah dan diimbangi bahan coklat
-- [ ] Drum rutin diaduk seminggu sekali
+**Cara Memasukkan Sampah Organik:**
+1. Cacah sampah dapur ukuran 3–4 cm, lalu masukkan ke dalam drum di atas lapisan bahan coklat.
+2. Tutupi kembali dengan bahan coklat/tanah tipis di atasnya.
+3. Semprotkan larutan EM4+molase yang sudah aktif (±250–500 ml) secara merata, lalu tutup drum rapat.
+
+**Cara Pengelolaan & Panen:**
+1. **Perawatan rutin (tiap 1 minggu):** **aduk isi drum 1× seminggu** agar oksigen masuk merata dan tumpukan tidak membusuk bau. Cek kelembapan agar tetap seperti spons diperas.
+2. **Panen POC (berkala):** buka kran di bagian bawah untuk menampung air lindi ke botol, lalu matangkan sesuai panduan **Bagian 3.3**.
+3. **Panen kompos padat (setelah 4 – 8 minggu):** saat isi berwarna coklat kehitaman, berbutir halus/remah, dingin, dan berbau tanah, keluarkan kompos untuk digunakan.
 
 **Atasi Masalah:**
 - **Drum berbau asam/busuk atau muncul belatung liar** → taburkan **kapur dolomit** secukupnya + bahan kering, lalu aduk merata dan tutup rapat.
-- **Proses lambat & dingin** → cek apakah bahan terlalu kering (percikkan air) atau lupa aktivasi EM4+molase.
+- **Proses lambat & dingin** → cek apakah bahan terlalu kering (percikkan air) atau lupa aktivasi EM4+molase 1×24 jam.
 
 ![Foto: drum komposter dengan kran bawah dan pengadukan mingguan](images/drum-komposter.png)
 
 ---
 
-### 3.3 Loseda (Lodong Sesa Dapur)
+### 2.3 Loseda (Lodong Sesa Dapur)
 
 **Tujuan & Hasil:** Mengolah sampah dapur di lahan atau halaman sempit (bahkan di dalam pot) langsung menyatu menjadi **kompos padat**.  
 **Estimasi Panen:** 1 – 3 bulan (±2 bulan).  
@@ -232,25 +185,23 @@ flowchart LR
 - Sampah organik dapur (dicacah) + daun kering
 - Aktivator (EM4 + molase aktif 1×24 jam, atau air cucian beras)
 
-**Langkah Praktik:**
-1. Potong pipa ±100–120 cm dan buat lubang-lubang kecil di sepertiga bagian bawah pipa (±30–40 cm).
-2. Tanam bagian berlubang ke dalam tanah (atau pot besar berisi tanah) sedalam 30–40 cm sehingga sisa ±80 cm berdiri di atas permukaan.
-3. Masukkan sampah dapur cacah sedikit demi sedikit; selingi dengan daun kering dan siram aktivator EM4 agar cepat terurai.
-4. Tutup rapat bagian atas pipa; **buka tutupnya secara berkala** agar gas hasil penguraian bisa keluar.
-5. Setelah 1–3 bulan (saat isi menyusut dan menghitam), cabut pipa untuk memanen komposnya, lalu pipa bisa ditanam ulang.
+**Pembuatan Media:**
+1. Potong pipa sepanjang ±100–120 cm dan bor lubang-lubang kecil di sepertiga bagian bawah pipa (±30–40 cm).
+2. Tanam bagian yang berlubang secara vertikal ke dalam tanah (atau pot besar berisi tanah) sedalam 30–40 cm, sehingga bagian atas pipa menjulang ±80 cm di atas permukaan.
 
-```mermaid
-flowchart LR
-    A["Lubangi 1/3 bawah pipa"] --> B["Tanam vertikal 30–40 cm"]
-    B --> C["Isi sampah + daun kering + EM4"]
-    C --> D["Tutup rapat & buka berkala buang gas"]
-    D --> E["Panen kompos (1–3 bulan)"]
-```
+**Struktur Media (dari dasar ke atas di dalam pipa):**
+1. **Lapisan 1 (Dasar):** sedikit daun kering di dasar pipa agar rongga udara bawah tetap terjaga.
+2. **Lapisan 2:** sampah organik dapur yang sudah dicacah kecil.
+3. **Lapisan 3 (Penutup atas):** daun kering / unsur coklat tipis setiap selesai mengisi sampah basah.
 
-**Checklist:**
-- [ ] Tidak mengisi melebihi kapasitas (±3 kg/pipa)
-- [ ] Sampah sudah dicacah sebelum masuk pipa
-- [ ] Tutup pipa dibuka berkala untuk melepas gas
+**Cara Memasukkan Sampah Organik:**
+1. Masukkan sampah dapur cacah sedikit demi sedikit dari lubang atas pipa (jangan mengisi melebihi kapasitas ±3 kg/pipa).
+2. Selingi dengan daun kering dan siramkan sedikit aktivator EM4+molase (atau air cucian beras) agar penguraian berjalan efektif.
+3. Pasang kembali tutup pipa dengan rapat.
+
+**Cara Pengelolaan & Panen:**
+1. **Perawatan rutin (tiap 2–3 hari):** **buka tutup pipa sebentar secara berkala** agar gas hasil penguraian bisa keluar dan tidak menimbulkan tekanan/bau menyengat.
+2. **Panen (setelah 1 – 3 bulan):** ketika isi pipa menyusut, menghitam, dan hancur seperti tanah, cabut pipa dari tanah/pot untuk mengambil komposnya, lalu pipa bisa ditanam ulang.
 
 **Atasi Masalah:**
 - **Pipa penuh tapi belum hancur** → jangan dipaksakan terus diisi (*overload*); buat 1–2 pipa cadangan untuk rotasi harian.
@@ -260,7 +211,7 @@ flowchart LR
 
 ---
 
-### 3.4 Ember Tumpuk *(+ Menghasilkan POC Air Lindi)*
+### 2.4 Ember Tumpuk *(+ Menghasilkan POC Air Lindi)*
 
 **Tujuan & Hasil:** Mengolah sampah buah/sayur dapur secara harian untuk memanen **2 produk sekaligus**: **kompos padat/kasgot** (ember atas) dan **POC air lindi** (ember bawah).  
 **Estimasi Panen:** ±4 minggu.  
@@ -274,25 +225,23 @@ flowchart LR
 - Bibit maggot BSF (opsional, mempercepat penguraian) + EM4 & molase (opsional)
 - Sedikit bahan kering (daun kering/sekam/sobekan kardus) untuk alas/penyeimbang basah
 
-**Langkah Praktik:**
-1. Lubangi dasar ember atas (diameter 5–8 mm) untuk jalan keluar air lindi; pasang kran di bagian bawah ember kedua, lalu tumpuk keduanya dengan rapat.
-2. Taruh lapisan tipis bahan kering (daun kering/sekam) di dasar ember atas agar lubang tidak cepat tersumbat bubur sampah.
-3. Masukkan sampah sayur/buah harian ke ember atas (bisa ditambah maggot BSF agar cepat terurai, atau disemprot sedikit EM4+molase bila tidak memakai maggot).
-4. Jika tumpukan terlihat terlalu becek/berair, taburkan sedikit bahan kering di permukaan.
-5. Panen **air lindi (POC)** secara berkala lewat kran ember bawah dan matangkan sesuai **Bagian 4.3**; panen **kompos padat/kasgot** dari ember atas setelah ±4 minggu.
+**Pembuatan Media:**
+1. Lubangi dasar ember atas (diameter 5–8 mm) untuk jalan keluar air lindi.
+2. Pasang kran di bagian bawah ember kedua, lubangi tutup ember bawah sebagai penyangga, lalu tumpuk ember atas di atas ember bawah dengan rapat.
 
-```mermaid
-flowchart LR
-    A["Ember atas (berlubang) + alas tipis kering"] --> B["Isi sampah sayur/buah (+ BSF / EM4)"]
-    B --> C["Penguraian ±4 minggu"]
-    C --> D["Ember atas: Kompos Padat / Kasgot"]
-    C --> E["Ember bawah (kran): Air Lindi → proses POC"]
-```
+**Struktur Media (di dalam ember atas, dari dasar ke atas):**
+1. **Lapisan 1 (Dasar):** lapisan tipis bahan kering (daun kering, sekam, atau sobekan kardus) agar lubang dasar ember tidak tersumbat bubur sampah.
+2. **Lapisan 2:** sampah organik dapur (dominan sisa sayur dan kulit/sisa buah) + bibit maggot BSF atau semprotan tipis EM4+molase aktif.
+3. **Lapisan 3 (Penutup atas, bila perlu):** taburan tipis bahan kering apabila tumpukan terlihat terlalu becek.
 
-**Checklist:**
-- [ ] Lubang dasar ember atas tidak tersumbat lumpur sampah
-- [ ] Tutup ember rapat agar lalat rumah/lalat hijau tidak bertelur
-- [ ] Air lindi rutin dipanen dari kran agar tidak menggenangi ember atas
+**Cara Memasukkan Sampah Organik:**
+1. Masukkan sampah sayur/buah harian ke ember atas (hindari sisa daging, ikan, dan minyak berlebih).
+2. Jika media mulai terlalu berair, taburkan sedikit bahan kering di permukaan, lalu tutup ember rapat agar lalat rumah tidak masuk bertelur.
+
+**Cara Pengelolaan & Panen:**
+1. **Perawatan rutin (tiap 2–3 hari):** cek kelembapan ember atas (jika memakai maggot BSF, jaga media tetap lembap tetapi tidak tergenang air).
+2. **Panen POC (tiap minggu / saat terisi):** buka kran ember bawah untuk memanen air lindi ke botol transparan, lalu matangkan sesuai panduan **Bagian 3.3**.
+3. **Panen kompos/kasgot (setelah ±4 minggu):** ambil kompos padat/kasgot yang sudah kehitaman dan remah dari ember atas.
 
 **Atasi Masalah:**
 - **Muncul belatung kecil putih & bau busuk menyengat** → itu **belatung liar** (bukan maggot BSF) akibat terlalu becek dan tutup kurang rapat; tambahkan bahan kering/daun kering, rapatkan tutup (lapisi lubang udara dengan kasa halus), dan hindari sisa daging/minyak.
@@ -302,11 +251,11 @@ flowchart LR
 
 ---
 
-## 4. Pemahaman Praktik Proses Kompos & Pengelolaan POC
+## 3. Pemahaman Praktik Proses Kompos & Pengelolaan POC
 
 > Bagian ini bukan teori berat, melainkan **aturan main di lapangan** agar media kompos tidak bau, cepat jadi, dan aman bagi tanaman.
 
-### 4.1 Empat Unsur Penting Pengomposan
+### 3.1 Empat Unsur Penting Pengomposan
 
 | Unsur | Contoh Mudah | Peran Praktis di Komposter | Aturan Pakai |
 | :--- | :--- | :--- | :--- |
@@ -315,7 +264,7 @@ flowchart LR
 | **Aktivator (EM4 + Molase)** | EM4 pertanian (botol kuning) + molase (tetes tebu / gula merah) | Mempercepat penguraian & menekan bau busuk | **Wajib aktifkan dulu:** campur EM4 + molase + air, diamkan **1×24 jam** sebelum disiram |
 | **Kapur Dolomit** | Bubuk kapur dolomit (toko pertanian) | Menetralkan asam, menghilangkan bau busuk, & menekan belatung liar | **Hanya saat ada masalah** (bau/asam/belatung liar); tabur tipis lalu aduk. Jangan tabur langsung ke maggot BSF |
 
-### 4.2 Merawat Media Kompos Sehari-hari
+### 3.2 Merawat Media Kompos Sehari-hari
 
 1. **Cek Kelembapan ("Spons Basah Diperas"):**
    - Saat digenggam, media terasa lembap tetapi **tidak meneteskan air/menggenang**.
@@ -324,7 +273,7 @@ flowchart LR
    - Selama penguraian berjalan aktif, bagian tengah tumpukan kompos padat akan terasa **hangat** dan berbau ringan (tidak busuk menyengat).
    - **Tanda kompos matang siap pakai:** suhu kembali **dingin (suhu ruang)**, warna **coklat kehitaman**, tekstur **remah seperti tanah**, dan baunya seperti **tanah hutan**.
 
-### 4.3 Pengelolaan Lanjutan Air Lindi / POC *(Khusus Drum Komposter & Ember Tumpuk)*
+### 3.3 Pengelolaan Lanjutan Air Lindi / POC *(Khusus Drum Komposter & Ember Tumpuk)*
 
 Air lindi yang baru keluar dari kran masih bersifat **"mentah"** (mengandung gas fermentasi, amonia tinggi, dan asam belum stabil). Jika langsung disiramkan, akar tanaman bisa layu atau "terbakar".
 
@@ -337,32 +286,24 @@ Air lindi yang baru keluar dari kran masih bersifat **"mentah"** (mengandung gas
    - Campurkan **1 bagian air lindi matang : 10 bagian air bersih** (1:10), atau **1:20** untuk tanaman muda/sensitif.
    - Siramkan ke tanah di sekitar tanaman (pagi atau sore hari, ±2× seminggu).
 
-```mermaid
-flowchart LR
-    A["Panen air lindi dari kran"] --> B["Isi 70% ke botol transparan"]
-    B --> C["Jemur (fotolisis) ±1 bulan + buang gas tiap 1–2 hari"]
-    C --> D["Encerkan 1:10 atau 1:20 dengan air"]
-    D --> E["Siram ke tanaman (pagi/sore)"]
-```
-
 ![Foto: botol transparan proses fotolisis air lindi dan takaran pengenceran](images/fotolisis-poc.png)
 
 ---
 
-## 5. Perbandingan Cepat & Atasi Masalah Umum
+## 4. Perbandingan Cepat, Atasi Masalah, & Istilah Ringkas
 
-### 5.1 Tabel Perbandingan 6 Metode Prioritas
+### 4.1 Tabel Perbandingan 6 Metode Prioritas
 
 | Metode | Skala | Waktu Panen | Produk Utama | Keunggulan & Catatan Lapangan |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bata Terawang** | RW / Petugas | 5 minggu – 3 bulan | Kompos padat | Cocok olah daun kering sapuan Gober + organik dalam jumlah besar |
+| **Bata Terawang** | RW / Petugas | 5 minggu – 3 bulan | Kompos padat | Cocok olah daun kering & organik dalam jumlah besar |
 | **Buis Beton** | RW / Komunal | 1 – 3 bulan | Kompos padat | Daya tampung besar (5–10 kg/titik/hari) + bantu resapan air |
 | **Kang Empos** | Rumah tangga | ±1 bulan | Kompos padat | Paling mudah & murah; kunci suksesnya cacah kecil + jangan becek |
 | **Drum Komposter** | Rumah tangga / RW | 4 – 8 minggu | Kompos padat + POC | Tertutup & rapi; perlu aduk 1×/minggu + proses lanjutan POC |
 | **Loseda** | Rumah tangga | 1 – 3 bulan | Kompos padat | Hemat tempat (bisa di pot); kapasitas kecil (±3 kg/pipa), disarankan pakai EM4 |
 | **Ember Tumpuk** | Rumah tangga | ±4 minggu | Kompos/kasgot + POC | Panen 2 produk rutin; perlu jaga kelembapan & proses lanjutan POC |
 
-### 5.2 Benar vs Salah di Lapangan (*Troubleshooting* Cepat)
+### 4.2 Benar vs Salah di Lapangan (*Troubleshooting* Cepat)
 
 | Kebiasaan Salah ❌ | Akibatnya | Aksi yang Benar ✅ |
 | :--- | :--- | :--- |
@@ -371,9 +312,8 @@ flowchart LR
 | Menutup botol air lindi rapat-rapat tanpa dibuka | Tekanan gas menumpuk; botol menggembung atau pecah/meledak | Sisakan 20–30% ruang kosong dan **buka tutup perlahan tiap 1–2 hari** |
 | Menyiram air lindi mentah langsung tanpa diencerkan | Amonia tinggi & terlalu pekat; akar tanaman layu/"terbakar" | Matangkan (**fotolisis** ±1 bulan) lalu **encerkan 1:10 atau 1:20** |
 
-### 5.3 Istilah Ringkas
+### 4.3 Istilah Ringkas
 
-- **SOD:** Sampah Organik Dapur (sisa sayur, buah, makanan).
 - **EM4:** Cairan berisi bakteri pengurai baik untuk mempercepat pengomposan.
 - **Molase:** Tetes tebu (pakan/energi untuk membangunkan bakteri EM4; bisa diganti larutan gula merah).
 - **Kapur Dolomit:** Bubuk penetral asam untuk menghilangkan bau busuk & belatung liar di komposter.
