@@ -10,6 +10,17 @@
 
 ## History
 
+### #25 · 2026-12-13 · draft book-metode.md body copy following notes.md priorities
+
+- Susun draft *body copy* dan kerangka struktur buku panduan metode di `projects/tuntas-sampah-main/drafts/book-metode.md` mengikuti `notes/notes.md` dan `notes/guide-metodebook.md` (format non-formal langsung ke poin praktik *baca → paham → aksi*, prioritas skala RW & rumah tangga, pemahaman praktik kompos + pengelolaan lanjutan POC, perbandingan cepat, *troubleshooting*, dan istilah ringkas).
+
+**Files**
+- `projects/tuntas-sampah-main/drafts/book-metode.md` — 2,710 words (+2,710)
+
+_40,641 words total (+2,710)_
+
+---
+
 ### #24 · 2026-12-13 · refactor tuntas-sampah-main direction, priorities, and body-copy guide
 
 - Refaktor arah dan struktur proyek `projects/tuntas-sampah-main`:

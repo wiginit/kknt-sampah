@@ -1803,6 +1803,128 @@
           "delta": 35
         }
       }
+    },
+    {
+      "id": 25,
+      "date": "2026-12-13",
+      "label": "draft book-metode.md body copy following notes.md priorities",
+      "notes": "- Susun draft *body copy* dan kerangka struktur buku panduan metode di `projects/tuntas-sampah-main/drafts/book-metode.md` mengikuti `notes/notes.md` dan `notes/guide-metodebook.md` (format non-formal langsung ke poin praktik *baca → paham → aksi*, prioritas skala RW & rumah tangga, pemahaman praktik kompos + pengelolaan lanjutan POC, perbandingan cepat, *troubleshooting*, dan istilah ringkas).",
+      "totalWords": 40641,
+      "wordDelta": 2710,
+      "files": {
+        "projects/kegiatan-docs/drafts/main.md": {
+          "words": 77,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk2-diskusiInternalAwal.md": {
+          "words": 1814,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk3-koordinasiAwal.md": {
+          "words": 2676,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk4-koordinasiKedua.md": {
+          "words": 2253,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/k3-koordinasiAwal.md": {
+          "words": 4641,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/k4-koodinasiKedua.md": {
+          "words": 7164,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/notes.md": {
+          "words": 133,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/outline.md": {
+          "words": 96,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/README.md": {
+          "words": 122,
+          "delta": 0
+        },
+        "projects/log-docs/drafts/main.md": {
+          "words": 5,
+          "delta": 0
+        },
+        "projects/log-docs/notes/log-real.md": {
+          "words": 234,
+          "delta": 0
+        },
+        "projects/log-docs/notes/log-template.md": {
+          "words": 71,
+          "delta": 0
+        },
+        "projects/log-docs/notes/notes.md": {
+          "words": 24,
+          "delta": 0
+        },
+        "projects/log-docs/outline.md": {
+          "words": 81,
+          "delta": 0
+        },
+        "projects/log-docs/README.md": {
+          "words": 82,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/book-metode.md": {
+          "words": 2710,
+          "delta": 2710
+        },
+        "projects/tuntas-sampah-main/drafts/guide-book.md": {
+          "words": 0,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/main.md": {
+          "words": 6,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/compressed-mynotes.md": {
+          "words": 2670,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/guide-metodebook.md": {
+          "words": 602,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/informasi-metode.md": {
+          "words": 2305,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/mynotes.md": {
+          "words": 8891,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/notes.md": {
+          "words": 712,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md": {
+          "words": 0,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/rangkuman-info.md": {
+          "words": 2308,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/reference.md": {
+          "words": 600,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/outline.md": {
+          "words": 219,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/README.md": {
+          "words": 145,
+          "delta": 0
+        }
+      }
     }
   ]
 }
