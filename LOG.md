@@ -10,6 +10,20 @@
 
 ## History
 
+### #21 · 2026-12-13 · add gas release, non-BSF compost, wild maggot vs BSF, and method/material details
+
+- Lanjutkan `projects/tuntas-sampah-main/notes/mynotes.md`:
+  - Tambahkan poin **2d** (pembuatan kompos padat biasa tanpa maggot BSF: perlu tidaknya tanah, material seimbang C:N, dan perbedaannya dengan kasgot) serta poin **3d** (kapan & cara melepas gas botol air lindi/POC agar tidak meledak).
+  - Tambahkan poin **6. Perbedaan Maggot BSF vs Belatung Liar (Lalat Rumah / Lalat Hijau)** beserta link anchor internal dari bagian variasi ember tumpuk.
+  - Refine dan lengkapi bagian **Detail teknis metode dan material pengomposan** (tabel pengelolaan seluruh metode dari `informasi-metode.md`, perbedaan fungsi mengaduk vs pembuangan gas wadah cairan, alasan ilmiah unsur C & N, serta cek fakta kulit jeruk/*limonene*).
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 6,811 words (+1,775)
+
+_33,428 words total (+1,775)_
+
+---
+
 ### #20 · 2026-12-12 · add pH meter uses, nutrient lockout, and limits to mynotes.md
 
 - Tambahkan poin **5. Kegunaan, cara pakai, dan batasan pH meter (serta bedanya dengan TDS meter)** pada bagian *Hal teori lebih lanjut* di `projects/tuntas-sampah-main/notes/mynotes.md`.
