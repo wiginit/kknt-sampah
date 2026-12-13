@@ -132,7 +132,63 @@ Refine mynotes.md into Indonesian bullet points of what I learned, with open que
 
 ---
 
-#### ***2. Bahan coklat (unsur karbon)***
+#### ***2. Kapur dolomit***
+
+- Apa itu kapur dolomit, dari mana asalnya, dan apa fungsinya dalam pengolahan sampah?
+- Kapan dan bagaimana cara menggunakannya di komposter, serta apa hal yang perlu diperhatikan?
+- Mengapa dan bagaimana kapur dolomit bisa membantu mengatasi belatung liar di komposter?
+
+**Penjelasan AI:**
+
+**a. Apa itu kapur dolomit dan apa fungsinya?**
+- **Kapur dolomit** adalah bubuk mineral alami dari batuan kapur yang mengandung **Kalsium ($Ca$)** dan **Magnesium ($Mg$)** ($CaMg(CO_3)_2$), bersifat **basa** (penetral asam). Mudah dibeli di toko pertanian/tanaman dengan harga terjangkau.
+- **Fungsi utamanya:** menetralkan/menaikkan pH kompos atau tanah yang terlalu asam, menghilangkan bau busuk/asam, membantu mengatasi belatung liar di komposter, serta menyumbang unsur hara Kalsium & Magnesium untuk tanaman.
+
+**b. Kapan dan bagaimana cara menggunakannya?**
+- **Dipakai secara kondisional (saat ada masalah), bukan taburan harian.**
+- Gunakan ketika tumpukan kompos (misalnya di Drum Komposter atau Rumah Kompos) mulai **berbau asam/busuk menyengat**, terasa terlalu becek, atau **muncul belatung liar**.
+- **Cara pakai:** taburkan kapur dolomit secukupnya di permukaan tumpukan sampah lalu **aduk merata**.
+
+**c. Hal yang perlu diperhatikan**
+- Jangan menabur berlebihan atau terlalu sering jika komposter dalam kondisi normal/tidak bau, karena kompos bisa menjadi terlalu basa.
+- Pada budidaya **maggot BSF** (atau ember tumpuk yang memakai maggot BSF), hindari menabur dolomit langsung ke media maggot jika tidak diperlukan karena sifatnya basa dan mengeringkan.
+
+**d. Mengapa & bagaimana kapur dolomit membantu mengatasi belatung liar?**
+- **Mengapa efektif (*why*):** kapur dolomit **bukan racun serangga**, melainkan mengubah kondisi lingkungan yang disukai lalat dan belatung liar:
+  1. **Menghilangkan bau asam/busuk (memutus daya tarik lalat):** lalat rumah/lalat hijau tertarik bertelur oleh bau pembusukan asam; sifat **basa** dolomit menetralkan keasaman dan menekan bau tersebut.
+  2. **Mengeringkan media yang becek:** bubuk dolomit membantu menyerap kelembapan berlebih di permukaan sampah yang disukai belatung liar.
+  3. **Membuat lingkungan tidak nyaman bagi larva:** kenaikan pH yang lebih basa dan permukaan yang lebih kering membuat belatung liar terganggu dan sulit bertahan.
+- **Cara pakainya (*how*):**
+  1. **Tabur tipis-tipis secukupnya** di permukaan kompos yang berbau asam/becek/berbelatung liar.
+  2. **Aduk merata** agar oksigen masuk kembali (menghentikan pembusukan anaerob liar) dan pH di dalam tumpukan ikut ternetralkan.
+  3. **Tambahkan bahan coklat kering** bila masih terlalu becek, lalu **tutup rapat** komposter agar lalat luar tidak masuk bertelur lagi.
+
+---
+
+#### ***3. EM4 (Effective Microorganism 4)***
+
+- Apa itu EM4, apa saja jenisnya di lapangan (pertanian vs peternakan), dan bagaimana cara mengaktifkannya dengan benar?
+- Mengapa EM4 sering kurang efektif jika langsung dituangkan dari botol, dan apa alternatif sederhananya?
+
+**Penjelasan AI:**
+
+**a. Apa itu EM4 dan jenisnya yang dipakai di lapangan**
+- **EM4** adalah cairan bioaktivator berisi kumpulan mikroorganisme baik (±80 genus mikroba dalam 5 golongan utama, seperti bakteri asam laktat, bakteri fotosintetik, ragi, *Actinomycetes*, dan jamur fermentasi) untuk mempercepat penguraian dan fermentasi bahan organik.
+- **Dua jenis yang umum dipakai:**
+  - **EM4 Pertanian (botol kuning):** untuk pengomposan padat (Drum Komposter, Loseda, Bata Terawang) dan pembuatan **POC / air lindi**.
+  - **EM4 Peternakan (botol coklat):** khusus untuk fermentasi pakan ternak seperti **silase** (sayuran sisa + dedak + molase).
+
+**b. Cara aktivasi & pemakaian yang benar**
+- Mikroba di dalam botol EM4 berada dalam kondisi **"tidur" (dorman)**. Sebelum disiramkan ke sampah, EM4 **wajib diaktifkan terlebih dahulu bersama molase (atau larutan gula merah) dan air**, lalu didiamkan **1×24 jam** agar mikroba bangun dan berkembang biak.
+- Setelah aktif (beraroma asam manis segar, pH sekitar 3,5–4,5), baru disemprotkan atau disiramkan secukupnya ke tumpukan kompos atau bahan POC.
+
+**c. Kesalahan umum di lapangan & alternatif sederhana**
+- **Kesalahan umum:** warga langsung menuangkan EM4 dari botol tanpa aktivasi molase 1×24 jam—akibatnya bakteri masih tidur, penguraian tetap lambat, dan tumpukan keburu bau busuk.
+- **Alternatif sederhana:** jika belum ada EM4, bisa menggunakan **air cucian beras (leri)** atau **sedikit tanah/kompos jadi** sebagai starter mikroba alami (meski prosesnya tidak secepat EM4).
+
+---
+
+#### ***4. Bahan coklat (unsur karbon)***
 
 - Apa itu bahan coklat, apa saja contoh sederhananya, dan mengapa digunakan sebagai alas atau penutup di ember atas pada metode ember tumpuk?
 - Bagaimana kaitannya dengan pengecekan temperatur dan kelembapan untuk mengetahui apakah pupuk sudah jadi atau belum, serta apa peluang edukasinya bagi warga?
@@ -154,7 +210,7 @@ Refine mynotes.md into Indonesian bullet points of what I learned, with open que
 
 ---
 
-#### ***3. Air lindi (POC)***
+#### ***5. Air lindi (POC)***
 
 - Bagaimana pemrosesan air lindi agar aman digunakan pada tanaman?
 - Ada yang menyebut air lindi tidak wajib dijemur (fotolisis), cukup diencerkan sebelum dipakai untuk menetralkan pH—benarkah demikian?
@@ -187,7 +243,7 @@ Refine mynotes.md into Indonesian bullet points of what I learned, with open que
 
 ---
 
-#### ***4. Perbedaan metode yang mirip***
+#### ***6. Perbedaan metode yang mirip***
 
 - Perbandingan detail (tabel dan penjelasan) berdasarkan `informasi-metode.md`:
   - Loseda vs Biopori
@@ -231,7 +287,7 @@ Refine mynotes.md into Indonesian bullet points of what I learned, with open que
 
 ---
 
-#### ***5. Variasi Ember Tumpuk (tanpa EM4/BSF & hanya sampah organik)***
+#### ***7. Variasi Ember Tumpuk (tanpa EM4/BSF & hanya sampah organik)***
 
 - Apakah benar ember tumpuk tetap menghasilkan pupuk padat (kompos/kasgot) dan POC, serta bisa berjalan tanpa maggot BSF dan tanpa EM4 (hanya lebih lama)? Apakah tetap perlu sedikit unsur coklat?
 - Bagaimana jika ember tumpuk diisi hanya sampah organik saja tanpa bahan tambahan apa pun?

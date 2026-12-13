@@ -10,6 +10,17 @@
 
 ## History
 
+### #22 · 2026-12-13 · add kapur dolomit and EM4 notes to mynotes.md
+
+- Tambahkan poin **2. Kapur dolomit** (fungsi penetral asam/bau, pemakaian kondisional, hal yang dihindari, serta alasan & cara kerja mengatasi belatung liar) dan **3. EM4 (Effective Microorganism 4)** (jenis pertanian vs peternakan, aktivasi 1×24 jam dengan molase, kesalahan umum, dan alternatif sederhana) setelah poin 1 di bagian *Hal yang perlu dicari tahu kembali* pada `projects/tuntas-sampah-main/notes/mynotes.md`, serta sesuaikan penomoran poin berikutnya (`4–7`).
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 7,446 words (+635)
+
+_34,063 words total (+635)_
+
+---
+
 ### #21 · 2026-12-13 · add gas release, non-BSF compost, wild maggot vs BSF, and method/material details
 
 - Lanjutkan `projects/tuntas-sampah-main/notes/mynotes.md`:
