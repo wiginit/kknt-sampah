@@ -1,106 +1,56 @@
-# Panduan Cara Membuat Buku Panduan (guide-book.md)
+# Notes — Tuntas Sampah
 
-Dokumen ini adalah **panduan (meta-guide)** untuk menyusun `drafts/guide-book.md`.  
-Fokus: langkah praktis a), b), c) + visualisasi agar proses pembuatan mudah dipahami.
+Proyek ini berfokus pada penyusunan **body copy dan materi edukasi pengomposan serta pengolahan sampah organik**. Seluruh catatan, riset lapangan, dan perancangan materi dikumpulkan di sini dengan output berupa beberapa buku/media panduan edukasi.
 
----
+## Rencana Output Buku / Media
 
-## 0. Tujuan
+- **Buku Metode Pengolahan Sampah** (`drafts/book-metode.md`) — panduan praktis mengelola media kompos & POC (panduan penyusunan *body copy* ada di `notes/guide-metodebook.md`).
+- *(Media edukasi lainnya — dalam perencanaan)*
 
-Menyusun buku panduan pengolahan sampah yang:
-- mudah dipraktekan (langkah bernomor),
-- banyak visualisasi (diagram + slot foto),
-- detail dan konsisten.
-
-**Prinsip:** less teori, more praktek; visual gambaran (diagram & slot foto) untuk memudahkan pemahaman.
-**Prinsip tambahan:** langkah ramah pengguna (mudah diikuti), minim istilah asing yang tidak diketahui; gunakan bahasa sederhana.
+**Gaya & format buku yang diinginkan:**
+- **Bukan buku formal** (tanpa bab *Pendahuluan* panjang atau gaya penulisan akademik).
+- **Langsung ke poin praktik:** ditujukan untuk warga dan petugas praktisi langsung di lapangan.
+- **Alur *baca → paham → aksi*:** bukan untuk sekadar membaca teori, melainkan membaca agar langsung mengerti apa yang perlu dilakukan dan langsung mempraktikkannya.
 
 ---
 
-## 1. Alur Pembuatan (Visual)
+## Perancangan Panduan — Prioritas yang Perlu Diedukasi
 
-```mermaid
-flowchart TD
-    A["a Tentukan tujuan & audience"] --> B["b Kumpulkan data & referensi"]
-    B --> C["c Susun struktur bab"]
-    C --> D["d Tulis per metode template"]
-    D --> E["e Tambah visualisasi Mermaid + slot foto"]
-    E --> F["f Review teknis & uji coba"]
-    F --> G["g Finalisasi & simpan checkpoint"]
-```
+### A. Metode Pengolahan Sampah
 
----
+Hal pertama yang perlu diedukasi adalah panduan mengelola **"media" kompos**—mulai dari **cara membuat → memproses/mengelola → memanfaatkan hasil kompos**—agar alur pengolahan berjalan lancar dan hasilnya tepat guna.
 
-## 2. Langkah Detail
+Berikut prioritas metode yang perlu diedukasi berdasarkan kondisi lapangan:
 
-### a) Tentukan tujuan & audience
-- Tujuan: panduan praktis pengolahan sampah (rumah tangga & RW).
-- Audience: warga, pengurus RW, petugas, mahasiswa KKN.
-- Output: `drafts/guide-book.md` (draft) → nanti `final/`.
+#### 1. Skala RW — Panduan Mengelola Media Kompos
 
-### b) Kumpulkan data & referensi
-- Sumber data: `notes/informasi-metode.md` (detail metode).
-- Sumber rujukan: `notes/reference.md` (buku/panduan).
-- Rangkum per metode: deskripsi, bahan, tahapan, keunggulan, kemungkinan masalah.
+1. **Bata Terawang (Rumah Daun)** — menjadi prioritas terdekat karena sudah ada unit yang dibuat tetapi belum diisi, dan rencananya akan diedukasikan pada hari Selasa (termasuk kepada petugas Gober).
+   > *"Model bata terawang, dia kemarin bikin bata terawang belum diisi tapi nanti Selasa mau diedukasi sekalian mengedukasi Gober. Kan Gober itu kalau keliling ke RW-RW suka nyapu daun-daun yang kering itu kan disimpan di pinggir-pinggir pohon itu saya disuruh dimasukkan di bata terawang supaya tidak gede pakai aktivator supaya ini ke rumah daun karena ada rumah daun. Nanti jadi kompos, komposnya untuk media tanam di Buruan Sae bikin untuk tanaman di bedengan untuk sayuran pakcoy, caisin."*
+2. **Komposter Buis Beton (3 Lubang per RW)** — ditargetkan selesai akhir Desember (sekitar tanggal 28, mulai di RW 2 dan RW lainnya), sehingga menjadi peluang besar untuk mengedukasi warga sekitar tentang cara menggunakan dan mengelola media ini dengan benar.
+   > *"Makanya saya sibuk itu sekarang kan ada program komposter pembuatan komposter per RW tiga lubang. Ini Cipamokolan itu besok juga sudah pada mulai di RW 2 atau di RW lain. Program itu harus selesai tanggal 28 bulan ini, karena itu kan mau pakai buis beton yang digali. Nah itu lagi sibuk itu. Kemarin kan mapping-nya sudah di beberapa RW pemetaan."*
 
-### c) Susun struktur bab
-Gunakan struktur berikut (visual):
+> **Catatan hasil:** kedua metode skala RW di atas hanya menghasilkan **kompos padat**, yang langsung digunakan untuk menyuburkan tanah dan media tanam (tidak perlu diperumit menjadi POC).
 
-```mermaid
-flowchart LR
-    A["Pendahuluan"] --> B["Peta Pilihan Metode"]
-    B --> C["Pemilahan SOD"]
-    C --> D["Metode Mandiri"]
-    D --> E["Metode Terpusat"]
-    E --> F["Perbandingan"]
-    F --> G["Glosarium"]
-    G --> H["Referensi"]
-```
+#### 2. Skala Rumah Tangga — Panduan Mengelola Kompos Mandiri
 
-### d) Tulis per metode dengan template
-Template tiap metode:
-1. **Tujuan**
-2. **Bahan/Alat**
-3. **Langkah** (bernomor)
-4. **Diagram alur** (Mermaid)
-5. **Checklist**
-6. **Troubleshooting**
-7. **Slot foto** `![...]`
+Urutan prioritas dari yang paling relevan/banyak digunakan hingga yang lebih kompleks:
 
-### e) Tambah visualisasi
-- Mermaid: flowchart langkah (mudah dibaca).
-- Tabel: perbandingan metode.
-- Slot foto: `![Ilustrasi ...](images/nama.png)` (foto disediakan pengguna).
-- Jangan generate gambar otomatis.
+1. **Kang Empos** — paling mudah dan tidak membutuhkan banyak bahan, tetapi masih banyak warga yang salah dalam pengelolaannya sehingga perlu panduan yang benar.
+2. **Drum Komposter** — cukup praktis jika membeli drum komposter jadi, namun membutuhkan biaya/persiapan alat yang lebih banyak.
+3. **Loseda (Lodong Sesa Dapur)** — kapasitasnya terbatas (±3 kg per pipa) dan prosesnya agak lama; disarankan memakai aktivator EM4 agar penguraian lebih efektif.
+4. **Ember Tumpuk** — masih jarang digunakan warga sekitar, alat dan bahannya cukup banyak, serta berisiko menyulitkan warga bila muncul masalah (bau, becek, atau belatung).
 
-### f) Review teknis & uji coba
-- Review dengan pendamping (Pak Aang) & pengurus RW.
-- Uji coba langkah di lapangan; catat kendala.
-- Perbaiki kemungkinan masalah.
-
-### g) Finalisasi & checkpoint
-- Pindahkan ke `final/` setelah disetujui pengguna.
-- Simpan checkpoint via CLI saat pengguna meminta ("save"/"checkpoint").
+> **Catatan hasil lanjutan:** metode **Ember Tumpuk** dan **Drum Komposter** juga menghasilkan **POC air lindi**, sehingga warga perlu memahami proses lanjutan pengelolaan POC tersebut (pematangan/fotolisis dan pengenceran) sebelum diaplikasikan ke tanaman.
 
 ---
 
-## 3. Contoh Template Metode (Visual)
+### B. Pemahaman Praktik Proses Kompos
 
-```mermaid
-flowchart LR
-    A["Tujuan"] --> B["Bahan/Alat"]
-    B --> C["Langkah 1..n"]
-    C --> D["Diagram Alur"]
-    D --> E["Checklist"]
-    E --> F["Troubleshooting"]
-    F --> G["Slot Foto"]
-```
+Selain panduan langkah per metode, warga perlu dibekali **pemahaman praktik** di lapangan—tidak harus teori ilmiah yang rumit, cukup prinsip praktis yang langsung diterapkan saat merawat komposter:
 
----
+- **Unsur-unsur penting pengomposan** (rujukan detail di [mynotes.md](./mynotes.md), bagian *Hal yang perlu dicari tahu kembali* poin 1–4): peran **molase**, **kapur dolomit**, **EM4** (termasuk cara aktivasi), serta keseimbangan **bahan coklat (karbon)** dan **bahan hijau (nitrogen)**.
+- **Pengelolaan harian & takaran awal:** memahami apa yang harus dilakukan pada media kompos (takaran awal, menjaga kelembapan "spons diperas", dan aerasi/pengadukan) untuk menghasilkan kompos yang baik.
+- **Proses dekomposisi vs fermentasi POC:** penting dipahami khususnya bagi pengguna **Drum Komposter** dan **Ember Tumpuk** agar tahu beda perawatan kompos padat dan cara memproses/mematangkan air lindi menjadi POC yang aman.
 
-## 4. Catatan
+Dengan menggabungkan **panduan pengelolaan metode** dan **pemahaman praktik**, warga tidak hanya bisa mengikuti langkah, tetapi juga paham cara merawat dan mengatasi kendala di lapangan.
 
-- Konsisten: satu `#` heading per file; blank line sekitar heading/list/code block.
-- Bahasa Indonesia sederhana; hindari jargon tanpa penjelasan.
-- Word count berbasis `projects/**/*.md`; jangan menambah filler.
-- Gambar/foto adalah dokumentasi pengguna (bukan generate).

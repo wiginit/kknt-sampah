@@ -18,7 +18,7 @@
 | --- | --- | --- | --- |
 | `kegiatan-docs` | [kegiatan documentations](projects/kegiatan-docs/README.md) | Draft. | Dokumentasi kegiatan KKN Tematik "Sampah Tuntas" di Kelurahan Cipamokolan, Kecamatan Rancasari, Kota Bandung. Proyek ini menyimpan dua jenis berkas: `k*.md` berisi transkrip mentah/dokumentasi asli kegiatan, dan `dk*.md` berisi hasil diskusi yang sudah dirapikan dan didokumentasikan dengan baik (arah kegiatan, koordinasi awal, koordinasi kedua). Berkas-berkas ini menjadi rujukan agar progress kegiatan dan titik terakhir pekerjaan tidak hilang. Berkas kegiatan harian (log) disimpan terpisah di `projects/log-docs`. |
 | `log-docs` | [log documentations](projects/log-docs/README.md) | Draft. | Dokumentasi log kegiatan harian KKN Tematik "Sampah Tuntas" di Kelurahan Cipamokolan. Setiap kegiatan dicatat mengikuti format `notes/log-template.md` (tanggal, kategori, nama aktivitas, deskripsi, volume/satuan, tautan bukti) dan disimpan di `notes/log-real.md`. Berkas ini melengkapi `projects/kegiatan-docs`, yang menyimpan dokumentasi kegiatan yang lebih rinci. |
-| `tuntas-sampah-main` | [Tuntas Sampah — Buku Panduan Pengolahan Sampah](projects/tuntas-sampah-main/README.md) | Draft. | Proyek penyusunan buku panduan praktis pengolahan sampah untuk KKN Tematik |
+| `tuntas-sampah-main` | [Tuntas Sampah](projects/tuntas-sampah-main/README.md) | Draft (arah proyek dan prioritas edukasi diperbarui; `drafts/book-metode.md` siap direfaktor mengikuti `notes/notes.md`). | Proyek penyusunan **body copy dan materi edukasi pengomposan serta pengolahan sampah organik** untuk KKN Tematik Kelurahan Cipamokolan. Outputnya berupa beberapa buku dan media panduan edukasi—dimulai dari **Buku Panduan Metode Pengolahan Sampah** (`drafts/book-metode.md`) yang disusun berdasarkan prioritas metode lapangan (skala RW dan skala rumah tangga) serta pemahaman praktik pengomposan. |
 <!-- END PROJECT INDEX -->
 
 ## Projects
@@ -33,13 +33,13 @@ Dokumentasi kegiatan KKN Tematik "Sampah Tuntas" di Kelurahan Cipamokolan. Berka
 
 Dokumentasi log kegiatan harian KKN Tematik "Sampah Tuntas". Format: `notes/log-template.md`; entri: `notes/log-real.md`. Melengkapi `kegiatan-docs`.
 
-### `tuntas-sampah-main` — Tuntas Sampah (Buku Panduan Pengolahan Sampah)
+### `tuntas-sampah-main` — Tuntas Sampah
 
-Penyusunan buku panduan praktis pengolahan sampah untuk KKN Tematik Kelurahan Cipamokolan. Draft: `drafts/guide-book.md`. Rujukan metode: `notes/informasi-metode.md`.
+Penyusunan *body copy* dan materi edukasi pengomposan serta pengolahan sampah organik untuk KKN Tematik Kelurahan Cipamokolan (dimulai dari buku metode di `drafts/book-metode.md`). Prioritas & rancangan: `notes/notes.md`. Rujukan metode: `notes/informasi-metode.md`.
 
 ## Connections
 
 Notes on how projects relate (shared sources, sequels, cross-references).
 
 - `kegiatan-docs` ↔ `log-docs`: `log-docs` stores daily activity logs (format in `notes/log-template.md`, entries in `notes/log-real.md`); `kegiatan-docs` stores the detailed activity documentation (`k*.md` raw transcripts, `dk*.md` refined discussions). Data flows both ways — log entries are summarized from kegiatan documentation, and detailed kegiatan notes often reference the daily log for chronology and evidence links. Keep both in sync when adding a new activity.
-- `kegiatan-docs` → `tuntas-sampah-main`: `tuntas-sampah-main` is a concrete realization of one of the student-contribution ideas listed in `kegiatan-docs/notes/dk4-koordinasiKedua.md`, section "D. Peluang Kontribusi Mahasiswa: Panduan Visual & Manajemen Media Sosial" — the practical waste-processing guide book (`drafts/guide-book.md`) built from the field coordination findings (methods, troubleshooting, visual guides).
+- `kegiatan-docs` → `tuntas-sampah-main`: `tuntas-sampah-main` is a concrete realization of one of the student-contribution ideas listed in `kegiatan-docs/notes/dk4-koordinasiKedua.md`, section "D. Peluang Kontribusi Mahasiswa: Panduan Visual & Manajemen Media Sosial" — the practical waste-processing guide, built from the field coordination findings (methods, troubleshooting, visual guides).

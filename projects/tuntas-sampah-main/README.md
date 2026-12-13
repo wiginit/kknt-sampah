@@ -1,24 +1,22 @@
-# Tuntas Sampah — Buku Panduan Pengolahan Sampah
+# Tuntas Sampah
 
 _Created 2026-12-10 · `projects/tuntas-sampah-main`_
 
 ## What this is
 
-Proyek penyusunan buku panduan praktis pengolahan sampah untuk KKN Tematik
-Kelurahan Cipamokolan. Panduan merangkum metode pengolahan sampah organik
-skala rumah tangga (mandiri warga) dan skala RW/petugas, berbasis koordinasi
-lapangan dengan Pendamping Kecamatan/Kelurahan (Pak Aang), perangkat kelurahan,
-dan perwakilan kampus. Dilengkapi langkah bernomor, checklist, troubleshooting,
-diagram alur, dan slot foto dokumentasi.
+Proyek penyusunan **body copy dan materi edukasi pengomposan serta pengolahan sampah organik** untuk KKN Tematik Kelurahan Cipamokolan. Outputnya berupa beberapa buku dan media panduan edukasi—dimulai dari **Buku Panduan Metode Pengolahan Sampah** (`drafts/book-metode.md`) yang disusun berdasarkan prioritas metode lapangan (skala RW dan skala rumah tangga) serta pemahaman praktik pengomposan.
 
 ## Goal
 
 - [x] Rangkuman kondisi wilayah RW dan masalah lapangan (`notes/rangkuman-info.md`)
 - [x] Informasi detail metode pengolahan sampah (`notes/informasi-metode.md`)
 - [x] Daftar referensi buku/panduan (`notes/reference.md`)
-- [ ] Draft buku panduan praktis (`drafts/guide-book.md`)
+- [x] Catatan belajar & pendalaman teknis pengomposan (`notes/mynotes.md`)
+- [x] Perancangan arah proyek & prioritas edukasi (`notes/notes.md`)
+- [x] Meta-panduan penyusunan buku metode (`notes/guide-metodebook.md`)
+- [ ] Refaktor draft buku metode sesuai prioritas di `notes/notes.md` (`drafts/book-metode.md`)
 - [ ] Finalisasi & publikasi (keputusan pengguna)
 
 ## Status
 
-Draft.
+Draft (arah proyek dan prioritas edukasi diperbarui; `drafts/book-metode.md` siap direfaktor mengikuti `notes/notes.md`).

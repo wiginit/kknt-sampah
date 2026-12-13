@@ -10,6 +10,25 @@
 
 ## History
 
+### #24 · 2026-12-13 · refactor tuntas-sampah-main direction, priorities, and body-copy guide
+
+- Refaktor arah dan struktur proyek `projects/tuntas-sampah-main`:
+  - Rename `drafts/guide-book.md` → `drafts/book-metode.md` dan pisahkan meta-panduan ke `notes/guide-metodebook.md` (fokus pada *body copy* + struktur buku, dengan Mermaid seperlunya untuk keterbacaan saat pengembangan).
+  - Refine `notes/notes.md` sebagai perancangan prioritas edukasi (Skala RW: Bata Terawang & Buis Beton; Skala Rumah Tangga: Kang Empos, Drum Komposter, Loseda, Ember Tumpuk + lanjutan POC; serta Pemahaman Praktik Proses Kompos).
+  - Perbarui `README.md`, `outline.md`, dan `ABOUT-PROJECTS.md` agar selaras dengan arah proyek terbaru.
+  - Tegaskan format buku non-formal (tanpa bab *Pendahuluan* panjang, langsung ke poin praktik: *baca → paham → aksi* untuk warga/petugas praktisi) di `notes/notes.md`, `notes/guide-metodebook.md`, dan `outline.md`.
+
+**Files**
+- `projects/tuntas-sampah-main/drafts/guide-book.md` — 0 words (-1,383)
+- `projects/tuntas-sampah-main/notes/guide-metodebook.md` — 602 words (+602)
+- `projects/tuntas-sampah-main/notes/notes.md` — 712 words (+420)
+- `projects/tuntas-sampah-main/outline.md` — 219 words (+79)
+- `projects/tuntas-sampah-main/README.md` — 145 words (+35)
+
+_37,931 words total (-247)_
+
+---
+
 ### #23 · 2026-12-13 · expand mynotes methods, elements, and add compressed-mynotes
 
 - Buat `projects/tuntas-sampah-main/notes/compressed-mynotes.md`: versi ringkas (TL;DR) dari `mynotes.md` yang menggabungkan inti pembelajaran (EM4, dekomposisi vs fermentasi POC, air lindi/POC, fotolisis, kelembapan, rasio C:N, bahan coklat, molase, kapur dolomit, EM4 jenis, maggot vs belatung liar, gas botol, pH/TDS, aerob vs anaerob, pengaruh jenis bahan, sains cepat, pertanyaan terbuka singkat, dan catatan penting), plus cheat sheet pilih metode dan cara pakai air lindi aman.
