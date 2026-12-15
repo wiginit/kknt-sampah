@@ -10,6 +10,48 @@
 
 ## History
 
+### #29 · 2026-12-15 · fix date on log kegiatan ke-4
+
+- Perbarui tanggal `# log kegiatan ke-4` pada `projects/log-docs/notes/log-real.md` dari `11/12/2026` menjadi `10/12/2026`.
+
+**Files**
+- `projects/kegiatan-docs/drafts/main.md` — 77 words (0)
+- `projects/kegiatan-docs/notes/dk2-diskusiInternalAwal.md` — 1,814 words (0)
+- `projects/kegiatan-docs/notes/dk3-koordinasiAwal.md` — 2,676 words (0)
+- `projects/kegiatan-docs/notes/dk4-koordinasiKedua.md` — 2,253 words (0)
+- `projects/kegiatan-docs/notes/dk5-KumpulRW2.md` — 1,217 words (0)
+- `projects/kegiatan-docs/notes/k3-koordinasiAwal.md` — 4,641 words (0)
+- `projects/kegiatan-docs/notes/k4-koodinasiKedua.md` — 7,164 words (0)
+- `projects/kegiatan-docs/notes/k5-KumpulRW2.md` — 1,948 words (0)
+- `projects/kegiatan-docs/notes/notes.md` — 133 words (0)
+- `projects/kegiatan-docs/outline.md` — 108 words (0)
+- `projects/kegiatan-docs/README.md` — 133 words (0)
+- `projects/log-docs/drafts/main.md` — 5 words (0)
+- `projects/log-docs/notes/log-real.md` — 327 words (0)
+- `projects/log-docs/notes/log-template.md` — 71 words (0)
+- `projects/log-docs/notes/notes.md` — 24 words (0)
+- `projects/log-docs/outline.md` — 94 words (0)
+- `projects/log-docs/README.md` — 82 words (0)
+- `projects/tuntas-sampah-main/drafts/book-metode.md` — 3,173 words (0)
+- `projects/tuntas-sampah-main/drafts/book-praktik.md` — 1,520 words (0)
+- `projects/tuntas-sampah-main/drafts/guide-book.md` — 0 words (0)
+- `projects/tuntas-sampah-main/drafts/main.md` — 6 words (0)
+- `projects/tuntas-sampah-main/notes/compressed-mynotes.md` — 2,670 words (0)
+- `projects/tuntas-sampah-main/notes/guide-ilmupratekbook.md` — 700 words (0)
+- `projects/tuntas-sampah-main/notes/guide-metodebook.md` — 691 words (0)
+- `projects/tuntas-sampah-main/notes/informasi-metode.md` — 2,305 words (0)
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 8,891 words (0)
+- `projects/tuntas-sampah-main/notes/notes.md` — 819 words (0)
+- `projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md` — 0 words (0)
+- `projects/tuntas-sampah-main/notes/rangkuman-info.md` — 2,308 words (0)
+- `projects/tuntas-sampah-main/notes/reference.md` — 600 words (0)
+- `projects/tuntas-sampah-main/outline.md` — 279 words (0)
+- `projects/tuntas-sampah-main/README.md` — 145 words (0)
+
+_46,874 words total (0)_
+
+---
+
 ### #28 · 2026-12-15 · add k5/dk5 RW 02 docs and log kegiatan ke-5
 
 - Tambahkan transkrip pertemuan RW 02 pada `projects/kegiatan-docs/notes/k5-KumpulRW2.md` dan rangkuman terstruktur `projects/kegiatan-docs/notes/dk5-KumpulRW2.md`, serta perbarui `projects/kegiatan-docs/README.md` dan `outline.md`.

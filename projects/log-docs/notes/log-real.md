@@ -54,7 +54,7 @@ Tautan bukti (opsional): https://drive.google.com/file/d/134PM0JqASl9n591P7Z23WW
 
 # log kegiatan ke-4
 
-Tanggal: 11/12/2026
+Tanggal: 10/12/2026
 
 Kategori Kegiatan: Koordinasi
 
