@@ -10,6 +10,22 @@
 
 ## History
 
+### #30 · 2026-12-15 · sync k5 field updates across tuntas-sampah-main
+
+- Perbarui dan rapikan catatan lapangan `k5` pada `projects/tuntas-sampah-main/notes/notes.md` (variasi rumah daun, *compost pit*, penangguhan Kang Empos, drum komposter non-POC, variasi Loseda pot berkeran POC, serta naiknya prioritas Ember Tumpuk).
+- Sinkronkan pembaruan `k5` ke `projects/tuntas-sampah-main/notes/guide-metodebook.md`, `outline.md`, dan `README.md`, serta tambahkan kotak catatan pembaruan (`> **Catatan Pembaruan (\`k5\`):**`) di `projects/tuntas-sampah-main/drafts/book-metode.md`.
+
+**Files**
+- `projects/tuntas-sampah-main/drafts/book-metode.md` — 3,392 words (+219)
+- `projects/tuntas-sampah-main/notes/guide-metodebook.md` — 790 words (+99)
+- `projects/tuntas-sampah-main/notes/notes.md` — 1,108 words (+289)
+- `projects/tuntas-sampah-main/outline.md` — 320 words (+41)
+- `projects/tuntas-sampah-main/README.md` — 156 words (+11)
+
+_47,533 words total (+659)_
+
+---
+
 ### #29 · 2026-12-15 · fix date on log kegiatan ke-4
 
 - Perbarui tanggal `# log kegiatan ke-4` pada `projects/log-docs/notes/log-real.md` dari `11/12/2026` menjadi `10/12/2026`.

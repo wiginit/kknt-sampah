@@ -13,6 +13,8 @@
 
 ### 1.1 Bata Terawang (Rumah Daun)
 
+> **Catatan Pembaruan (`k5`):** Di lapangan juga ditemukan variasi **rumah daun** yang bukan berbentuk susunan bata berongga, melainkan langsung terhubung ke area/bedengan tanaman sehingga hasil uraiannya langsung dimanfaatkan di tempat.
+
 **Tujuan & Hasil:** Mengolah daun kering dan sampah organik warga dalam jumlah besar menjadi **kompos padat** untuk media tanam kebun.  
 **Estimasi Panen:** 5 minggu – 3 bulan.
 
@@ -58,6 +60,8 @@
 
 ### 1.2 Komposter Buis Beton (3 Lubang per RW)
 
+> **Catatan Pembaruan (`k5`):** Terdapat variasi lebih sederhana di lapangan yang disebut ***compost pit*** (menanam wadah/drum tempat sampah ke dalam tanah) dengan proses anaerobik yang sama.
+
 **Tujuan & Hasil:** Mengolah sampah organik skala komunal RW (5–10 kg/titik/hari) langsung di dalam tanah menjadi **kompos padat** sekaligus membantu resapan air hujan.  
 **Estimasi Panen:** 1 – 3 bulan.
 
@@ -99,6 +103,8 @@
 
 ### 2.1 Kang Empos (Karung Ember Pengomposan)
 
+> **Catatan Pembaruan (`k5`):** Berdasarkan observasi lapangan terbaru, metode ini **tidak lagi diprioritaskan / ditangguhkan** karena banyak unit rusak dan alat/bahannya sudah dibuang, serta warga dinilai belum siap dari sisi koordinasi maupun teknis. Pertimbangkan untuk menandai bagian ini sebagai arsip/non-prioritas pada revisi naskah berikutnya.
+
 **Tujuan & Hasil:** Cara paling mudah dan murah mengolah sampah dapur harian di rumah menjadi **kompos padat**.  
 **Estimasi Panen:** ±1 bulan.
 
@@ -138,6 +144,8 @@
 
 ### 2.2 Drum Komposter *(+ Menghasilkan POC Air Lindi)*
 
+> **Catatan Pembaruan (`k5`):** Rata-rata tiap RW sudah memiliki unit drum komposter di kebun RW yang dapat dipakai warga. Selain itu, ditemukan pula varian drum komposter yang berfokus menghasilkan **kompos padat** saja tanpa pengambilan POC (kemungkinan perbedaan desain saringan/selang masih perlu dipastikan).
+
 **Tujuan & Hasil:** Mengolah sampah organik skala rumah tangga besar/kelompok dalam wadah tertutup untuk menghasilkan **kompos padat** (utama) serta **POC air lindi**.  
 **Estimasi Panen:** 4 – 8 minggu.
 
@@ -174,6 +182,8 @@
 ---
 
 ### 2.3 Loseda (Lodong Sesa Dapur)
+
+> **Catatan Pembaruan (`k5`):** Ditemukan variasi Loseda yang lebih praktis dengan lubang/pipa pemasukan di atas, susunan lapisan tanah dalam pot/wadah tanam, serta keran di bagian bawah yang mengeluarkan **POC**. Mekanisme detailnya masih perlu dicek lebih lanjut sebelum dimasukkan ke naskah utama.
 
 **Tujuan & Hasil:** Mengolah sampah dapur di lahan atau halaman sempit (bahkan di dalam pot) langsung menyatu menjadi **kompos padat**.  
 **Estimasi Panen:** 1 – 3 bulan (±2 bulan).  
@@ -212,6 +222,8 @@
 ---
 
 ### 2.4 Ember Tumpuk *(+ Menghasilkan POC Air Lindi)*
+
+> **Catatan Pembaruan (`k5`):** Seiring gagalnya Kang Empos di lapangan, metode ini menjadi alternatif prioritas untuk diedukasikan karena tidak memerlukan kompos *starter* awal—cukup aktivator **EM4 + molase**—bila alat dan bahannya sudah dibagikan ke warga.
 
 **Tujuan & Hasil:** Mengolah sampah buah/sayur dapur secara harian untuk memanen **2 produk sekaligus**: **kompos padat/kasgot** (ember atas) dan **POC air lindi** (ember bawah).  
 **Estimasi Panen:** ±4 minggu.  

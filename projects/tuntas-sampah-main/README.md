@@ -14,9 +14,9 @@ Proyek penyusunan **body copy dan materi edukasi pengomposan serta pengolahan sa
 - [x] Catatan belajar & pendalaman teknis pengomposan (`notes/mynotes.md`)
 - [x] Perancangan arah proyek & prioritas edukasi (`notes/notes.md`)
 - [x] Meta-panduan penyusunan buku metode (`notes/guide-metodebook.md`)
-- [ ] Refaktor draft buku metode sesuai prioritas di `notes/notes.md` (`drafts/book-metode.md`)
+- [ ] Refaktor draft buku metode sesuai prioritas terbaru di `notes/notes.md` (`drafts/book-metode.md`; catatan pembaruan `k5` sudah ditandai)
 - [ ] Finalisasi & publikasi (keputusan pengguna)
 
 ## Status
 
-Draft (arah proyek dan prioritas edukasi diperbarui; `drafts/book-metode.md` siap direfaktor mengikuti `notes/notes.md`).
+Draft (prioritas edukasi di `notes/notes.md` dan `notes/guide-metodebook.md` diperbarui dengan temuan `k5`; `drafts/book-metode.md` sudah diberi catatan pembaruan dan menunggu revisi isi).

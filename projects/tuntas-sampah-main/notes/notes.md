@@ -28,8 +28,15 @@ Berikut prioritas metode yang perlu diedukasi berdasarkan kondisi lapangan:
 
 1. **Bata Terawang (Rumah Daun)** — menjadi prioritas terdekat karena sudah ada unit yang dibuat tetapi belum diisi, dan rencananya akan diedukasikan pada hari Selasa (termasuk kepada petugas Gober).
    > *"Model bata terawang, dia kemarin bikin bata terawang belum diisi tapi nanti Selasa mau diedukasi sekalian mengedukasi Gober. Kan Gober itu kalau keliling ke RW-RW suka nyapu daun-daun yang kering itu kan disimpan di pinggir-pinggir pohon itu saya disuruh dimasukkan di bata terawang supaya tidak gede pakai aktivator supaya ini ke rumah daun karena ada rumah daun. Nanti jadi kompos, komposnya untuk media tanam di Buruan Sae bikin untuk tanaman di bedengan untuk sayuran pakcoy, caisin."*
+
+   > **Catatan lapangan (`k5`):** Di Buruan Sae RW 02 terdapat media lain bernama **rumah daun**. Meski konsep pengomposan daunnya mirip dengan bata terawang, bentuknya bukan bata berongga, melainkan langsung terhubung dengan area tanaman sehingga hasil uraiannya langsung dimanfaatkan di tempat.
+
 2. **Komposter Buis Beton (3 Lubang per RW)** — ditargetkan selesai akhir Desember (sekitar tanggal 28, mulai di RW 2 dan RW lainnya), sehingga menjadi peluang besar untuk mengedukasi warga sekitar tentang cara menggunakan dan mengelola media ini dengan benar.
    > *"Makanya saya sibuk itu sekarang kan ada program komposter pembuatan komposter per RW tiga lubang. Ini Cipamokolan itu besok juga sudah pada mulai di RW 2 atau di RW lain. Program itu harus selesai tanggal 28 bulan ini, karena itu kan mau pakai buis beton yang digali. Nah itu lagi sibuk itu. Kemarin kan mapping-nya sudah di beberapa RW pemetaan."*
+
+   > **Catatan lapangan (`k5`):** Program buis beton ini juga memiliki versi lebih sederhana yang disebut ***compost pit***—yakni menanam wadah/drum tempat sampah ke dalam tanah. Prosesnya tetap anaerobik, hanya berbeda pada medianya.
+
+<br>
 
 > **Catatan hasil:** kedua metode skala RW di atas hanya menghasilkan **kompos padat**, yang langsung digunakan untuk menyuburkan tanah dan media tanam (tidak perlu diperumit menjadi POC).
 
@@ -37,10 +44,16 @@ Berikut prioritas metode yang perlu diedukasi berdasarkan kondisi lapangan:
 
 Urutan prioritas dari yang paling relevan/banyak digunakan hingga yang lebih kompleks:
 
-1. **Kang Empos** — paling mudah dan tidak membutuhkan banyak bahan, tetapi masih banyak warga yang salah dalam pengelolaannya sehingga perlu panduan yang benar.
-2. **Drum Komposter** — cukup praktis jika membeli drum komposter jadi, namun membutuhkan biaya/persiapan alat yang lebih banyak.
+1. **Kang Empos** *(tidak diprioritaskan)* — awalnya paling mudah dan minim bahan, tetapi berdasarkan temuan lapangan terbaru (`k5`), metode ini sudah tidak digunakan lagi karena banyak unit yang rusak dan alat/bahannya sudah dibuang. Masyarakat dinilai belum siap dari sisi koordinasi (warga–petugas) maupun teknis pembuatan dan pengolahannya.
+2. **Drum Komposter** — cukup praktis jika menggunakan drum jadi, meski butuh persiapan alat atau biaya lebih bila membuat sendiri. Berdasarkan informasi terbaru (`k5`), rata-rata tiap RW sudah memiliki drum komposter di lokasi Buruan Sae yang dapat langsung digunakan warga, selain opsi membuat dan mengelola sendiri di rumah.
+
+   > **Catatan lapangan (`k5`):** Dari observasi di lapangan, terdapat jenis drum komposter yang berfokus menghasilkan **kompos padat** saja tanpa pengambilan **POC** (air lindi)—kemungkinan karena desain medianya berbeda (tanpa saringan/penampung POC atau memakai saluran/selang pembuangan tersendiri yang belum sempat dipastikan). Meski demikian, prinsip prosesnya tetap sama, yakni pengomposan aerobik dengan aktivator **EM4 + molase** untuk membantu dekomposisi.
+
 3. **Loseda (Lodong Sesa Dapur)** — kapasitasnya terbatas (±3 kg per pipa) dan prosesnya agak lama; disarankan memakai aktivator EM4 agar penguraian lebih efektif.
-4. **Ember Tumpuk** — masih jarang digunakan warga sekitar, alat dan bahannya cukup banyak, serta berisiko menyulitkan warga bila muncul masalah (bau, becek, atau belatung).
+
+   > **Catatan lapangan (`k5`):** Dari observasi di lapangan, terdapat variasi Loseda yang dinilai lebih praktis dengan struktur media yang berbeda: lubang/pipa pemasukan sampah organik berada di bagian atas, terintegrasi dengan susunan lapisan tanah di dalam pot/wadah tanam, serta dilengkapi keran di bagian paling bawah untuk mengeluarkan hasil berupa **POC**. Mekanisme detailnya (bagaimana cairan terbentuk dan tersaring di dalamnya) masih perlu dicek dan dipelajari lebih lanjut.
+
+4. **Ember Tumpuk** — sebelumnya jarang digunakan karena alat dan bahannya cukup banyak serta berisiko memicu kendala (bau, becek, atau belatung). Namun seiring gagalnya Kang Empos berdasarkan informasi terbaru (`k5`), metode ini menjadi alternatif yang layak diedukasikan karena tidak memerlukan kompos *starter* awal—cukup aktivator **EM4 + molase**—sehingga warga dapat langsung mencoba membuatnya secara mandiri bila alat dan bahannya sudah disediakan atau dibagikan.
 
 > **Catatan hasil lanjutan:** metode **Ember Tumpuk** dan **Drum Komposter** juga menghasilkan **POC air lindi**, sehingga warga perlu memahami proses lanjutan pengelolaan POC tersebut (pematangan/fotolisis dan pengenceran) sebelum diaplikasikan ke tanaman.
 

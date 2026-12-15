@@ -41,16 +41,16 @@ flowchart TD
 
 ### b) Kumpulkan & pangkas data referensi
 - Sumber data: `notes/informasi-metode.md` (detail metode), namun **pangkas dan sesuaikan cakupan metode berdasarkan prioritas di `notes/notes.md`**:
-  - **Skala RW:** Bata Terawang dan Komposter Buis Beton (fokus kompos padat).
-  - **Skala Rumah Tangga:** Kang Empos, Drum Komposter, Loseda, dan Ember Tumpuk (tambahkan catatan proses lanjutan POC air lindi untuk Drum Komposter & Ember Tumpuk).
+  - **Skala RW:** Bata Terawang (serta catatan variasi **rumah daun** yang terhubung langsung ke bedengan tanaman) dan Komposter Buis Beton (serta catatan variasi lebih sederhana berupa ***compost pit***, fokus kompos padat).
+  - **Skala Rumah Tangga:** Drum Komposter (tersedia di sebagian besar RW; ada varian fokus kompos padat saja maupun yang menghasilkan POC), Loseda (ada variasi terintegrasi pot/lapisan tanah + keran bawah yang menghasilkan POC; mekanismenya perlu dicek lagi), dan Ember Tumpuk (menjadi alternatif utama pengganti **Kang Empos** karena tidak butuh kompos *starter* awal—cukup aktivator EM4 + molase). **Kang Empos** tidak lagi diprioritaskan berdasarkan temuan lapangan (`k5`) karena banyak unit rusak/dibuang serta kendala kesiapan teknis dan koordinasi. *(Tambahkan catatan proses lanjutan POC air lindi untuk Drum Komposter varian POC & Ember Tumpuk).*
 - Sumber rujukan: `notes/reference.md` (buku/panduan) dan `notes/mynotes.md` (pemahaman praktik & detail teknis).
 - Rangkum per metode menjadi *body copy* inti: tujuan/hasil, bahan, langkah praktis, catatan kunci, dan kendala lapangan.
 
 ### c) Susun struktur bagian buku (langsung ke metode)
 Langsung mulai dari metode yang dicari warga/petugas tanpa pembuka formal:
 
-1. **Praktik Skala RW** (Bata Terawang, Komposter Buis Beton)
-2. **Praktik Skala Rumah Tangga** (Kang Empos, Drum Komposter, Loseda, Ember Tumpuk)
+1. **Praktik Skala RW** (Bata Terawang / Rumah Daun, Komposter Buis Beton / *Compost Pit*)
+2. **Praktik Skala Rumah Tangga** (Drum Komposter, Loseda, Ember Tumpuk — *catatan: Kang Empos ditangguhkan sesuai temuan `k5`*)
 3. **Pemahaman Praktik Proses Kompos & Pengelolaan POC** (4 unsur penting, perawatan harian, pengelolaan lanjutan air lindi)
 4. **Perbandingan Cepat, Atasi Masalah, & Istilah Ringkas**
 

@@ -14,13 +14,13 @@
 *(Format non-formal, tanpa pembuka/Mermaid/checklist, langsung ke metode & praktik: baca → paham → aksi)*
 
 1. Praktik Skala RW (fokus kompos padat)
-   - Bata Terawang (Rumah Daun)
-   - Komposter Buis Beton (3 lubang per RW)
+   - Bata Terawang (Rumah Daun) *(+ catatan variasi rumah daun terhubung tanaman)*
+   - Komposter Buis Beton (3 lubang per RW) *(+ catatan variasi compost pit)*
 2. Praktik Skala Rumah Tangga (urutan relevansi lapangan)
-   - Kang Empos
-   - Drum Komposter *(+ pengelolaan lanjutan POC air lindi)*
-   - Loseda (Lodong Sesa Dapur)
-   - Ember Tumpuk *(+ pengelolaan lanjutan POC air lindi)*
+   - Kang Empos *(ditangguhkan / tidak diprioritaskan sesuai temuan `k5`)*
+   - Drum Komposter *(tersedia di kebun RW; ada varian kompos padat saja & varian + POC air lindi)*
+   - Loseda (Lodong Sesa Dapur) *(+ catatan variasi pot terintegrasi dengan keran POC)*
+   - Ember Tumpuk *(+ pengelolaan lanjutan POC air lindi; alternatif prioritas pengganti Kang Empos)*
 3. Pemahaman praktik proses kompos & pengelolaan lanjutan POC
 4. Perbandingan cepat, atasi masalah (*troubleshooting*), dan istilah ringkas
 
