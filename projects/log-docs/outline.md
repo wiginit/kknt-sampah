@@ -7,6 +7,7 @@
    - Kegiatan ke-2: Rapat internal perencanaan (1/12/2026)
    - Kegiatan ke-3: Koordinasi awal dengan Kelurahan Cipamokolan (3/12/2026)
    - Kegiatan ke-4: Koordinasi awal dengan Petugas DLH (11/12/2026)
+   - Kegiatan ke-5: Pertemuan koordinasi dan praktik pengolahan sampah di RW 02 (15/12/2026)
 4. Rujukan ke `projects/kegiatan-docs`
 
 ## Open questions

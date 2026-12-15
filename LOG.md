@@ -10,6 +10,23 @@
 
 ## History
 
+### #28 · 2026-12-15 · add k5/dk5 RW 02 docs and log kegiatan ke-5
+
+- Tambahkan transkrip pertemuan RW 02 pada `projects/kegiatan-docs/notes/k5-KumpulRW2.md` dan rangkuman terstruktur `projects/kegiatan-docs/notes/dk5-KumpulRW2.md`, serta perbarui `projects/kegiatan-docs/README.md` dan `outline.md`.
+- Tambahkan entri `# log kegiatan ke-5` (`Observasi`, 15/12/2026) pada `projects/log-docs/notes/log-real.md` dan perbarui `projects/log-docs/outline.md`.
+
+**Files**
+- `projects/kegiatan-docs/notes/dk5-KumpulRW2.md` — 1,217 words (+1,217)
+- `projects/kegiatan-docs/notes/k5-KumpulRW2.md` — 1,948 words (+1,948)
+- `projects/kegiatan-docs/outline.md` — 108 words (+12)
+- `projects/kegiatan-docs/README.md` — 133 words (+11)
+- `projects/log-docs/notes/log-real.md` — 327 words (+93)
+- `projects/log-docs/outline.md` — 94 words (+13)
+
+_46,874 words total (+3,294)_
+
+---
+
 ### #27 · 2026-12-13 · add practice-understanding book draft and guide
 
 - Buat `projects/tuntas-sampah-main/notes/guide-ilmupratekbook.md`: meta-guide penyusunan `drafts/book-praktik.md` (pemahaman praktik pengomposan), sejajar dengan `guide-metodebook.md`.

@@ -2177,6 +2177,144 @@
           "delta": 0
         }
       }
+    },
+    {
+      "id": 28,
+      "date": "2026-12-15",
+      "label": "add k5/dk5 RW 02 docs and log kegiatan ke-5",
+      "notes": "- Tambahkan transkrip pertemuan RW 02 pada `projects/kegiatan-docs/notes/k5-KumpulRW2.md` dan rangkuman terstruktur `projects/kegiatan-docs/notes/dk5-KumpulRW2.md`, serta perbarui `projects/kegiatan-docs/README.md` dan `outline.md`.\n- Tambahkan entri `# log kegiatan ke-5` (`Observasi`, 15/12/2026) pada `projects/log-docs/notes/log-real.md` dan perbarui `projects/log-docs/outline.md`.",
+      "totalWords": 46874,
+      "wordDelta": 3294,
+      "files": {
+        "projects/kegiatan-docs/drafts/main.md": {
+          "words": 77,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk2-diskusiInternalAwal.md": {
+          "words": 1814,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk3-koordinasiAwal.md": {
+          "words": 2676,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk4-koordinasiKedua.md": {
+          "words": 2253,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk5-KumpulRW2.md": {
+          "words": 1217,
+          "delta": 1217
+        },
+        "projects/kegiatan-docs/notes/k3-koordinasiAwal.md": {
+          "words": 4641,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/k4-koodinasiKedua.md": {
+          "words": 7164,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/k5-KumpulRW2.md": {
+          "words": 1948,
+          "delta": 1948
+        },
+        "projects/kegiatan-docs/notes/notes.md": {
+          "words": 133,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/outline.md": {
+          "words": 108,
+          "delta": 12
+        },
+        "projects/kegiatan-docs/README.md": {
+          "words": 133,
+          "delta": 11
+        },
+        "projects/log-docs/drafts/main.md": {
+          "words": 5,
+          "delta": 0
+        },
+        "projects/log-docs/notes/log-real.md": {
+          "words": 327,
+          "delta": 93
+        },
+        "projects/log-docs/notes/log-template.md": {
+          "words": 71,
+          "delta": 0
+        },
+        "projects/log-docs/notes/notes.md": {
+          "words": 24,
+          "delta": 0
+        },
+        "projects/log-docs/outline.md": {
+          "words": 94,
+          "delta": 13
+        },
+        "projects/log-docs/README.md": {
+          "words": 82,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/book-metode.md": {
+          "words": 3173,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/book-praktik.md": {
+          "words": 1520,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/guide-book.md": {
+          "words": 0,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/main.md": {
+          "words": 6,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/compressed-mynotes.md": {
+          "words": 2670,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/guide-ilmupratekbook.md": {
+          "words": 700,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/guide-metodebook.md": {
+          "words": 691,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/informasi-metode.md": {
+          "words": 2305,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/mynotes.md": {
+          "words": 8891,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/notes.md": {
+          "words": 819,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md": {
+          "words": 0,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/rangkuman-info.md": {
+          "words": 2308,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/reference.md": {
+          "words": 600,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/outline.md": {
+          "words": 279,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/README.md": {
+          "words": 145,
+          "delta": 0
+        }
+      }
     }
   ]
 }

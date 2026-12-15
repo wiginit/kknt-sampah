@@ -66,7 +66,25 @@ Volume/Kuantitas Output: 1
 
 Satuan: pertemuan
 
-Tautan bukti (opsional): -
+Tautan bukti (opsional): https://drive.google.com/file/d/1gT77RSOJ3PKbhVIUoYJjgjPnElDVLNaa/view?usp=sharing
+
+---
+
+# log kegiatan ke-5
+
+Tanggal: 15/12/2026
+
+Kategori Kegiatan: Observasi
+
+Nama Aktivitas: Pertemuan koordinasi, pemaparan teknis, dan praktik pengolahan sampah di RW 02 Kelurahan Cipamokolan
+
+Deskripsi Kegiatan: Menghadiri pertemuan di RW 02 Kelurahan Cipamokolan bersama Seklur, Kasi Ekbang, Ketua RW 02, pendamping DLH Kota Bandung, serta petugas Gaslah, Gober, dan tim Maggot Buruan Sae. Kegiatan meliputi pemaparan teknis RW KBS, TPA Sarimukti, dan program Karasa, diskusi teknis compost pit, sesi praktik serta evaluasi pembuatan kompos dan budidaya maggot, serta koordinasi pendampingan sosialisasi ke RW non-KBS.
+
+Volume/Kuantitas Output: 1
+
+Satuan: pertemuan
+
+Tautan bukti (opsional): https://drive.google.com/file/d/1Wfwx-4MaDwWWFxeCb50kjW3Cv2V7mpAb/view?usp=sharing
 
 ---
 
