@@ -44,6 +44,7 @@ flowchart TD
   - **Skala RW:** Bata Terawang (serta catatan variasi **rumah daun** yang terhubung langsung ke bedengan tanaman) dan Komposter Buis Beton (serta catatan variasi lebih sederhana berupa ***compost pit***, fokus kompos padat).
   - **Skala Rumah Tangga:** Drum Komposter (tersedia di sebagian besar RW; ada varian fokus kompos padat saja maupun yang menghasilkan POC), Loseda (ada variasi terintegrasi pot/lapisan tanah + keran bawah yang menghasilkan POC; mekanismenya perlu dicek lagi), dan Ember Tumpuk (menjadi alternatif utama pengganti **Kang Empos** karena tidak butuh kompos *starter* awal—cukup aktivator EM4 + molase). **Kang Empos** tidak lagi diprioritaskan berdasarkan temuan lapangan (`k5`) karena banyak unit rusak/dibuang serta kendala kesiapan teknis dan koordinasi. *(Tambahkan catatan proses lanjutan POC air lindi untuk Drum Komposter varian POC & Ember Tumpuk).*
   - *(Catatan lapangan baru `k5` untuk Drum Komposter—hanya mention, belum ubah langkah: proses pembuatan di RW 02 [sampah dicacah di atas terpal/kain, dicampur unsur coklat (menyeimbangkan nitrogen dan karbon) + bahan kering seperti serbuk gergaji (membentuk rongga udara), ditambah EM4 + molase, diaduk hingga merata, lalu terpal/kain diangkat untuk memasukkan campuran ke komposter] dan masalah lubang aerasi [pipa bagian dalam & koneksi udara luar pada dinding tong drum belum dilubangi dengan baik, sehingga udara untuk proses aerobik kurang masuk].)*
+  - *(Tambahkan subsection **2.2.1 Drum Komposter — Varian Fokus Kompos Padat (Tanpa Pengambilan POC)**: proses sama dengan 2.2 tanpa kran/penampung POC; mekanisme detail (desain, ada/tidaknya saluran pembuangan, pengelolaan air lindi) masih perlu dipastikan.)*
 - Sumber rujukan: `notes/reference.md` (buku/panduan) dan `notes/mynotes.md` (pemahaman praktik & detail teknis).
 - Rangkum per metode menjadi *body copy* inti: tujuan/hasil, bahan, langkah praktis, catatan kunci, dan kendala lapangan.
 
@@ -51,7 +52,7 @@ flowchart TD
 Langsung mulai dari metode yang dicari warga/petugas tanpa pembuka formal:
 
 1. **Praktik Skala RW** (Bata Terawang / Rumah Daun, Komposter Buis Beton / *Compost Pit*)
-2. **Praktik Skala Rumah Tangga** (Drum Komposter, Loseda, Ember Tumpuk — *catatan: Kang Empos ditangguhkan sesuai temuan `k5`*)
+2. **Praktik Skala Rumah Tangga** (Drum Komposter + varian non-POC, Loseda, Ember Tumpuk — *catatan: Kang Empos ditangguhkan sesuai temuan `k5`*)
 3. **Pemahaman Praktik Proses Kompos & Pengelolaan POC** (4 unsur penting, perawatan harian, pengelolaan lanjutan air lindi)
 4. **Perbandingan Cepat, Atasi Masalah, & Istilah Ringkas**
 

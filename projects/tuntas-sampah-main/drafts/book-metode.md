@@ -183,6 +183,46 @@
 
 ---
 
+### 2.2.1 Drum Komposter — Varian Fokus Kompos Padat (Tanpa Pengambilan POC)
+
+> **Catatan Pembaruan (`k5`):** Ditemukan varian drum komposter yang berfokus menghasilkan **kompos padat** saja tanpa pengambilan **POC** (air lindi)—kemungkinan karena desain medianya berbeda (tanpa saringan/penampung POC atau memakai saluran/selang pembuangan tersendiri). Mekanisme detailnya (desain, ada/tidaknya saluran pembuangan, dan bagaimana air lindi dikelola) masih perlu dipastikan. Prinsip prosesnya tetap sama dengan **2.2**, yakni pengomposan aerobik dengan aktivator **EM4 + molase**.
+
+**Tujuan & Hasil:** Mengolah sampah organik skala rumah tangga/kelompok dalam wadah tertutup untuk menghasilkan **kompos padat** (tanpa pengambilan POC).  
+**Estimasi Panen:** 4 – 8 minggu.
+
+**Bahan/Alat:**
+- 1 drum plastik/logam (misalnya ±120 L) dengan lubang aerasi di dinding/tutup (tanpa kran/penampung air lindi)
+- Sampah organik dapur (dicacah 3–4 cm) + bahan coklat (daun kering, sobekan kardus/*egg tray*)
+- Tanah/kompos jadi, EM4 + molase, dan kapur dolomit (disiapkan untuk berjaga-jaga)
+
+**Pembuatan Media:**
+1. Siapkan drum dan buat lubang-lubang aerasi kecil agar oksigen masuk. (Pada varian ini tidak ada kran/penampung air lindi.)
+2. Aktifkan larutan **EM4 + molase + air selama 1×24 jam** sebelum mulai mengisi drum.
+
+**Struktur Media (dari dasar ke atas):**
+1. **Lapisan 1 (Dasar):** bahan coklat (daun kering, sekam, atau sobekan kardus/*egg tray*) agar rongga udara bawah tetap ada.
+2. **Lapisan 2:** sampah organik dapur (unsur hijau) yang sudah dicacah 3–4 cm.
+3. **Lapisan 3 (Penutup atas):** bahan coklat + taburan tipis tanah/kompos jadi (perbandingan volume total coklat : hijau sekitar 3:1).
+
+**Cara Memasukkan Sampah Organik:**
+1. **Cacah di atas terpal atau kain** (jangan langsung ke drum): cacah **sampah dapur** menjadi ukuran 3–4 cm di atas alas terpal/kain.
+2. Campurkan sampah dengan **unsur coklat** untuk menyeimbangkan nitrogen dan karbon, lalu tambahkan bahan kering seperti **serbuk gergaji** untuk membentuk rongga udara.
+3. Di atas alas yang sama, tambahkan **EM4 + molase** lalu aduk hingga merata agar tersebar dan aktif terurai dengan baik (kompos belum jadi, tetapi sudah teraktivasi).
+4. Angkat terpal/kainnya untuk memasukkan campuran langsung ke dalam drum komposter — takaran lebih tepat dan proses lebih cepat karena bahan sudah tercampur dan teraktivasi.
+5. Tutup drum rapat agar oksigen terjaga dan bau tertahan.
+
+**Cara Pengelolaan & Panen:**
+1. **Perawatan rutin (tiap 1 minggu):** **aduk isi drum 1× seminggu** agar oksigen masuk merata dan tumpukan tidak membusuk bau. Cek kelembapan agar tetap seperti spons diperas.
+2. **Panen kompos padat (setelah 4 – 8 minggu):** saat isi berwarna coklat kehitaman, berbutir halus/remah, dingin, dan berbau tanah, keluarkan kompos untuk digunakan.
+
+**Atasi Masalah:**
+- **Drum berbau asam/busuk atau muncul belatung liar** → taburkan **kapur dolomit** secukupnya + bahan kering, lalu aduk merata dan tutup rapat.
+- **Proses lambat & dingin** → cek apakah bahan terlalu kering (percikkan air) atau lupa aktivasi EM4+molase 1×24 jam.
+
+![Foto: drum komposter varian fokus kompos padat (tanpa kran/penampung POC)](images/drum-komposter-nonpoc.png)
+
+---
+
 ### 2.3 Loseda (Lodong Sesa Dapur)
 
 > **Catatan Pembaruan (`k5`):** Ditemukan variasi Loseda yang lebih praktis dengan lubang/pipa pemasukan di atas, susunan lapisan tanah dalam pot/wadah tanam, serta keran di bagian bawah yang mengeluarkan **POC**. Mekanisme detailnya masih perlu dicek lebih lanjut sebelum dimasukkan ke naskah utama.

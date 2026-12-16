@@ -10,6 +10,20 @@
 
 ## History
 
+### #32 · 2026-12-16 · add 2.2.1 non-POC drum komposter variant and refine input method
+
+- Tambahkan subsection baru `2.2.1 Drum Komposter — Varian Fokus Kompos Padat (Tanpa Pengambilan POC)` pada `drafts/book-metode.md` (proses sama dengan 2.2 tanpa kran/penampung POC; mekanisme detail masih perlu dipastikan per `k5`).
+- Perbarui `notes/guide-metodebook.md` (struktur & catatan) agar mencakup varian non-POC Drum Komposter.
+- Perbarui bagian "Cara Memasukkan Sampah Organik" pada `2.2.1` agar menggunakan proses RW 02: cacah di atas terpal/kain, campur unsur coklat + bahan kering, tambah EM4 + molase dan aduk (kompos belum jadi, teraktivasi), lalu masukkan ke drum (takaran tepat, proses lebih cepat).
+
+**Files**
+- `projects/tuntas-sampah-main/drafts/book-metode.md` — 3,984 words (+458)
+- `projects/tuntas-sampah-main/notes/guide-metodebook.md` — 905 words (+37)
+
+_48,369 words total (+495)_
+
+---
+
 ### #31 · 2026-12-16 · refine k5 RW 02 drum komposter wording across notes/guide/book
 
 - Perbarui redaksi catatan lapangan `k5` pada `notes/notes.md` (proses pembuatan kompos di RW 02: cacah di atas terpal/kain, campur unsur coklat untuk menyeimbangkan nitrogen dan karbon, lalu bahan kering seperti serbuk gergaji untuk rongga udara, tambah EM4 + molase, aduk, lalu masukkan ke komposter) dan perbaiki typo "menambahkkan" → "menambahkan".
