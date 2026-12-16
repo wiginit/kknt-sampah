@@ -49,6 +49,10 @@ Urutan prioritas dari yang paling relevan/banyak digunakan hingga yang lebih kom
 
    > **Catatan lapangan (`k5`):** Dari observasi di lapangan, terdapat jenis drum komposter yang berfokus menghasilkan **kompos padat** saja tanpa pengambilan **POC** (air lindi)—kemungkinan karena desain medianya berbeda (tanpa saringan/penampung POC atau memakai saluran/selang pembuangan tersendiri yang belum sempat dipastikan). Meski demikian, prinsip prosesnya tetap sama, yakni pengomposan aerobik dengan aktivator **EM4 + molase** untuk membantu dekomposisi.
 
+   > **Catatan lapangan (`k5`):** Terkait proses pembuatan dan pengelolaan kompos di RW 02, sampah organik biasanya dicacah terlebih dahulu di atas alas terpal atau kain, lalu dicampur dengan **unsur coklat** untuk menyeimbangkan kandungan nitrogen dan karbon, lalu menambahkan bahan kering seperti **serbuk gergaji** untuk membentuk rongga udara. Di atas alas yang sama, campuran ditambahkan **EM4 + molase** lalu diaduk hingga merata agar tersebar dan aktif terurai dengan baik; setelah itu, terpal/kainnya diangkat untuk memasukkan campuran langsung ke dalam komposter tersebut.
+
+   > **Catatan lapangan (`k5`):** Selain itu, dari segi pembuatan media komposnya masih banyak yang kurang akurat; misalnya di RW 02 terdapat drum komposter yang belum dilubangi dengan baik (baik pada pipa bagian dalam maupun koneksi ke udara luar pada dinding tong drum), sehingga udara untuk proses aerobik kurang masuk.
+
 3. **Loseda (Lodong Sesa Dapur)** — kapasitasnya terbatas (±3 kg per pipa) dan prosesnya agak lama; disarankan memakai aktivator EM4 agar penguraian lebih efektif.
 
    > **Catatan lapangan (`k5`):** Dari observasi di lapangan, terdapat variasi Loseda yang dinilai lebih praktis dengan struktur media yang berbeda: lubang/pipa pemasukan sampah organik berada di bagian atas, terintegrasi dengan susunan lapisan tanah di dalam pot/wadah tanam, serta dilengkapi keran di bagian paling bawah untuk mengeluarkan hasil berupa **POC**. Mekanisme detailnya (bagaimana cairan terbentuk dan tersaring di dalamnya) masih perlu dicek dan dipelajari lebih lanjut.

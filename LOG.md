@@ -10,6 +10,20 @@
 
 ## History
 
+### #31 · 2026-12-16 · refine k5 RW 02 drum komposter wording across notes/guide/book
+
+- Perbarui redaksi catatan lapangan `k5` pada `notes/notes.md` (proses pembuatan kompos di RW 02: cacah di atas terpal/kain, campur unsur coklat untuk menyeimbangkan nitrogen dan karbon, lalu bahan kering seperti serbuk gergaji untuk rongga udara, tambah EM4 + molase, aduk, lalu masukkan ke komposter) dan perbaiki typo "menambahkkan" → "menambahkan".
+- Sinkronkan redaksi yang sama ke `notes/guide-metodebook.md` dan `drafts/book-metode.md` (mention info saja, langkah body copy belum diubah).
+
+**Files**
+- `projects/tuntas-sampah-main/drafts/book-metode.md` — 3,526 words (+134)
+- `projects/tuntas-sampah-main/notes/guide-metodebook.md` — 868 words (+78)
+- `projects/tuntas-sampah-main/notes/notes.md` — 1,237 words (+129)
+
+_47,874 words total (+341)_
+
+---
+
 ### #30 · 2026-12-15 · sync k5 field updates across tuntas-sampah-main
 
 - Perbarui dan rapikan catatan lapangan `k5` pada `projects/tuntas-sampah-main/notes/notes.md` (variasi rumah daun, *compost pit*, penangguhan Kang Empos, drum komposter non-POC, variasi Loseda pot berkeran POC, serta naiknya prioritas Ember Tumpuk).

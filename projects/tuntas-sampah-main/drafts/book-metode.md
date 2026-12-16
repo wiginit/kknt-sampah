@@ -145,6 +145,8 @@
 ### 2.2 Drum Komposter *(+ Menghasilkan POC Air Lindi)*
 
 > **Catatan Pembaruan (`k5`):** Rata-rata tiap RW sudah memiliki unit drum komposter di kebun RW yang dapat dipakai warga. Selain itu, ditemukan pula varian drum komposter yang berfokus menghasilkan **kompos padat** saja tanpa pengambilan POC (kemungkinan perbedaan desain saringan/selang masih perlu dipastikan).
+>
+> **Catatan Pembaruan (`k5`):** Terkait proses pembuatan dan pengelolaan kompos di RW 02, sampah organik biasanya dicacah terlebih dahulu di atas alas terpal atau kain, lalu dicampur dengan **unsur coklat** untuk menyeimbangkan kandungan nitrogen dan karbon, lalu menambahkan bahan kering seperti **serbuk gergaji** untuk membentuk rongga udara; di atas alas yang sama, campuran ditambahkan **EM4 + molase** lalu diaduk hingga merata agar tersebar dan aktif terurai dengan baik, setelah itu terpal/kainnya diangkat untuk memasukkan campuran langsung ke dalam komposter tersebut. Selain itu, dari segi pembuatan media komposnya masih banyak yang kurang akurat; misalnya di RW 02 terdapat drum komposter yang belum dilubangi dengan baik (baik pada pipa bagian dalam maupun koneksi ke udara luar pada dinding tong drum), sehingga udara untuk proses aerobik kurang masuk. *(Catatan ini bersifat mention/rujukan; langkah body copy belum diubah.)*
 
 **Tujuan & Hasil:** Mengolah sampah organik skala rumah tangga besar/kelompok dalam wadah tertutup untuk menghasilkan **kompos padat** (utama) serta **POC air lindi**.  
 **Estimasi Panen:** 4 – 8 minggu.
