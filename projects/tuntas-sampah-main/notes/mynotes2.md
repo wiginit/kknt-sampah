@@ -2,7 +2,11 @@
 
 > Dokumen ini merupakan bagian dari proyek **Sampah Tuntas**. Lihat [README.md](../README.md) untuk gambaran keseluruhan proyek.
 
-> this document is not related one another, it is related when i mention it. point is divided by 3x line of ---- /n 
+> Dokumen ini terdiri dari beberapa bagian yang tidak saling terkait. Setiap bagian dipisahkan oleh tiga baris `---` berturut-turut. Antar-bagian dihubungkan hanya ketika ada referensi silang.
+
+---
+---
+---
 
 ## Pot Ember Vertikal Komposter
 
@@ -122,6 +126,8 @@ Bayangkan tanah di Ember 2 dan Ember 3 seperti spons basah, bukan tembok batu ba
 - **Ujung pipa PVC:** Berhenti tepat di dasar Ember 2, menumpu pada/menutupi saringan kawat agar sampah padat tidak jatuh ke luar.
 - **Ember 1 (Bawah):** Sepenuhnya kosong (tidak ada tanah di dalamnya)—hanya udara dan cairan (POC) yang menetes dari atas, siap dialirkan melalui keran.
 
+---
+---
 ---
 
 ## Terkait IoT Work System Planning
@@ -265,26 +271,32 @@ Bagian ini adalah catatan exploratory tentang kemungkinan menambahkan sistem IoT
 - Jika akan menerapkan sistem IoT, mulai dari yang sederhana dan teruji dulu sebelum menambahkan kompleksitas (sensor, koneksi remote, aplikasi). Teknologi harus melayani kebutuhan, bukan sebaliknya.
 
 ---
+---
+---
 
 ## Terkait Proses Aerob dan Anaerob serta Ide Re-engineering
 
-### proses teknis
-detail terkait proses sebelumnya pernah dijelaskan pada mynotes.md bagian x (help me link it), 
+### Proses Teknis: Aerob dan Anaerob
 
-but in this section i want to tell more about this..
+> Rujukan: Penjelasan proses sebelumnya ada di [mynotes.md](./mynotes.md#perbedaan-dekomposisi-dan-fermentasi-poc) — sub-bagian "Perbedaan dekomposisi dan fermentasi POC". Bagian ini melengkapi dengan penjelasan yang lebih tepat.
 
-i kinda see aerob is just memanfaatkan proses kompos dengan sirkulasi udara and temp of the media, so that is compost by ..... it? (search and tell me and check if that was right)
+**Komposting aerob** adalah proses penguraian sampah organik oleh mikroorganisme yang membutuhkan oksigen. Dalam kondisi aerob, sirkulasi udara lancar dan suhu bisa naik saat proses aktif (sensasi panas di dalam tumpukan kompos). Hasilnya: kompos berbau tanah, tidak bau busuk menyengat, dan relatif cepat. Contoh metode aerob di lapangan: Bata Terawang, Drum Komposter (dengan aduk rutin), dan Loseda.
 
-and secondly i see that unaerob has 2 types, a) unaerob that memanfaatkkan "tanah" untuk proses kkomps sehingga cacing or idk organisme dari tanah tanah langsung raw? mengeloal kompos tsb, and b) there's just raw media unaerob i think this more on temp on closed space, so its really tergantungan dengan unsur2 yang di masukkan pada itu, sehingga mungkin em4+molasi or kompos starter as awalan yang membnatu pengomposan tsb, dan diproses ini juga harus ada pememrlihaan yang kkompleks, seperti buka dan aduk x hari and more (well i know any kompos begitu, so why the unaerob media this different?)
+**Komposting anaerob** terjadi tanpa atau dengan sangat sedikit oksigen. Ada dua bentuk yang sering muncul:
 
-(check if above info right or not, cmiw, but write a correct ansewr)
+1. **Anaerob dengan bantuan tanah/organisme tanah:** Seperti pada Buis Beton yang ditanam di dalam tanah, mikroba tanah dan organisme tanah lokal ikut membantu penguraian. Media tanah berperan sebagai sumber mikroba dan penahan kelembapan.
+2. **Anaerob murni (wadah tertutup tidak berlubang):** Sampah dibiarkan terurai dalam wadah tertutup rapat tanpa sirkulasi udara — misalnya drum yang tidak dilubangi. Proses ini sangat bergantung pada unsur-unsur yang dimasukkan, dan sering menghasilkan bau asam atau menyengat, serta butuh waktu lebih lama. Bisa juga memanfaatkan aktivator seperti EM4 + molase di awal untuk membantu proses.
+
+Perbedaan utama keduanya bukan pada media tanah, melainkan pada **ketersediaan oksigen**. Semua metode kompos — baik yang kelihatan "tanah" maupun yang wadah tertutup — tetap butuh keseimbangan bahan hijau dan coklat. Komposting aerob lebih disukai karena lebih cepat, lebih sedikit bau, dan lebih terkontrol. Kondisi anaerob kadang muncul secara tidak sengaja (wadah tidak dilubangi, sampah terlalu padat dan lembap) dan biasanya menjadi masalah.
+
+**Catatan:** Bahkan pada sistem yang sengaja dibuat anaerob, mikroba aerob tetap ada di lapisan permukaan atau saat tutup dibuka. Yang berubah adalah dominasi prosesnya — apakah aerob atau anaerob yang menguasai.
 
 ### Ide Re-engineering: Simplifikasi dengan Wadah Mini
 
 **Mengapa menginginkan versi mini?**
 
 - Banyak warga memiliki ruang terbatas (hanya jendela, teras sempit, atau lantai kosong).
-- Personels bertanya: "Apakah harus pakai drum besar / bak bata?" — versi mini bisa jadi pintu masuk edukasi yang lebih rendah hambatannya.
+- Personel sering bertanya: "Apakah harus pakai drum besar / bak bata?" — versi mini bisa jadi pintu masuk edukasi yang lebih rendah hambatannya.
 - Wadah plastik bekas (tupperware, tempat sampah kecil, container bekas) mudah didapat dan umumnya gratis.
 
 **Konsep wadah mini sederhana:**
@@ -293,8 +305,8 @@ and secondly i see that unaerob has 2 types, a) unaerob that memanfaatkkan "tana
    - Wadah plastik tertutup (misal 1–5 liter) bisa dijadikan komposter mini jika diberi lubang udara kecil di dinding dan tutup.
    - Tidak harus dibolongi sepenuhnya — yang penting adalah sirkulasi udara minimal.
    - Cocok untuk jumlah sampah sangat kecil (sisa sayur harian 1–2 keluarga kecil).
-2. **Versi "tupperware hiburan" — komposter dinding/di rak:**
-   - Wadah kecil digantung atau diletakkan di rak dinding, diisi BOLHG-BOLONG kecil untuk mikroba dan aerasi.
+2. **Versi container dinding/rak:**
+   - Wadah kecil digantung atau diletakkan di rak dinding, dengan lubang-lubang kecil untuk mikroba dan aerasi.
    - Bisa jadi edisi edukasi visual: "Lihat sampah diubah jadi kompos dalam wadah kecil".
 3. **Wadah dalam staging / perbandingan:**
    - Satu wadah mini sebagai contoh perbandingan: yang satu diberi aktivator EM4+molase, satu lagi tanpa.
@@ -311,13 +323,13 @@ and secondly i see that unaerob has 2 types, a) unaerob that memanfaatkkan "tana
 **Minat warga dan faktor adopsi:**
 
 - Alat yang terlihat mudah dan murah lebih cepat diadopsi.
-- Versi mini bisa menjadi "jatuh cinta" pertama sebelum warga beralih ke metode lebih besar.
+- Versi mini bisa menjadi pengalaman pertama yang menarik sebelum warga beralih ke metode lebih besar.
 - Risiko: container sangat kecil mudah kering atau terlalu basah karena kapasitas kecil — butuh perawatan lebih sering (cek kelembapan).
 
 **Catatan implementasi:**
 
 - Gunakan wadah yang bersih dan tidak berbahaya (bekas makanan sudah dicuci).
-- Hindari wadah yang dipanaskan berlebihan saat pembentukan lubang (plastik bisa meleleh/beracun).
+- Hindari wadah yang dipanaskan berlebihan saat pembentukan lubang (plastik bisa meleleh atau beracun).
 - Jelaskan ke warga bahwa ini adalah **pendekatan edukasi/eksperimen**, bukan pengganti metode utama.
 
 

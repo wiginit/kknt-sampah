@@ -14,7 +14,7 @@ Dokumentasi kegiatan KKN Tematik "Sampah Tuntas" di Kelurahan Cipamokolan, Kecam
 - [x] Dokumen koordinasi kedua ([notes/dk4-koordinasiKedua.md](notes/dk4-koordinasiKedua.md))
 - [x] Dokumen pertemuan koordinasi & praktik RW 02 ([notes/dk5-KumpulRW2.md](notes/dk5-KumpulRW2.md))
 - [ ] Transkrip mentah dirapikan bila diperlukan (keputusan pengguna)
-- [ ] Penyusunan draft ringkasan kegiatan (`drafts/main.md`)
+- [ ] Penyusunan draft ringkasan kegiatan ([drafts/main.md](drafts/main.md))
 
 ## Status
 

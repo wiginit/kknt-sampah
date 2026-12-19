@@ -8,8 +8,8 @@ Dokumentasi log kegiatan harian KKN Tematik "Sampah Tuntas" di Kelurahan Cipamok
 
 ## Goal
 
-- [x] Format log kegiatan (`notes/log-template.md`)
-- [x] Entri log kegiatan ke-1 s/d ke-4 (`notes/log-real.md`)
+- [x] Format log kegiatan ([notes/log-template.md](notes/log-template.md))
+- [x] Entri log kegiatan ke-1 s/d ke-4 ([notes/log-real.md](notes/log-real.md))
 - [ ] Penambahan entri kegiatan berikutnya
 - [ ] Finalisasi & publikasi (keputusan pengguna)
 

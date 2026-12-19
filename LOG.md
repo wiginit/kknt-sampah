@@ -10,6 +10,20 @@
 
 ## History
 
+### #37 · 2026-12-19 · refine wording mynotes2.md + fix unclickable .md references di 5 file
+
+**Files**
+- `projects/kegiatan-docs/outline.md` — 101 words (-7)
+- `projects/kegiatan-docs/README.md` — 127 words (-1)
+- `projects/log-docs/outline.md` — 92 words (-2)
+- `projects/log-docs/README.md` — 80 words (-2)
+- `projects/tuntas-sampah-main/notes/mynotes2.md` — 3,333 words (+117)
+- `projects/tuntas-sampah-main/notes/notes.md` — 1,261 words (-2)
+
+_51,720 words total (+103)_
+
+---
+
 ### #36 · 2026-12-19 · refine formatting + isi konten bagian proses aerob/anaerob dan re-engineering di mynotes2.md
 
 **Files**
@@ -28,10 +42,17 @@ _51,617 words total (+547)_
 
 ### mynotes2.md - Refine formatting + fill section 3 content
 
-- Perbaiki pemisah `---/---/---` jadi `---` saja
+- Perbaiki pemisah `---/---/---` jadi `---` saja (nantinya dikembalikan jadi 3 baris sesuai keinginan user)
 - Isi ulang bagian "Proses Teknis: Aerob dan Anaerob" dengan penjelasan yang benar (bukan placeholder)
 - Isi ulang bagian "Ide Re-engineering: Simplifikasi dengan Wadah Mini" dengan konsep wadah plastik bekas sebagai komposter mini
 - Semua bahasa Indonesia, tidak ada English
+
+### Link & formatting cleanup (multiple files)
+
+- Perbaiki wording blockquote di mynotes2.md (terjemahan Indonesian, sebutkan 3 baris `---` berturut-turut)
+- Ubah referensi `.md` yang tidak terklik (format ``(`file.md`)``) menjadi link Markdown di: notes.md, kegiatan-docs/outline.md, log-docs/outline.md, log-docs/README.md, kegiatan-docs/README.md
+- Link mynotes2.md → mynotes.md diarahkan langsung ke sub-bagian "Perbedaan dekomposisi dan fermentasi POC" via anchor
+- Cek semua link Markdown: tidak ada link yang mengarah ke file tidak ada (broken target)
 
 **Files**
 - `projects/tuntas-sampah-main/notes/mynotes2.md` — 2,669 words (+160)

@@ -1,8 +1,8 @@
 # Outline — log documentations
 
 1. Pendahuluan & tujuan pencatatan log kegiatan
-2. Format entri log (`notes/log-template.md`)
-3. Log kegiatan (`notes/log-real.md`)
+2. Format entri log ([notes/log-template.md](notes/log-template.md))
+3. Log kegiatan ([notes/log-real.md](notes/log-real.md))
    - Kegiatan ke-1: Sosialisasi program KKN (25/11/2026)
    - Kegiatan ke-2: Rapat internal perencanaan (1/12/2026)
    - Kegiatan ke-3: Koordinasi awal dengan Kelurahan Cipamokolan (3/12/2026)
