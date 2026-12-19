@@ -10,6 +10,20 @@
 
 ## History
 
+### #35 · 2026-12-19 · tambahkan tabel contoh IoT per metode di mynotes2.md
+
+### mynotes2.md - Add IoT example table for each method
+
+- Tambahkan tabel contoh implementasi IoT per metode komposting di mynotes2.md (bata terawang, buis beton, kang empos, drum komposter, loseda, ember tumpuk)
+- Tabel menunjukkan apa yang bisa dimonitor, di mana sensor, dan catatan singkat per metode
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes2.md` — 2,669 words (+160)
+
+_51,070 words total (+160)_
+
+---
+
 ### #34 · 2026-12-19 · refine mynotes2.md IoT section, move sensor soil question to reference implementation and add answer
 
 ### mynotes2.md - IoT section refinement

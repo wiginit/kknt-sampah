@@ -234,6 +234,18 @@ Bagian ini adalah catatan exploratory tentang kemungkinan menambahkan sistem IoT
 - **Koneksi dan daya:** Pastikan sumber daya stabil dan terlindung.
 - **Biaya vs manfaat:** Pertimbangkan apakah sistem IoT layak untuk skala proyek Anda. Untuk komposting skala rumah tangga, mungkin timer sederhana atau monitoring manual sudah cukup.
 
+**Contoh IoT untuk setiap metode (singkat):**
+
+| Metode | Apa yang bisa dimonitor | Di mana sensor/perangkat | Catatan |
+| :--- | :--- | :--- | :--- |
+| **Bata Terawang / Buis Beton** | Suhu tumpukan, kelembapan media | Di luar bak/lubang, probe masuk ke media | Perawatan rutin masih manual; IoT hanya untuk monitoring |
+| **Kang Empos** | Kelembapan karung/ember | Di luar ember; probe ke dalam karung (opsional) | Metode sederhana; IoT tidak perlu. Cukup cek manual |
+| **Drum Komposter** | Suhu drum, kapan perlu aduk, kadar air lindi (opsional) | Sensor suhu di luar drum; sensor kelembapan di dalam | IoT bisa mengingatkan jadwal aduk 1×/minggu |
+| **Loseda (Pipa PVC)** | Suhu pipa, kadar air yang menetes | Sensor di luar pipa atau di area penampung | Mirip drum; monitor suhu proses, air lindi opsional |
+| **Ember Tumpuk** | Suhu ember atas, kadar air lindi di ember bawah | Sensor suhu di luar ember atas; sensor level/air di ember bawah | IoT bisa notifikasi saat air lindi penuh untuk panen |
+
+> Catatan: Ini adalah contoh eksploratif. IoT bukan bagian wajib dari metode komposting. Pilih sesuai kebutuhan.
+
 **Perencanaan sistem IoT untuk komposting (langkah sederhana):**
 
 1. **Tentukan apa yang ingin dimonitor:** Suhu saja? Kelembapan? Keduanya?
