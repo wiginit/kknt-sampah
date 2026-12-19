@@ -10,6 +10,21 @@
 
 ## History
 
+### #34 · 2026-12-19 · refine mynotes2.md IoT section, move sensor soil question to reference implementation and add answer
+
+### mynotes2.md - IoT section refinement
+
+- Pindahkan placeholder pertanyaan "apakah sensor bisa pada tanah?" dari bagian IoT ke bagian [Reference Implementation] auto sprinkler
+- Ganti placeholder dengan jawaban lengkap tentang sensor tanah (soil moisture, suhu, pH) dan cara pakainya
+- Hapus jawaban dari bagian IoT karena pertanyaan sekarang ada di bagian sprinkler
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes2.md` — 2,509 words (+591)
+
+_50,910 words total (+591)_
+
+---
+
 ### #33 · 2026-12-19 · refine mynotes2.md to full Indonesian, add IoT planning section, fix links
 
 - Ubah seluruh tulisan `mynotes2.md` ke Bahasa Indonesia (hapus teks Inggris: bagian 7 dan IoT planning).
