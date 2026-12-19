@@ -1,4 +1,4 @@
-# Notes — Tuntas Sampah
+# Notes — Sampah Tuntas
 
 Proyek ini berfokus pada penyusunan **body copy dan materi edukasi pengomposan serta pengolahan sampah organik**. Seluruh catatan, riset lapangan, dan perancangan materi dikumpulkan di sini dengan output berupa beberapa buku/media panduan edukasi.
 
@@ -38,7 +38,7 @@ Berikut prioritas metode yang perlu diedukasi berdasarkan kondisi lapangan:
 
 <br>
 
-> **Catatan hasil:** kedua metode skala RW di atas hanya menghasilkan **kompos padat**, yang langsung digunakan untuk menyuburkan tanah dan media tanam (tidak perlu diperumit menjadi POC).
+> **Catatan hasil:** Kedua metode skala RW di atas hanya menghasilkan **kompos padat**, yang langsung digunakan untuk menyuburkan tanah dan media tanam (tidak perlu diperumit menjadi POC).
 
 #### 2. Skala Rumah Tangga — Panduan Mengelola Kompos Mandiri
 
@@ -55,7 +55,7 @@ Urutan prioritas dari yang paling relevan/banyak digunakan hingga yang lebih kom
 
 3. **Loseda (Lodong Sesa Dapur)** — kapasitasnya terbatas (±3 kg per pipa) dan prosesnya agak lama; disarankan memakai aktivator EM4 agar penguraian lebih efektif.
 
-   > **Catatan lapangan (`k5`):** Dari observasi di lapangan, terdapat variasi Loseda yang dinilai lebih praktis dengan struktur media yang berbeda: lubang/pipa pemasukan sampah organik berada di bagian atas, terintegrasi dengan susunan lapisan tanah di dalam pot/wadah tanam, serta dilengkapi keran di bagian paling bawah untuk mengeluarkan hasil berupa **POC**. Mekanisme detailnya (bagaimana cairan terbentuk dan tersaring di dalamnya) masih perlu dicek dan dipelajari lebih lanjut.
+   > **Catatan lapangan (`k5`):** Dari observasi di lapangan, terdapat variasi Loseda yang dinilai lebih praktis dengan struktur media yang berbeda: lubang/pipa pemasukan sampah organik berada di bagian atas, terintegrasi dengan susunan lapisan tanah di dalam pot/wadah tanam, serta dilengkapi keran di bagian paling bawah untuk mengeluarkan hasil berupa **POC**. Mekanisme detailnya (bagaimana cairan terbentuk dan tersaring di dalamnya) masih perlu dicek dan dipelajari lebih lanjut (ternyata ini adalah variasi **`pot ember vertikal komposter`** yang lebih detail dijelaskan di [`mynotes2.md`](./mynotes2.md)).
 
 4. **Ember Tumpuk** — sebelumnya jarang digunakan karena alat dan bahannya cukup banyak serta berisiko memicu kendala (bau, becek, atau belatung). Namun seiring gagalnya Kang Empos berdasarkan informasi terbaru (`k5`), metode ini menjadi alternatif yang layak diedukasikan karena tidak memerlukan kompos *starter* awal—cukup aktivator **EM4 + molase**—sehingga warga dapat langsung mencoba membuatnya secara mandiri bila alat dan bahannya sudah disediakan atau dibagikan.
 
@@ -73,3 +73,6 @@ Selain panduan langkah per metode, warga perlu dibekali **pemahaman praktik** di
 
 Dengan menggabungkan **panduan pengelolaan metode** dan **pemahaman praktik**, warga tidak hanya bisa mengikuti langkah, tetapi juga paham cara merawat dan mengatasi kendala di lapangan.
 
+---
+
+*Catatan: Dokumen ini akan diperbarui sesuai temuan lapangan terbaru (`k5`) dan perkembangan desain buku.*

@@ -1,7 +1,7 @@
-# Panduan Penyusunan Body Copy Buku Metode (`book-metode.md`)
+# Panduan Penyusunan Body Copy Buku Metode ([book-metode.md](drafts/book-metode.md))
 
-Dokumen ini adalah **panduan (meta-guide)** untuk menyusun `drafts/book-metode.md`.  
-**Sifat dokumen:** `book-metode.md` **bukan buku jadi yang sudah di-layout penuh**, melainkan **naskah *body copy* dan kerangka struktur buku** yang menjadi bahan baku pengembangan buku aslinya (desain/layout).
+Dokumen ini adalah **panduan (meta-guide)** untuk menyusun [drafts/book-metode.md](drafts/book-metode.md).  
+**Sifat dokumen:** [book-metode.md](drafts/book-metode.md) **bukan buku jadi yang sudah di-layout penuh**, melainkan **naskah *body copy* dan kerangka struktur buku** yang menjadi bahan baku pengembangan buku aslinya (desain/layout).
 
 ---
 
@@ -37,15 +37,15 @@ flowchart TD
 ### a) Tentukan *scope* & *audience*
 - **Fokus:** *body copy* + struktur isi buku panduan metode pengolahan sampah (skala RW dan skala rumah tangga).
 - **Audience:** warga, pengurus RW, petugas (Gober/Gaslah), mahasiswa KKN, serta tim desain/layout yang akan mengembangkan buku aslinya.
-- **Output:** `drafts/book-metode.md` (draft naskah & struktur) → nanti `final/`.
+- **Output:** [drafts/book-metode.md](drafts/book-metode.md) (draft naskah & struktur) → nanti `final/`.
 
 ### b) Kumpulkan & pangkas data referensi
-- Sumber data: `notes/informasi-metode.md` (detail metode), namun **pangkas dan sesuaikan cakupan metode berdasarkan prioritas di `notes/notes.md`**:
+- Sumber data: [notes/informasi-metode.md](notes/informasi-metode.md) (detail metode), namun **pangkas dan sesuaikan cakupan metode berdasarkan prioritas di [notes/notes.md](notes/notes.md)**:
   - **Skala RW:** Bata Terawang (serta catatan variasi **rumah daun** yang terhubung langsung ke bedengan tanaman) dan Komposter Buis Beton (serta catatan variasi lebih sederhana berupa ***compost pit***, fokus kompos padat).
   - **Skala Rumah Tangga:** Drum Komposter (tersedia di sebagian besar RW; ada varian fokus kompos padat saja maupun yang menghasilkan POC), Loseda (ada variasi terintegrasi pot/lapisan tanah + keran bawah yang menghasilkan POC; mekanismenya perlu dicek lagi), dan Ember Tumpuk (menjadi alternatif utama pengganti **Kang Empos** karena tidak butuh kompos *starter* awal—cukup aktivator EM4 + molase). **Kang Empos** tidak lagi diprioritaskan berdasarkan temuan lapangan (`k5`) karena banyak unit rusak/dibuang serta kendala kesiapan teknis dan koordinasi. *(Tambahkan catatan proses lanjutan POC air lindi untuk Drum Komposter varian POC & Ember Tumpuk).*
   - *(Catatan lapangan baru `k5` untuk Drum Komposter—hanya mention, belum ubah langkah: proses pembuatan di RW 02 [sampah dicacah di atas terpal/kain, dicampur unsur coklat (menyeimbangkan nitrogen dan karbon) + bahan kering seperti serbuk gergaji (membentuk rongga udara), ditambah EM4 + molase, diaduk hingga merata, lalu terpal/kain diangkat untuk memasukkan campuran ke komposter] dan masalah lubang aerasi [pipa bagian dalam & koneksi udara luar pada dinding tong drum belum dilubangi dengan baik, sehingga udara untuk proses aerobik kurang masuk].)*
   - *(Tambahkan subsection **2.2.1 Drum Komposter — Varian Fokus Kompos Padat (Tanpa Pengambilan POC)**: proses sama dengan 2.2 tanpa kran/penampung POC; mekanisme detail (desain, ada/tidaknya saluran pembuangan, pengelolaan air lindi) masih perlu dipastikan.)*
-- Sumber rujukan: `notes/reference.md` (buku/panduan) dan `notes/mynotes.md` (pemahaman praktik & detail teknis).
+- Sumber rujukan: [notes/reference.md](notes/reference.md) (buku/panduan) dan [notes/mynotes.md](notes/mynotes.md) (pemahaman praktik & detail teknis).
 - Rangkum per metode menjadi *body copy* inti: tujuan/hasil, bahan, langkah praktis, catatan kunci, dan kendala lapangan.
 
 ### c) Susun struktur bagian buku (langsung ke metode)
@@ -68,7 +68,7 @@ Template *body copy* tiap metode:
 8. **Penanda Slot Foto/Ilustrasi** `![...]` (catatan kebutuhan visual untuk buku asli)
 
 ### e) Penanda visual & tabel
-- **Tanpa diagram Mermaid** di dalam `book-metode.md`.
+- **Tanpa diagram Mermaid** di dalam [book-metode.md](drafts/book-metode.md).
 - **Tabel:** dipakai hanya untuk ringkasan unsur, perbandingan metode, dan *Benar vs Salah*.
 - **Slot foto:** `![Foto: ...](images/nama.png)` sebagai penanda aset visual yang disediakan pengguna. Jangan generate gambar otomatis.
 

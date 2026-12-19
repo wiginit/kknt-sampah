@@ -1,6 +1,6 @@
 # Informasi Detail Metode Pengolahan Sampah (Sumber: Internet)
 
-Dokumen ini merangkum informasi detail (dari pencarian internet) terkait metode-metode pengolahan sampah yang disebut dalam `rangkuman-info.md`, baik skala terpusat (RW/petugas) maupun skala rumah tangga (mandiri warga). Tiap metode mencakup deskripsi, bahan/alat, tahapan, keunggulan, catatan praktik, dan diagram alur (Mermaid).
+Dokumen ini merangkum informasi detail (dari pencarian internet) terkait metode-metode pengolahan sampah yang disebut dalam [rangkuman-info.md](rangkuman-info.md), baik skala terpusat (RW/petugas) maupun skala rumah tangga (mandiri warga). Tiap metode mencakup deskripsi, bahan/alat, tahapan, keunggulan, catatan praktik, dan diagram alur (Mermaid).
 
 ---
 

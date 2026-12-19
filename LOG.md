@@ -10,6 +10,30 @@
 
 ## History
 
+### #33 · 2026-12-19 · refine mynotes2.md to full Indonesian, add IoT planning section, fix links
+
+- Ubah seluruh tulisan `mynotes2.md` ke Bahasa Indonesia (hapus teks Inggris: bagian 7 dan IoT planning).
+- Update referensi `mynotes2.md` di `notes/notes.md` jadi link clickable.
+- Refine formatting `mynotes2.md`: perbaiki numbered list, struktur heading lebih rapi, tambahkan penjelasan IoT yang sebelumnya kosong.
+- Ganti semua "Tuntas Sampah" → "Sampah Tuntas" (case insensitive) di README.md, outline.md, notes.md, dan ABOUT-PROJECTS.md.
+- Ubah semua referensi `.md` yang tidak clickable menjadi link di seluruh file proyek.
+
+**Files**
+- `projects/kegiatan-docs/README.md` — 128 words (-5)
+- `projects/tuntas-sampah-main/drafts/book-metode.md` — 3,983 words (-1)
+- `projects/tuntas-sampah-main/drafts/book-praktik.md` — 1,519 words (-1)
+- `projects/tuntas-sampah-main/notes/compressed-mynotes.md` — 2,671 words (+1)
+- `projects/tuntas-sampah-main/notes/guide-ilmupratekbook.md` — 706 words (+6)
+- `projects/tuntas-sampah-main/notes/guide-metodebook.md` — 910 words (+5)
+- `projects/tuntas-sampah-main/notes/mynotes2.md` — 1,918 words (+1,918)
+- `projects/tuntas-sampah-main/notes/notes.md` — 1,263 words (+26)
+- `projects/tuntas-sampah-main/outline.md` — 325 words (+5)
+- `projects/tuntas-sampah-main/README.md` — 152 words (-4)
+
+_50,319 words total (+1,950)_
+
+---
+
 ### #32 · 2026-12-16 · add 2.2.1 non-POC drum komposter variant and refine input method
 
 - Tambahkan subsection baru `2.2.1 Drum Komposter — Varian Fokus Kompos Padat (Tanpa Pengambilan POC)` pada `drafts/book-metode.md` (proses sama dengan 2.2 tanpa kran/penampung POC; mekanisme detail masih perlu dipastikan per `k5`).

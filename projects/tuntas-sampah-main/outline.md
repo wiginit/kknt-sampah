@@ -1,15 +1,15 @@
-# Outline — Tuntas Sampah
+# Outline — Sampah Tuntas
 
 ## 1. Perencanaan & Riset (`notes/`)
 
-- `notes/notes.md` — arah proyek, prioritas metode yang perlu diedukasi (Skala RW & Skala Rumah Tangga), serta fokus pemahaman praktik.
-- `notes/rangkuman-info.md` — kondisi wilayah RW dan kendala lapangan.
-- `notes/informasi-metode.md` — detail teknis seluruh metode pengolahan sampah.
-- `notes/mynotes.md` — pendalaman materi (unsur pengomposan, air lindi/POC, perbandingan metode, dan teori pendukung).
-- `notes/guide-metodebook.md` — panduan struktur penyusunan `drafts/book-metode.md`.
-- `notes/reference.md` — daftar referensi buku dan panduan.
+- [notes/notes.md](notes/notes.md) — arah proyek, prioritas metode yang perlu diedukasi (Skala RW & Skala Rumah Tangga), serta fokus pemahaman praktik.
+- [notes/rangkuman-info.md](notes/rangkuman-info.md) — kondisi wilayah RW dan kendala lapangan.
+- [notes/informasi-metode.md](notes/informasi-metode.md) — detail teknis seluruh metode pengolahan sampah.
+- [notes/mynotes.md](notes/mynotes.md) — pendalaman materi (unsur pengomposan, air lindi/POC, perbandingan metode, dan teori pendukung).
+- [notes/guide-metodebook.md](notes/guide-metodebook.md) — panduan struktur penyusunan [drafts/book-metode.md](drafts/book-metode.md).
+- [notes/reference.md](notes/reference.md) — daftar referensi buku dan panduan.
 
-## 2. Draft Buku Panduan Metode (`drafts/book-metode.md`)
+## 2. Draft Buku Panduan Metode ([drafts/book-metode.md](drafts/book-metode.md))
 
 *(Format non-formal, tanpa pembuka/Mermaid/checklist, langsung ke metode & praktik: baca → paham → aksi)*
 
@@ -24,7 +24,7 @@
 3. Pemahaman praktik proses kompos & pengelolaan lanjutan POC
 4. Perbandingan cepat, atasi masalah (*troubleshooting*), dan istilah ringkas
 
-## 3. Draft Buku Pemahaman Praktik (`drafts/book-praktik.md`)
+## 3. Draft Buku Pemahaman Praktik ([drafts/book-praktik.md](drafts/book-praktik.md))
 
 *(Format non-formal, tanpa pembuka/Mermaid/checklist, langsung ke pemahaman praktis: baca → paham → aksi)*
 
@@ -37,7 +37,7 @@
 
 ## Open questions
 
-- Buku/media edukasi apa saja yang akan dibuat selain `book-metode.md` (misalnya poster/infografis atau buku pemahaman praktik terpisah)?
+- Buku/media edukasi apa saja yang akan dibuat selain [book-metode.md](drafts/book-metode.md) (misalnya poster/infografis atau buku pemahaman praktik terpisah)?
 - Apakah buku final dicetak atau digital (PDF)?
 - Siapa yang menyediakan foto dokumentasi lapangan (slot gambar)?
 - Kapan draft dipindahkan ke `final/` (keputusan pengguna)?

@@ -18,7 +18,7 @@
 | --- | --- | --- | --- |
 | `kegiatan-docs` | [kegiatan documentations](projects/kegiatan-docs/README.md) | Draft. | Dokumentasi kegiatan KKN Tematik "Sampah Tuntas" di Kelurahan Cipamokolan, Kecamatan Rancasari, Kota Bandung. Proyek ini menyimpan dua jenis berkas: `k*.md` berisi transkrip mentah/dokumentasi asli kegiatan, dan `dk*.md` berisi hasil diskusi yang sudah dirapikan dan didokumentasikan dengan baik (arah kegiatan, koordinasi awal, koordinasi kedua). Berkas-berkas ini menjadi rujukan agar progress kegiatan dan titik terakhir pekerjaan tidak hilang. Berkas kegiatan harian (log) disimpan terpisah di `projects/log-docs`. |
 | `log-docs` | [log documentations](projects/log-docs/README.md) | Draft. | Dokumentasi log kegiatan harian KKN Tematik "Sampah Tuntas" di Kelurahan Cipamokolan. Setiap kegiatan dicatat mengikuti format `notes/log-template.md` (tanggal, kategori, nama aktivitas, deskripsi, volume/satuan, tautan bukti) dan disimpan di `notes/log-real.md`. Berkas ini melengkapi `projects/kegiatan-docs`, yang menyimpan dokumentasi kegiatan yang lebih rinci. |
-| `tuntas-sampah-main` | [Tuntas Sampah](projects/tuntas-sampah-main/README.md) | Draft (prioritas edukasi di `notes/notes.md` dan `notes/guide-metodebook.md` diperbarui dengan temuan `k5`; `drafts/book-metode.md` sudah diberi catatan pembaruan dan menunggu revisi isi). | Proyek penyusunan **body copy dan materi edukasi pengomposan serta pengolahan sampah organik** untuk KKN Tematik Kelurahan Cipamokolan. Outputnya berupa beberapa buku dan media panduan edukasi—dimulai dari **Buku Panduan Metode Pengolahan Sampah** (`drafts/book-metode.md`) yang disusun berdasarkan prioritas metode lapangan (skala RW dan skala rumah tangga) serta pemahaman praktik pengomposan. |
+| `tuntas-sampah-main` | [Sampah Tuntas](projects/tuntas-sampah-main/README.md) | Draft (prioritas edukasi di [notes/notes.md](notes/notes.md) dan [notes/guide-metodebook.md](notes/guide-metodebook.md) diperbarui dengan temuan `k5`; [drafts/book-metode.md](drafts/book-metode.md) sudah diberi catatan pembaruan dan menunggu revisi isi). | Proyek penyusunan **body copy dan materi edukasi pengomposan serta pengolahan sampah organik** untuk KKN Tematik Kelurahan Cipamokolan. Outputnya berupa beberapa buku dan media panduan edukasi—dimulai dari **Buku Panduan Metode Pengolahan Sampah** ([drafts/book-metode.md](drafts/book-metode.md)) yang disusun berdasarkan prioritas metode lapangan (skala RW dan skala rumah tangga) serta pemahaman praktik pengomposan. |
 <!-- END PROJECT INDEX -->
 
 ## Projects
@@ -27,19 +27,19 @@
 
 ### `kegiatan-docs` — kegiatan documentations
 
-Dokumentasi kegiatan KKN Tematik "Sampah Tuntas" di Kelurahan Cipamokolan. Berkas `k*.md` berisi transkrip mentah/dokumentasi asli kegiatan; `dk*.md` berisi hasil diskusi yang sudah dirapikan. Rujukan: `notes/notes.md`.
+Dokumentasi kegiatan KKN Tematik "Sampah Tuntas" di Kelurahan Cipamokolan. Berkas `k*.md` berisi transkrip mentah/dokumentasi asli kegiatan; `dk*.md` berisi hasil diskusi yang sudah dirapikan. Rujukan: [notes/notes.md](projects/kegiatan-docs/notes/notes.md).
 
 ### `log-docs` — log documentations
 
-Dokumentasi log kegiatan harian KKN Tematik "Sampah Tuntas". Format: `notes/log-template.md`; entri: `notes/log-real.md`. Melengkapi `kegiatan-docs`.
+Dokumentasi log kegiatan harian KKN Tematik "Sampah Tuntas". Format: [notes/log-template.md](projects/log-docs/notes/log-template.md); entri: [notes/log-real.md](projects/log-docs/notes/log-real.md). Melengkapi `kegiatan-docs`.
 
-### `tuntas-sampah-main` — Tuntas Sampah
+### `tuntas-sampah-main` — Sampah Tuntas
 
-Penyusunan *body copy* dan materi edukasi pengomposan serta pengolahan sampah organik untuk KKN Tematik Kelurahan Cipamokolan (dimulai dari buku metode di `drafts/book-metode.md`). Prioritas & rancangan: `notes/notes.md`. Rujukan metode: `notes/informasi-metode.md`.
+Penyusunan *body copy* dan materi edukasi pengomposan serta pengolahan sampah organik untuk KKN Tematik Kelurahan Cipamokolan (dimulai dari buku metode di [drafts/book-metode.md](projects/tuntas-sampah-main/drafts/book-metode.md)). Prioritas & rancangan: [notes/notes.md](projects/tuntas-sampah-main/notes/notes.md). Rujukan metode: [notes/informasi-metode.md](projects/tuntas-sampah-main/notes/informasi-metode.md).
 
 ## Connections
 
 Notes on how projects relate (shared sources, sequels, cross-references).
 
-- `kegiatan-docs` ↔ `log-docs`: `log-docs` stores daily activity logs (format in `notes/log-template.md`, entries in `notes/log-real.md`); `kegiatan-docs` stores the detailed activity documentation (`k*.md` raw transcripts, `dk*.md` refined discussions). Data flows both ways — log entries are summarized from kegiatan documentation, and detailed kegiatan notes often reference the daily log for chronology and evidence links. Keep both in sync when adding a new activity.
-- `kegiatan-docs` → `tuntas-sampah-main`: `tuntas-sampah-main` is a concrete realization of one of the student-contribution ideas listed in `kegiatan-docs/notes/dk4-koordinasiKedua.md`, section "D. Peluang Kontribusi Mahasiswa: Panduan Visual & Manajemen Media Sosial" — the practical waste-processing guide, built from the field coordination findings (methods, troubleshooting, visual guides).
+- `kegiatan-docs` ↔ `log-docs`: `log-docs` stores daily activity logs (format in [notes/log-template.md](projects/log-docs/notes/log-template.md), entries in [notes/log-real.md](projects/log-docs/notes/log-real.md)); `kegiatan-docs` stores the detailed activity documentation (`k*.md` raw transcripts, `dk*.md` refined discussions). Data flows both ways — log entries are summarized from kegiatan documentation, and detailed kegiatan notes often reference the daily log for chronology and evidence links. Keep both in sync when adding a new activity.
+- `kegiatan-docs` → `tuntas-sampah-main`: `tuntas-sampah-main` is a concrete realization of one of the student-contribution ideas listed in [kegiatan-docs/notes/dk4-koordinasiKedua.md](projects/kegiatan-docs/notes/dk4-koordinasiKedua.md), section "D. Peluang Kontribusi Mahasiswa: Panduan Visual & Manajemen Media Sosial" — the practical waste-processing guide, built from the field coordination findings (methods, troubleshooting, visual guides).
