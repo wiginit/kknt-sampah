@@ -2,10 +2,12 @@
 
 > Dokumen ini merupakan bagian dari proyek **Sampah Tuntas**. Lihat [README.md](../README.md) untuk gambaran keseluruhan proyek.
 
-> Dokumen ini terdiri dari beberapa bagian yang tidak saling terkait. Setiap bagian dipisahkan oleh tiga baris `---` berturut-turut. Antar-bagian dihubungkan hanya ketika ada referensi silang.
+| Bagian | Sub-bagian | Isi |
+| :--- | :--- | :--- |
+| [Pot Ember Vertikal Komposter](#pot-ember-vertikal-komposter) | 7 sub-bab (1–7) | [1. Cara kerja](#1-apa-itu-dan-bagaimana-cara-kerjanya) · [2. Cara masuk sampah](#2-cara-memasukkan-sampah-organik) · [3. Hasil kompos](#3-ke-mana-hasil-komposnya-dan-jadi-apa) · [4. Visualisasi potongan](#4-visualisasi-potongan-melintang-dari-atas-ke-bawah) · [5. Lubang](#5-di-mana-saja-lubangnya-bolongnya) · [6. Koneksi](#6-apa-terhubung-ke-apa-dan-oleh-apa) · [7. Penjelasan POC](#7-mengapa-cairan-poc-masih-bertumpuk-di-ember-bawah-yang-kosong) |
+| [Terkait IoT Work System Planning](#terkait-iot-work-system-planning) | 2 sub-bab | [Reference Implementation] [Auto Sprinkler](#reference-implementation-bagaimana-dan-di-mana-sistem-penyiraman-otomatis-untuk-pertanian-auto-sprinkler-bekerja) · [Real Planning] [IoT untuk Komposting](#real-planning-perencanaan-sistem-iot-untuk-komposting-di-mana-bagaimana-dan-apakah-aman) |
+| [Terkait Proses Aerob dan Anaerob serta Ide Re-engineering](#terkait-proses-aerob-dan-anaerob-serta-ide-re-engineering) | 2 sub-bab | [Proses Teknis: Aerob dan Anaerob](#proses-teknis-aerob-dan-anaerob) · [Ide Re-engineering: Simplifikasi dengan Wadah Mini](#ide-re-engineering-simplifikasi-dengan-wadah-mini) |
 
----
----
 ---
 
 ## Pot Ember Vertikal Komposter

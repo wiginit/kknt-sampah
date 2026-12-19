@@ -10,6 +10,16 @@
 
 ## History
 
+### #38 · 2026-12-19 · tambah ToC clickable di mynotes.md + mynotes2.md (kolom isi jadi link sub-bab)
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 9,018 words (+127)
+- `projects/tuntas-sampah-main/notes/mynotes2.md` — 3,385 words (+52)
+
+_51,899 words total (+179)_
+
+---
+
 ### #37 · 2026-12-19 · refine wording mynotes2.md + fix unclickable .md references di 5 file
 
 **Files**
@@ -53,6 +63,11 @@ _51,617 words total (+547)_
 - Ubah referensi `.md` yang tidak terklik (format ``(`file.md`)``) menjadi link Markdown di: notes.md, kegiatan-docs/outline.md, log-docs/outline.md, log-docs/README.md, kegiatan-docs/README.md
 - Link mynotes2.md → mynotes.md diarahkan langsung ke sub-bagian "Perbedaan dekomposisi dan fermentasi POC" via anchor
 - Cek semua link Markdown: tidak ada link yang mengarah ke file tidak ada (broken target)
+
+### Tambah ToC clickable di mynotes.md dan mynotes2.md
+
+- **mynotes.md:** tambah tabel ToC di bawah blockquote pembuka (tanpa heading `## Konten`, langsung tabel). 6 link ke heading `##` utama + deskripsi isi. Kolom "Isi" tetap deskriptif (bukan link).
+- **mynotes2.md:** tambah tabel ToC serupa, plus ubah kolom "Isi" jadi clickable link ke setiap sub-bab (1–7 dari Pot Ember Vertikal, Auto Sprinkler, IoT untuk Komposting, Proses Aerob/Anaerob, Re-engineering). Hapus duplikat heading `## Pot Ember Vertikal Komposter` (sekarang hanya 1).
 
 **Files**
 - `projects/tuntas-sampah-main/notes/mynotes2.md` — 2,669 words (+160)

@@ -1,5 +1,20 @@
 # Yang Saya Pelajari
 
+> Dokumen ini merupakan catatan belajar pribadi. Lihat [mynotes2.md](mynotes2.md) untuk catatan teknis terkait sistem IoT dan pot ember vertikal.
+
+| Bagian | Isi |
+| :--- | :--- |
+| [Tentang EM4, dekomposisi, dan fermentasi POC](#tentang-em4-dekomposisi-dan-fermentasi-poc) | Perbedaan dekomposisi vs fermentasi POC, peran EM4 |
+| [Tentang air lindi (POC)](#tentang-air-lindi-poc) | Definisi, pH, ppm/TDS, standar Permentan |
+| [Tentang fotolisis air lindi](#tentang-fotolisis-air-lindi) | Proses penjemuran, dampak tanpa fotolisis |
+| [Referensi belajar (pH, ppm, dan penggunaan air lindi)](#referensi-belajar-ph-ppm-dan-penggunaan-air-lindi) | Daftar standar, jurnal, modul |
+| [Pertanyaan terbuka (dengan jawaban sementara)](#pertanyaan-terbuka-dengan-jawaban-sementara) | 4 pertanyaan + penjelasan AI |
+| [Hal yang perlu dicari tahu kembali](#hal-yang-perlu-dicari-tahu-kembali) | Molase, kapur dolomit, EM4, bahan coklat, air lindi, perbedaan metode, variasi ember tumpuk |
+| [Hal teori lebih lanjut (sains di balik proses)](#hal-teori-lebih-lanjut-sains-di-balik-proses) | Proses kimia fotolisis, kelembapan, aerob/anaerob, takaran, pH meter, maggot BSF vs belatung liar |
+| [Detail teknis metode dan material pengomposan](#detail-teknis-metode-dan-material-pengomposan) | Tabel metode, material, unsur penting |
+
+---
+
 ## Tentang EM4, dekomposisi, dan fermentasi POC
 
 - EM4 adalah bioaktivator (effective microorganism) yang kaya bakteri pengurai; sifatnya "kuat" sehingga membantu mempercepat pengolahan sampah organik.
