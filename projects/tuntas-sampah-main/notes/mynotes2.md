@@ -2,6 +2,8 @@
 
 > Dokumen ini merupakan bagian dari proyek **Sampah Tuntas**. Lihat [README.md](../README.md) untuk gambaran keseluruhan proyek.
 
+> this document is not related one another, it is related when i mention it. point is divided by 3x line of ---- /n 
+
 ## Pot Ember Vertikal Komposter
 
 ### 1. Apa itu dan Bagaimana Cara Kerjanya?
@@ -119,6 +121,8 @@ Bayangkan tanah di Ember 2 dan Ember 3 seperti spons basah, bukan tembok batu ba
 - **Ember 2 (Tengah):** Penuh tanah di sekitar pipa. Dasarnya berongga lubang-lubang drainase kecil.
 - **Ujung pipa PVC:** Berhenti tepat di dasar Ember 2, menumpu pada/menutupi saringan kawat agar sampah padat tidak jatuh ke luar.
 - **Ember 1 (Bawah):** Sepenuhnya kosong (tidak ada tanah di dalamnya)—hanya udara dan cairan (POC) yang menetes dari atas, siap dialirkan melalui keran.
+
+---
 
 ## Terkait IoT Work System Planning
 
@@ -259,4 +263,61 @@ Bagian ini adalah catatan exploratory tentang kemungkinan menambahkan sistem IoT
 - Sistem IoT atau teknologi otomatis adalah alat bantu tambahan, bukan pengganti perawatan kompos atau tanaman. Petani/pencampur kompos tetap perlu memeriksa kondisi, memantau kesehatan, dan melakukan pemeliharaan dasar.
 - Untuk lahan kecil atau proyek rumahan, sistem timer sederhana mungkin sudah cukup. IoT dan sensor lebih berguna jika area lebih luas atau butuh monitoring jarak jauh.
 - Jika akan menerapkan sistem IoT, mulai dari yang sederhana dan teruji dulu sebelum menambahkan kompleksitas (sensor, koneksi remote, aplikasi). Teknologi harus melayani kebutuhan, bukan sebaliknya.
+
+---
+
+## Terkait Proses Aerob dan Anaerob serta Ide Re-engineering
+
+### proses teknis
+detail terkait proses sebelumnya pernah dijelaskan pada mynotes.md bagian x (help me link it), 
+
+but in this section i want to tell more about this..
+
+i kinda see aerob is just memanfaatkan proses kompos dengan sirkulasi udara and temp of the media, so that is compost by ..... it? (search and tell me and check if that was right)
+
+and secondly i see that unaerob has 2 types, a) unaerob that memanfaatkkan "tanah" untuk proses kkomps sehingga cacing or idk organisme dari tanah tanah langsung raw? mengeloal kompos tsb, and b) there's just raw media unaerob i think this more on temp on closed space, so its really tergantungan dengan unsur2 yang di masukkan pada itu, sehingga mungkin em4+molasi or kompos starter as awalan yang membnatu pengomposan tsb, dan diproses ini juga harus ada pememrlihaan yang kkompleks, seperti buka dan aduk x hari and more (well i know any kompos begitu, so why the unaerob media this different?)
+
+(check if above info right or not, cmiw, but write a correct ansewr)
+
+### Ide Re-engineering: Simplifikasi dengan Wadah Mini
+
+**Mengapa menginginkan versi mini?**
+
+- Banyak warga memiliki ruang terbatas (hanya jendela, teras sempit, atau lantai kosong).
+- Personels bertanya: "Apakah harus pakai drum besar / bak bata?" — versi mini bisa jadi pintu masuk edukasi yang lebih rendah hambatannya.
+- Wadah plastik bekas (tupperware, tempat sampah kecil, container bekas) mudah didapat dan umumnya gratis.
+
+**Konsep wadah mini sederhana:**
+
+1. **Tupperware / container tertutup dengan lubang kecil:**
+   - Wadah plastik tertutup (misal 1–5 liter) bisa dijadikan komposter mini jika diberi lubang udara kecil di dinding dan tutup.
+   - Tidak harus dibolongi sepenuhnya — yang penting adalah sirkulasi udara minimal.
+   - Cocok untuk jumlah sampah sangat kecil (sisa sayur harian 1–2 keluarga kecil).
+2. **Versi "tupperware hiburan" — komposter dinding/di rak:**
+   - Wadah kecil digantung atau diletakkan di rak dinding, diisi BOLHG-BOLONG kecil untuk mikroba dan aerasi.
+   - Bisa jadi edisi edukasi visual: "Lihat sampah diubah jadi kompos dalam wadah kecil".
+3. **Wadah dalam staging / perbandingan:**
+   - Satu wadah mini sebagai contoh perbandingan: yang satu diberi aktivator EM4+molase, satu lagi tanpa.
+   - Tunjukkan proses dalam waktu singkat sebagai demonstrasi edukasi.
+
+**Pertanyaan desain: apakah harus dibolongi?**
+
+- Tidak selalu. Yang utama adalah:
+  - **Sirkulasi udara** (lubang kecil di dinding atau tutup).
+  - **Resapan cairan** (jika ingin POC, perlu penampung atau lubang dasar).
+  - **Perawatan** (container kecil lebih mudah dibuka dan diaduk, lebih sering butuh perhatian).
+- Wadah tanpa lubang sama sekali akan menjadi anaerob — bisa jadi bau dan lebih lambat, kecuali diinginkan untuk keperluan spesifik.
+
+**Minat warga dan faktor adopsi:**
+
+- Alat yang terlihat mudah dan murah lebih cepat diadopsi.
+- Versi mini bisa menjadi "jatuh cinta" pertama sebelum warga beralih ke metode lebih besar.
+- Risiko: container sangat kecil mudah kering atau terlalu basah karena kapasitas kecil — butuh perawatan lebih sering (cek kelembapan).
+
+**Catatan implementasi:**
+
+- Gunakan wadah yang bersih dan tidak berbahaya (bekas makanan sudah dicuci).
+- Hindari wadah yang dipanaskan berlebihan saat pembentukan lubang (plastik bisa meleleh/beracun).
+- Jelaskan ke warga bahwa ini adalah **pendekatan edukasi/eksperimen**, bukan pengganti metode utama.
+
 

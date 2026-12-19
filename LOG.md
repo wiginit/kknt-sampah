@@ -10,12 +10,28 @@
 
 ## History
 
+### #36 · 2026-12-19 · refine formatting + isi konten bagian proses aerob/anaerob dan re-engineering di mynotes2.md
+
+**Files**
+- `projects/tuntas-sampah-main/notes/mynotes2.md` — 3,216 words (+547)
+
+_51,617 words total (+547)_
+
+---
+
 ### #35 · 2026-12-19 · tambahkan tabel contoh IoT per metode di mynotes2.md
 
 ### mynotes2.md - Add IoT example table for each method
 
 - Tambahkan tabel contoh implementasi IoT per metode komposting di mynotes2.md (bata terawang, buis beton, kang empos, drum komposter, loseda, ember tumpuk)
 - Tabel menunjukkan apa yang bisa dimonitor, di mana sensor, dan catatan singkat per metode
+
+### mynotes2.md - Refine formatting + fill section 3 content
+
+- Perbaiki pemisah `---/---/---` jadi `---` saja
+- Isi ulang bagian "Proses Teknis: Aerob dan Anaerob" dengan penjelasan yang benar (bukan placeholder)
+- Isi ulang bagian "Ide Re-engineering: Simplifikasi dengan Wadah Mini" dengan konsep wadah plastik bekas sebagai komposter mini
+- Semua bahasa Indonesia, tidak ada English
 
 **Files**
 - `projects/tuntas-sampah-main/notes/mynotes2.md` — 2,669 words (+160)
