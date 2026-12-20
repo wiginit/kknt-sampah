@@ -1,4 +1,4 @@
-# Buku Pemahaman Praktik Pengomposan ([book-praktik.md](drafts/book-praktik.md))
+# Buku Pemahaman Praktik Pengomposan ([book-praktik.md](./book-praktik.md))
 
 **Status:** Draft *body copy* & kerangka struktur buku (`drafts/`)  
 **Target Pembaca:** Warga, pengurus RW, dan petugas lapangan  

@@ -1,4 +1,4 @@
-# Buku Panduan Praktis Metode Pengolahan Sampah Organik ([book-metode.md](drafts/book-metode.md))
+# Buku Panduan Praktis Metode Pengolahan Sampah Organik ([book-metode.md](./book-metode.md))
 
 **Status:** Draft *body copy* & kerangka struktur buku (`drafts/`)  
 **Target Pembaca:** Warga, pengurus RW, dan petugas lapangan  

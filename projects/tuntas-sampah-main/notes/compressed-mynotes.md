@@ -1,6 +1,6 @@
 # Compressed Notes — Yang Saya Pelajari (Detail)
 
-> Ringkasan padat (namun lebih detail) dari [mynotes.md](notes/mynotes.md). Detail penuh tetap ada di file asli.
+> Ringkasan padat (namun lebih detail) dari [mynotes.md](./mynotes.md). Detail penuh tetap ada di file asli.
 
 ## 1. TL;DR (inti)
 
@@ -277,4 +277,4 @@
 
 ---
 
-_Sumber: [mynotes.md](notes/mynotes.md) (catatan belajar pengelolaan sampah organik). File ini adalah kompresi detail; detail penuh tetap di file asli._
+_Sumber: [mynotes.md](./mynotes.md) (catatan belajar pengelolaan sampah organik). File ini adalah kompresi detail; detail penuh tetap di file asli._

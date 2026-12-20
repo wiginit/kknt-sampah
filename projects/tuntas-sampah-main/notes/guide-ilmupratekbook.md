@@ -1,7 +1,7 @@
-# Panduan Penyusunan Body Copy Buku Pemahaman Praktik ([guide-ilmupratekbook.md](notes/guide-ilmupratekbook.md))
+# Panduan Penyusunan Body Copy Buku Pemahaman Praktik ([guide-ilmupratekbook.md](./guide-ilmupratekbook.md))
 
-Dokumen ini adalah **panduan (meta-guide)** untuk menyusun [drafts/book-praktik.md](drafts/book-praktik.md).  
-**Sifat dokumen:** [book-praktik.md](drafts/book-praktik.md) **bukan buku jadi yang sudah di-layout penuh**, melainkan **naskah *body copy* dan kerangka struktur buku** yang menjadi bahan baku pengembangan buku aslinya (desain/layout).
+Dokumen ini adalah **panduan (meta-guide)** untuk menyusun [drafts/book-praktik.md](../drafts/book-praktik.md).  
+**Sifat dokumen:** [book-praktik.md](../drafts/book-praktik.md) **bukan buku jadi yang sudah di-layout penuh**, melainkan **naskah *body copy* dan kerangka struktur buku** yang menjadi bahan baku pengembangan buku aslinya (desain/layout).
 
 ---
 
@@ -22,7 +22,7 @@ Menyusun *body copy* dan struktur buku panduan **pemahaman praktk pengomposan** 
 ## 1. Alur Pembuatan
 
 1. Tentukan *scope* & *audience*.
-2. Pangkas & pilah data dari `notes/` (terutama [mynotes.md](notes/mynotes.md), [compressed-mynotes.md](notes/compressed-mynotes.md), [informasi-metode.md](notes/informasi-metode.md)).
+2. Pangkas & pilah data dari `notes/` (terutama [mynotes.md](./mynotes.md), [compressed-mynotes.md](./compressed-mynotes.md), [informasi-metode.md](./informasi-metode.md)).
 3. Susun struktur bab buku.
 4. Tulis *body copy* per topik.
 5. Tambah penanda slot foto & tabel ringkas.
@@ -37,12 +37,12 @@ Menyusun *body copy* dan struktur buku panduan **pemahaman praktk pengomposan** 
 
 - **Fokus:** *body copy* + struktur isi buku **pemahaman praktik pengomposan** (unsur, perawatan, proses dekomposisi vs fermentasi POC, pengelolaan lanjutan POC, atasi masalah, istilah ringkas).
 - **Audience:** warga, pengurus RW, petugas lapangan, mahasiswa KKN, serta tim desain/layout yang akan mengembangkan buku aslinya.
-- **Output:** [drafts/book-praktik.md](drafts/book-praktik.md) (draft naskah & struktur) → nanti `final/`.
+- **Output:** [drafts/book-praktik.md](../drafts/book-praktik.md) (draft naskah & struktur) → nanti `final/`.
 
 ### b) Kumpulkan & pangkas data referensi
 
-- Sumber utama: [notes/mynotes.md](notes/mynotes.md) dan [notes/compressed-mynotes.md](notes/compressed-mynotes.md) (pendalaman materi: unsur pengomposan, air lindi/POC, perbandingan metode, teori pendukung).
-- Sumber pendukung: [notes/informasi-metode.md](notes/informasi-metode.md) (detail metode) dan [notes/notes.md](notes/notes.md) (arah proyek & prioritas).
+- Sumber utama: [notes/mynotes.md](./mynotes.md) dan [notes/compressed-mynotes.md](./compressed-mynotes.md) (pendalaman materi: unsur pengomposan, air lindi/POC, perbandingan metode, teori pendukung).
+- Sumber pendukung: [notes/informasi-metode.md](./informasi-metode.md) (detail metode) dan [notes/notes.md](./notes.md) (arah proyek & prioritas).
 - Rangkum menjadi *body copy* inti per topik: aturan pakai, langkah praktis, catatan kunci, dan kendala lapangan.
 
 ### c) Susun struktur bagian buku (langsung ke pemahaman)
@@ -69,7 +69,7 @@ Template *body copy* tiap topik:
 
 ### e) Penanda visual & tabel
 
-- **Tanpa diagram Mermaid** di dalam [book-praktik.md](drafts/book-praktik.md).
+- **Tanpa diagram Mermaid** di dalam [book-praktik.md](../drafts/book-praktik.md).
 - **Tabel:** dipakai untuk ringkasan unsur, perbandingan Benar vs Salah, dan istilah ringkas.
 - **Slot foto:** `![Foto: ...](images/nama.png)` sebagai penanda aset visual yang disediakan pengguna. Jangan generate gambar otomatis.
 
@@ -99,4 +99,4 @@ Tujuan & Bahan → Aturan Pakai / Langkah Praktis → Catatan Kunci → Atasi Ma
 - Bahasa Indonesia sederhana; hindari jargon tanpa penjelasan.
 - Word count berbasis `projects/**/*.md`; jangan menambah filler.
 - Gambar/foto adalah dokumentasi pengguna (bukan generate).
-- **Draft book terkait:** [drafts/book-praktik.md](drafts/book-praktik.md) (nama dipilih untuk sejajar dengan [drafts/book-metode.md](drafts/book-metode.md)).
+- **Draft book terkait:** [drafts/book-praktik.md](../drafts/book-praktik.md) (nama dipilih untuk sejajar dengan [drafts/book-metode.md](../drafts/book-metode.md)).
