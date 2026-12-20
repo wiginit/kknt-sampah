@@ -10,6 +10,53 @@
 
 ## History
 
+### #40 · 2026-12-20 · fix generator ABOUT-PROJECTS: rewrite link relatif README ke path root
+
+Perbaiki generator indeks proyek agar link relatif di README tidak rusak saat masuk ke `ABOUT-PROJECTS.md`.
+
+- `lib/projects.js`: tambah `rewriteProjectLinks` yang menambahkan prefix `projects/<slug>/` pada link relatif di baris Status dan paragraf pertama What this is.
+- Link absolut, anchor `#`, dan link yang sudah diawali `projects/` tidak diubah.
+- Regenerate `ABOUT-PROJECTS.md` lewat `node bin/checkpoint.js about`; verifikasi semua link di file itu resolve (0 missing).
+
+**Files**
+- `projects/kegiatan-docs/drafts/main.md` — 77 words (0)
+- `projects/kegiatan-docs/notes/dk2-diskusiInternalAwal.md` — 1,814 words (0)
+- `projects/kegiatan-docs/notes/dk3-koordinasiAwal.md` — 2,676 words (0)
+- `projects/kegiatan-docs/notes/dk4-koordinasiKedua.md` — 2,253 words (0)
+- `projects/kegiatan-docs/notes/dk5-KumpulRW2.md` — 1,217 words (0)
+- `projects/kegiatan-docs/notes/k3-koordinasiAwal.md` — 4,641 words (0)
+- `projects/kegiatan-docs/notes/k4-koodinasiKedua.md` — 7,164 words (0)
+- `projects/kegiatan-docs/notes/k5-KumpulRW2.md` — 1,948 words (0)
+- `projects/kegiatan-docs/notes/notes.md` — 133 words (0)
+- `projects/kegiatan-docs/outline.md` — 101 words (0)
+- `projects/kegiatan-docs/README.md` — 127 words (0)
+- `projects/log-docs/drafts/main.md` — 5 words (0)
+- `projects/log-docs/notes/log-real.md` — 327 words (0)
+- `projects/log-docs/notes/log-template.md` — 71 words (0)
+- `projects/log-docs/notes/notes.md` — 24 words (0)
+- `projects/log-docs/outline.md` — 92 words (0)
+- `projects/log-docs/README.md` — 80 words (0)
+- `projects/tuntas-sampah-main/drafts/book-metode.md` — 3,983 words (0)
+- `projects/tuntas-sampah-main/drafts/book-praktik.md` — 1,519 words (0)
+- `projects/tuntas-sampah-main/drafts/guide-book.md` — 0 words (0)
+- `projects/tuntas-sampah-main/drafts/main.md` — 6 words (0)
+- `projects/tuntas-sampah-main/notes/compressed-mynotes.md` — 2,671 words (0)
+- `projects/tuntas-sampah-main/notes/guide-ilmupratekbook.md` — 706 words (0)
+- `projects/tuntas-sampah-main/notes/guide-metodebook.md` — 910 words (0)
+- `projects/tuntas-sampah-main/notes/informasi-metode.md` — 2,305 words (0)
+- `projects/tuntas-sampah-main/notes/mynotes.md` — 9,018 words (0)
+- `projects/tuntas-sampah-main/notes/mynotes2.md` — 3,385 words (0)
+- `projects/tuntas-sampah-main/notes/notes.md` — 1,261 words (0)
+- `projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md` — 0 words (0)
+- `projects/tuntas-sampah-main/notes/rangkuman-info.md` — 2,308 words (0)
+- `projects/tuntas-sampah-main/notes/reference.md` — 600 words (0)
+- `projects/tuntas-sampah-main/outline.md` — 325 words (0)
+- `projects/tuntas-sampah-main/README.md` — 152 words (0)
+
+_51,899 words total (0)_
+
+---
+
 ### #39 · 2026-12-20 · fix relative Markdown links di 6 file (notes + drafts)
 
 Perbaiki 22 link Markdown rusak di 6 file. Semua link ditulis relatif ke root proyek, bukan relatif ke file yang memuatnya.
