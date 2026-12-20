@@ -3,7 +3,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import * as ai from '../lib/ai.js';
 import * as git from '../lib/git.js';
 import * as log from '../lib/log.js';
 import * as projects from '../lib/projects.js';
@@ -16,7 +15,8 @@ import {
 
 const TOOL_ROOT = path.resolve(fileURLToPath(import.meta.url), '../..');
 const TEMPLATE_DIR = path.join(TOOL_ROOT, 'templates', 'project');
-const IGNORED_ENTRIES = ['.checkpoints/', '.ai/', 'exports/', 'node_modules/'];
+const IGNORED_ENTRIES = ['.checkpoints/', 'exports/', 'node_modules/'];
+const SNAPSHOTS_DIR = path.join('.checkpoints', 'snapshots');
 
 const HELP = [
   'write-in-git checkpoints',
@@ -32,16 +32,14 @@ const HELP = [
   '  npm run update                      check or apply WIG template updates',
   '  npm run about                       refresh ABOUT-PROJECTS.md project index',
   '  npm run export <slug> [-- --out f]  print projects/<slug>/final/ to PDF',
-  '',
-  'AI (optional, OpenAI-compatible endpoint):',
-  '  npm run ai:label                    suggest label + notes from the diff',
-  '  npm run ai:review <file>            editorial review into .ai/',
-  '  npm run ai:draft <slug> "<premise>" draft into .ai/',
+  '  npm run snapshot "<name>"           save a snapshot of current project Markdown',
+  '  npm run snapshot:list               list saved snapshots',
+  '  npm run snapshot:restore "<name>"   copy a snapshot back into projects/',
+  '  npm run snapshot:drop "<name>"      delete a saved snapshot',
   '',
   'The full CLI form works too: node bin/checkpoint.js <command> [args].',
   'Checkpoint ids are the numbers shown by "npm run list" (1, 2, 3, …).',
   'Describe what you are changing under "## Pending" in LOG.md before saving.',
-  'AI: set AI_API_KEY, optionally AI_BASE_URL and AI_MODEL (OPENAI_API_KEY works too).',
   'PDF: needs Chrome, Edge, or Chromium; set CHROME_PATH if it is not found.',
 ].join('\n');
 
@@ -80,11 +78,6 @@ function parseFlags(args, { values = [] } = {}) {
 
 function renderTemplate(text, vars) {
   return text.replace(/\{\{\s*(\w+)\s*\}\}/g, (_, key) => vars[key] ?? '');
-}
-
-function clip(text, max) {
-  const value = String(text ?? '');
-  return value.length <= max ? value : `${value.slice(0, max)}\n\n[truncated]`;
 }
 
 function ensureSetup(root) {
@@ -128,71 +121,6 @@ function repoRelativePath(root, target) {
     throw new Error(`Path is outside the repository: ${target}`);
   }
   return relative.split(path.sep).join('/');
-}
-
-function projectContext(root, relative) {
-  const parts = String(relative).split('/');
-  const slug = parts[0] === 'projects' && parts[1] ? parts[1] : 'repo';
-  const dir = path.join(root, 'projects', slug);
-
-  const read = (name) => {
-    const file = path.join(dir, name);
-    return fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
-  };
-
-  const brief = read('README.md');
-  const outline = read('outline.md');
-  const notes = read(path.join('notes', 'notes.md'));
-  const title = brief.match(/^#\s+(.+)$/m)?.[1]?.trim() || slug;
-
-  return {
-    slug,
-    title,
-    brief: clip(brief, 6000),
-    outline: clip(outline, 6000),
-    notes: clip(notes, 3000),
-  };
-}
-
-function printUsage(result) {
-  const usage = result.usage;
-  if (usage && (usage.prompt_tokens != null || usage.completion_tokens != null)) {
-    console.log(dim(`  ${num(usage.prompt_tokens ?? 0)} prompt + ${num(usage.completion_tokens ?? 0)} completion tokens · ${result.model}`));
-  } else {
-    console.log(dim(`  model: ${result.model}`));
-  }
-}
-
-function writeSuggestion(root, relative, heading, content, model) {
-  const target = path.join(root, ...relative.split('/'));
-  fs.mkdirSync(path.dirname(target), { recursive: true });
-  const stamp = new Date().toISOString().slice(0, 16).replace('T', ' ');
-  fs.writeFileSync(target, `# ${heading}\n\n_Generated ${stamp} · ${model}_\n\n${content.trim()}\n`);
-  return relative;
-}
-
-function parseLabelResponse(content) {
-  const match = content.match(/\{[\s\S]*\}/);
-  if (match) {
-    try {
-      const parsed = JSON.parse(match[0]);
-      if (parsed.label) {
-        return {
-          label: String(parsed.label).trim(),
-          notes: String(parsed.notes ?? '').trim(),
-        };
-      }
-    } catch {
-      // Fall through to the plain-text fallback below.
-    }
-  }
-
-  const lines = content.trim().split('\n').filter(Boolean);
-  const first = lines[0] ?? 'writing checkpoint';
-  return {
-    label: truncate(first.replace(/^label:\s*/i, '').trim(), 80) || 'writing checkpoint',
-    notes: lines.slice(1).join(' ').trim(),
-  };
 }
 
 function cmdNew(args) {
@@ -469,169 +397,117 @@ function cmdExport(args) {
   console.log(dim(`  ${result.title} · printed with ${path.basename(result.browser)}`));
 }
 
-async function cmdAiLabel(args) {
-  const { flags } = parseFlags(args, { values: ['model'] });
-  const root = git.root();
-  ensureSetup(root);
-
-  const status = git.execGit(['status', '--short'], { cwd: root, allowFail: true }) ?? '';
-  const diff = git.execGit(['diff', 'HEAD'], { cwd: root, allowFail: true })
-    || git.execGit(['diff'], { cwd: root, allowFail: true })
-    || '';
-  const pending = log.readPending(root);
-
-  if (!status.trim() && !diff.trim() && !pending) {
-    throw new Error('Nothing to summarize — no changes and no Pending notes.');
-  }
-
-  const entries = store.load(root);
-  const recent = entries.slice(-5).map((entry) => `- ${entry.label}`).join('\n') || '(none)';
-
-  const result = await ai.chat([
-    {
-      role: 'system',
-      content: 'You write checkpoint labels for a Markdown writing repository. Given the current diff and pending notes, summarize the writing change. Return ONLY compact JSON: {"label": "...", "notes": "..."}. label: at most 60 characters, specific, no trailing period. notes: 1-3 sentences describing what changed and why, for the checkpoint log.',
-    },
-    {
-      role: 'user',
-      content: [
-        `Recent checkpoints:\n${recent}`,
-        `Pending notes:\n${pending || '(none)'}`,
-        `Git status:\n${clip(status, 3000) || '(clean)'}`,
-        `Diff (truncated):\n${clip(diff, 12000) || '(no tracked diff)'}`,
-      ].join('\n\n'),
-    },
-  ], { model: flags.model, temperature: 0.2, maxTokens: 500 });
-
-  const suggestion = parseLabelResponse(result.content);
-  const body = [
-    `**Label:** ${suggestion.label}`,
-    '',
-    '## Pending notes',
-    '',
-    suggestion.notes || '_No notes suggested._',
-  ].join('\n');
-
-  writeSuggestion(root, '.ai/label.md', 'Suggested checkpoint label', body, result.model);
-
-  console.log(`${bold('Suggested label:')} ${suggestion.label}`);
-  if (suggestion.notes) console.log(`${bold('Notes:')} ${suggestion.notes}`);
-  console.log(dim('Saved to .ai/label.md — copy the notes into "## Pending" in LOG.md, then save.'));
-  printUsage(result);
+function snapshotFolder(root, slug) {
+  return path.join(root, SNAPSHOTS_DIR, slug);
 }
 
-async function cmdAiReview(args) {
-  const { positional, flags } = parseFlags(args, { values: ['model'] });
-  const target = positional[0];
-  if (!target) throw new Error('Usage: checkpoint ai review <file>');
-
-  const root = git.root();
-  ensureSetup(root);
-  const relative = repoRelativePath(root, target);
-  const absolute = path.join(root, ...relative.split('/'));
-  if (!fs.existsSync(absolute)) throw new Error(`File not found: ${relative}`);
-  if (!projects.MD.test(relative)) throw new Error('ai review expects a Markdown file.');
-
-  const context = projectContext(root, relative);
-  const prose = clip(fs.readFileSync(absolute, 'utf8'), 16000);
-
-  const result = await ai.chat([
-    {
-      role: 'system',
-      content: 'You are an experienced, constructively critical editor. Return Markdown only. Be specific and quote short phrases. Do not rewrite the whole piece and do not add commentary about being an AI.',
-    },
-    {
-      role: 'user',
-      content: [
-        `Project: ${context.title}`,
-        `Brief:\n${context.brief || '(none)'}`,
-        `Outline:\n${context.outline || '(none)'}`,
-        `Draft (${relative}):\n\n${prose}`,
-        'Write a review with these sections: What works, Structure and pacing, Line-level notes, Next actions.',
-      ].join('\n\n'),
-    },
-  ], { model: flags.model, temperature: 0.3, maxTokens: 2000 });
-
-  const name = path.basename(relative, path.extname(relative));
-  const relativeOut = `.ai/review/${context.slug}-${name}.md`;
-  writeSuggestion(root, relativeOut, `Review — ${relative}`, result.content, result.model);
-
-  console.log(`${green('✓')} Review written to ${relativeOut}`);
-  console.log(dim('  Suggestions only — edit the draft yourself, then save a checkpoint.'));
-  printUsage(result);
+function snapshotStamp(date) {
+  const pad = (value) => String(value).padStart(2, '0');
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`;
 }
 
-async function cmdAiDraft(args) {
-  const { positional, flags } = parseFlags(args, { values: ['model', 'words'] });
-  const slugArg = positional.shift();
-  const premise = positional.join(' ').trim();
-  if (!slugArg || !premise) throw new Error('Usage: checkpoint ai draft <slug> "<premise>" [--words 800]');
-
-  const root = git.root();
-  ensureSetup(root);
-  const slug = slugify(slugArg);
-  if (!fs.existsSync(path.join(root, 'projects', slug))) {
-    throw new Error(`projects/${slug} not found. Create it with "checkpoint new".`);
-  }
-
-  const words = Number(flags.words ?? 800);
-  if (!Number.isFinite(words) || words < 100 || words > 5000) {
-    throw new Error('--words must be between 100 and 5000.');
-  }
-
-  const context = projectContext(root, `projects/${slug}/README.md`);
-  const result = await ai.chat([
-    {
-      role: 'system',
-      content: 'You are a careful writer. Produce clean Markdown prose. No preamble, no meta commentary, no "As an AI". Follow the project brief and outline.',
-    },
-    {
-      role: 'user',
-      content: [
-        `Project: ${context.title}`,
-        `Brief:\n${context.brief || '(none)'}`,
-        `Outline:\n${context.outline || '(none)'}`,
-        context.notes ? `Working notes:\n${context.notes}` : '',
-        `Write roughly ${words} words on this premise: ${premise}`,
-      ].filter(Boolean).join('\n\n'),
-    },
-  ], {
-    model: flags.model,
-    temperature: 0.7,
-    maxTokens: Math.min(4000, Math.max(400, Math.round(words * 1.8))),
-  });
-
-  const relativeOut = `.ai/draft/${slug}.md`;
-  writeSuggestion(root, relativeOut, `Draft — ${context.title}`, result.content, result.model);
-
-  console.log(`${green('✓')} Draft written to ${relativeOut} (${num(projects.countWords(result.content))} words)`);
-  console.log(dim('  Read and edit it, then copy into drafts/ and save a checkpoint. Nothing was applied automatically.'));
-  printUsage(result);
+function listSnapshots(root) {
+  const base = path.join(root, SNAPSHOTS_DIR);
+  if (!fs.existsSync(base)) return [];
+  return fs.readdirSync(base, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && !entry.name.startsWith('.'))
+    .map((entry) => {
+      const dir = path.join(base, entry.name);
+      const files = projects.walkMarkdown(dir);
+      const stat = fs.statSync(dir);
+      return { name: entry.name, files: files.length, date: snapshotStamp(stat.mtime) };
+    })
+    .sort((a, b) => a.name.localeCompare(b.name));
 }
 
-async function cmdAi(args) {
+function snapshotSave(args) {
+  const name = args.join(' ').trim();
+  if (!name) throw new Error('Usage: checkpoint snapshot "<name>"');
+  const root = git.root();
+  const slug = slugify(name);
+  const outDir = snapshotFolder(root, slug);
+  if (fs.existsSync(outDir)) {
+    throw new Error(`Snapshot "${slug}" already exists. Drop it first or pick another name.`);
+  }
+
+  const files = projects.walkMarkdown(path.join(root, 'projects'));
+  if (!files.length) {
+    console.log(yellow('Nothing to snapshot — no Markdown files under projects/.'));
+    return;
+  }
+
+  for (const absolute of files) {
+    const target = path.join(outDir, path.relative(root, absolute));
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.copyFileSync(absolute, target);
+  }
+
+  console.log(`${green('✓')} Saved snapshot "${slug}" to .checkpoints/snapshots/${slug}/ (${files.length} file${files.length === 1 ? '' : 's'}).`);
+  console.log(dim(`  Your working files are unchanged. Restore with: npm run snapshot:restore "${slug}"`));
+}
+
+function snapshotList() {
+  const root = git.root();
+  const snapshots = listSnapshots(root);
+  if (!snapshots.length) {
+    console.log(yellow('No snapshots yet.'));
+    return;
+  }
+  const rows = snapshots.map((snapshot) => [snapshot.name, snapshot.date, String(snapshot.files)]);
+  console.log(table(['Snapshot', 'Saved', 'Files'], rows));
+}
+
+function snapshotRestore(args) {
+  const name = args.join(' ').trim();
+  if (!name) throw new Error('Usage: checkpoint snapshot restore "<name>"');
+  const root = git.root();
+  const slug = slugify(name);
+  const dir = snapshotFolder(root, slug);
+  if (!fs.existsSync(dir)) {
+    const available = listSnapshots(root).map((snapshot) => snapshot.name);
+    throw new Error(`Snapshot "${slug}" not found.${available.length ? ` Available: ${available.join(', ')}` : ' No snapshots yet.'}`);
+  }
+
+  const files = projects.walkMarkdown(dir);
+  if (!files.length) throw new Error(`Snapshot "${slug}" has no Markdown files.`);
+  for (const absolute of files) {
+    const target = path.join(root, path.relative(dir, absolute));
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.copyFileSync(absolute, target);
+  }
+
+  console.log(`${green('✓')} Restored snapshot "${slug}" — ${files.length} file${files.length === 1 ? '' : 's'} copied into projects/.`);
+  console.log(dim('  Review it, then save a new checkpoint if you want to keep it.'));
+}
+
+function snapshotDrop(args) {
+  const name = args.join(' ').trim();
+  if (!name) throw new Error('Usage: checkpoint snapshot drop "<name>"');
+  const root = git.root();
+  const slug = slugify(name);
+  const dir = snapshotFolder(root, slug);
+  if (!fs.existsSync(dir)) {
+    const available = listSnapshots(root).map((snapshot) => snapshot.name);
+    throw new Error(`Snapshot "${slug}" not found.${available.length ? ` Available: ${available.join(', ')}` : ' No snapshots yet.'}`);
+  }
+  fs.rmSync(dir, { recursive: true, force: true });
+  console.log(`${green('✓')} Dropped snapshot "${slug}".`);
+}
+
+function cmdSnapshot(args) {
   const [subcommand, ...rest] = args;
-  switch (subcommand) {
-    case 'label':
-      await cmdAiLabel(rest);
-      break;
-    case 'review':
-      await cmdAiReview(rest);
-      break;
-    case 'draft':
-      await cmdAiDraft(rest);
-      break;
-    case undefined:
-    case '--help':
-    case '-h':
-      console.log(HELP);
-      break;
-    default:
-      throw new Error(`Unknown ai command: ${subcommand}`);
+  if (subcommand === 'list') {
+    snapshotList();
+  } else if (subcommand === 'restore') {
+    snapshotRestore(rest);
+  } else if (subcommand === 'drop') {
+    snapshotDrop(rest);
+  } else {
+    snapshotSave(args);
   }
 }
 
-async function main() {
+function main() {
   const [command, ...args] = process.argv.slice(2);
 
   try {
@@ -669,8 +545,8 @@ async function main() {
       case 'export':
         cmdExport(args);
         break;
-      case 'ai':
-        await cmdAi(args);
+      case 'snapshot':
+        cmdSnapshot(args);
         break;
       case undefined:
       case 'help':
@@ -689,4 +565,4 @@ async function main() {
   }
 }
 
-await main();
+main();

@@ -2,8 +2,7 @@
 
 A writing repo where every commit is a readable checkpoint. Plain Markdown and
 plain git — plus a tiny zero-dependency CLI that adds labels, intent notes,
-word counts, safe snapshots of old drafts, optional AI assistance, and PDF
-export for finished work.
+word counts, safe snapshots of old drafts, and PDF export for finished work.
 
 No database, no server, no lock-in: `checkpoints.json`, `LOG.md`,
 `CHECKPOINTS.md`, and `ABOUT-PROJECTS.md` are the only extra files, and they
@@ -19,7 +18,8 @@ your checkpoint history starts empty.
 
 > **Developing this template?** Use ordinary commit messages for code and docs —
 > `feat(...)`, `fix(...)`, `refactor(...)`, `docs(...)` — not `checkpoint: [n]`.
-> Checkpoint messages are for writing history.
+> Checkpoint messages are for writing history. When you change the CLI, templates,
+> or docs, bump `version` in `package.json` in the same change.
 
 **Recommended: download it.** On GitHub, choose *Code → Download ZIP*, extract
 the folder, and write there. You get all the files with no template history or
@@ -78,7 +78,6 @@ to `npm run save "..."`. Arguments pass straight through; put `--` before any
 npm run save "rough first section"
 npm run list my-essay
 npm run export my-essay -- --out dist/my-essay.pdf
-npm run ai:draft my-essay "A short essay about rivers" -- --words 600
 ```
 
 The same commands work directly as `node bin/checkpoint.js <command>`.
@@ -86,20 +85,20 @@ The same commands work directly as `node bin/checkpoint.js <command>`.
 | npm script | What it does |
 | --- | --- |
 | `npm run help` | Print the CLI usage summary. |
-| `npm run new <slug> ["Title"]` | Scaffold `projects/<slug>/` from `templates/project/`. |
 | `npm run save "<label>"` | Commit a checkpoint; uses notes from `LOG.md`. |
+| `npm run new <slug> ["Title"]` | Scaffold `projects/<slug>/` from `templates/project/`. |
 | `npm run list [slug]` | Table of checkpoints, optionally filtered to one project. |
 | `npm run show <id>` | Export that checkpoint's markdown to `.checkpoints/<id>/` without touching your working tree. |
 | `npm run diff <id>` | Word-count changes plus the git text diff since a checkpoint. |
 | `npm run restore <id> <file>` | Copy one file from a checkpoint back into your working tree. |
 | `npm run stats` | Word-count progress across all checkpoints. |
 | `npm run about` | Refresh the project index in `ABOUT-PROJECTS.md`. |
-| `npm run update` | Check or apply updates from the WIG template remote. |
+| `npm run update` | Check or apply updates from the WIG template repo (`wiginit/wig`). |
 | `npm run export <slug> [-- --out <file>]` | Print every file in `projects/<slug>/final/` to a PDF. |
-| `npm run ai` | List the AI subcommands. |
-| `npm run ai:label` | Suggest a checkpoint label and Pending notes from the current diff. |
-| `npm run ai:review <file>` | Write an editorial review to `.ai/review/`. |
-| `npm run ai:draft <slug> "<premise>" [-- --words N]` | Write a draft to `.ai/draft/`. |
+| `npm run snapshot "<name>"` | Save a local snapshot of current project Markdown to `.checkpoints/snapshots/<name>/`. |
+| `npm run snapshot:list` | List saved snapshots. |
+| `npm run snapshot:restore "<name>"` | Copy a saved snapshot back into `projects/`. |
+| `npm run snapshot:drop "<name>"` | Delete a saved snapshot. |
 
 `npm run checkpoint ...` is a general passthrough to the CLI if you need a
 subcommand that has no npm script of its own.
@@ -114,6 +113,25 @@ Checkpoint ids are the `#1`, `#2`, … numbers shown by `npm run list` and
 - `restore` overwrites a single working-tree file. Git still holds the
   overwritten version until your next commit, but `show` is safer for browsing.
 
+## Snapshots (saved copies before a checkpoint)
+
+A snapshot is a named local copy of your current `projects/**/*.md` files,
+saved under `.checkpoints/snapshots/<name>/` (gitignored). It is not a commit
+and it does not change your working files. Names are slugified:
+`"Before Rewrite"` becomes `before-rewrite`.
+
+```bash
+npm run snapshot "before big change"          # save a copy of current project Markdown
+npm run snapshot:list                         # list saved snapshots
+npm run snapshot:restore "before big change"  # copy it back into projects/
+npm run snapshot:drop "before big change"     # delete the copy
+```
+
+- `snapshot` refuses a name that already exists.
+- `snapshot:restore` overwrites the files in the snapshot. It does not delete
+  files you added after the snapshot.
+- Snapshots live in `.checkpoints/`, which is gitignored, so they are local only.
+
 ## Layout
 
 ```text
@@ -124,16 +142,38 @@ projects/<slug>/
   notes/         # research, fragments
   final/         # polished output (source for PDF export)
 templates/       # scaffold files used by `new`
-lib/             # CLI helpers, Markdown renderer, PDF and AI clients
+lib/             # CLI helpers, Markdown renderer, and PDF client
 bin/checkpoint.js
 package.json     # npm scripts for every command
 checkpoints.json # append-only checkpoint record
 CHECKPOINTS.md   # generated timeline (nice on GitHub)
 LOG.md           # Pending: next change · History: what each checkpoint changed
 ABOUT-PROJECTS.md # project index and cross-project guide
-.ai/             # AI suggestions (gitignored)
+.checkpoints/    # show and snapshot copies (gitignored)
 exports/         # generated PDFs (gitignored)
 ```
+
+## Updating the template
+
+`npm run update` compares your repo with the WIG template repository
+(`https://github.com/wiginit/wig.git`) by default. Your `origin` remote is
+not used, so a writer's own writing repo is never treated as the template.
+
+```bash
+npm run update                          # check what would change
+npm run update -- --apply               # apply the update
+npm run update -- --apply --no-backup   # skip the backup branch
+npm run update -- --remote <url>        # check another template instead
+```
+
+- It only updates system files: `bin/`, `lib/`, `templates/`, `README.md`,
+  `AGENTS.md`, `.gitignore`, `.gitattributes`, and merges `package.json`.
+- It never touches `projects/`, `LOG.md`, `checkpoints.json`, or
+  `CHECKPOINTS.md`.
+- `--apply` needs a clean working tree, makes a `wig-backup-<timestamp>`
+  branch, and leaves the changes staged for you to review and commit.
+- It treats the remote as up to date when the remote `package.json` version
+  is less than or equal to your local version.
 
 ## PDF export
 
@@ -151,34 +191,6 @@ npm run export my-essay
 npm run export my-essay -- --out dist/my-essay.pdf
 ```
 
-## AI assistance (optional)
-
-The `ai` commands talk to any OpenAI-compatible chat endpoint, using the
-built-in `fetch` — still zero npm dependencies. Configure with environment
-variables:
-
-| Variable | Default | Purpose |
-| --- | --- | --- |
-| `AI_API_KEY` | — | Required. `OPENAI_API_KEY` is also accepted. |
-| `AI_BASE_URL` | `https://api.openai.com/v1` | Endpoint root (any compatible provider). |
-| `AI_MODEL` | `gpt-4o-mini` | Default model; override per command with `--model`. |
-
-```bash
-npm run ai:review projects/my-essay/drafts/main.md
-npm run ai:draft my-essay "A short essay about rivers" -- --words 600
-npm run ai:label
-```
-
-**Safety model:** AI output is written only under `.ai/` (gitignored) and is
-never applied automatically. Read it, edit it, copy what you want into
-`drafts/`, then save a checkpoint. Because `.ai/` lives outside `projects/`, AI
-text never inflates your word counts or shows up in diffs until you choose to
-use it.
-
-`npm run ai:label` reads the current diff plus Pending notes and writes a
-suggested label and notes to `.ai/label.md`; copy them into `LOG.md` before
-saving.
-
 ## Word counts
 
 Word counts are approximate: fenced code blocks and inline code are ignored,
@@ -193,4 +205,4 @@ progress, not to be exact.
 - The CLI has no dependencies and works anywhere `git` and Node 18+ are
   available.
 - PDF export is the only feature that needs an external program (a Chromium
-  browser); the AI commands need an API key and network access.
+  browser).
