@@ -15,8 +15,7 @@ Dokumen ini merangkum hasil pertemuan lapangan pada **Selasa, 15 Desember 2026 (
 ## 1. Arahan Kelurahan, Status RW KBS, & Pendataan Perlinsos
 
 - **Revisi Kepengurusan RW KBS:** RW 02 masih berstatus RW KBS (Kawasan Bebas Sampah), namun perlu dilakukan penyesuaian/revisi struktur kepengurusan RW KBS mengikuti kepengurusan RW yang baru (Ketua RW 02: Pak Afian).
-- **Fokus Pertemuan & Kolaborasi Mahasiswa:** Menitikberatkan pada teknik pengolahan sampah organik dan anorganik yang tepat agar menghasilkan nilai tambah dan nilai jual, sekaligus membuka kolaborasi antara pengurus wilayah dengan mahasiswa Akademi Digital Bandung.
-- **Pendataan Perlinsos (Perlindungan Sosial):** Di RW 02, persiapan pendataan sudah siap per RT dan tinggal menunggu surat tugas untuk kunjungan *door-to-door*. Mengingat keterbatasan waktu, peserta/warga yang hadir di lokasi langsung didata Perlinsosnya pada kesempatan tersebut.
+- **Fokus Pertemuan & Kolaborasi Mahasiswa:** Menitikberatkan pada teknik pengolahan sampah organik dan anorganik yang tepat, sekaligus membuka kolaborasi antara pengurus wilayah dengan mahasiswa Akademi Digital Bandung.
 
 ---
 
@@ -71,11 +70,10 @@ Di RW 02 ketiganya sudah berjalan dan tinggal memperkuat sinergi suplai hasil pa
 
 ---
 
-## 4. Sesi Praktik & Evaluasi Kegagalan Kompos bersama Mahasiswa
+## 4. Sesi Praktik & Evaluasi Kegagalan Kompos
 
 - **Evaluasi Kasus Kompos Gagal:** Ditemukan kasus drum komposter yang memicu protes warga karena bau menyengat hingga ke seberang jalan. Penyebabnya adalah sampah basah (sayuran/sisa makanan) dimasukkan terus-menerus tanpa lapisan **unsur coklat/karbon** (daun kering) dan tanpa **aktivator**, sehingga sampah membusuk dan berbau, bukan terkompos.
   - *Perbaikan teknis:* Susun lapisan unsur karbon (coklat) dan unsur nitrogen (hijau/basah) secara seimbang, disertai penyemprotan aktivator (EM4 + molase).
-- **Demonstrasi Rantai Maggot (Hulu–Hilir):** Pak Aang memperlihatkan langsung bentuk fisik **aktivator**, **telur maggot**, hingga ***dry maggot*** (maggot kering) yang siap dipasarkan agar warga dan mahasiswa memahami alur produksi hingga nilai ekonominya.
 
 ---
 
@@ -87,3 +85,33 @@ Di RW 02 ketiganya sudah berjalan dan tinggal memperkuat sinergi suplai hasil pa
   - Jadwal sosialisasi keliling ke RW non-KBS akan dikoordinasikan bersama pihak kelurahan (didampingi **Pak Feri** dari Ekbang).
   - Tantangan utama di lapangan (misalnya di **RW 05**) adalah rendahnya kesadaran sebagian warga yang masih beranggapan *"sudah membayar iuran sampah sehingga tidak perlu memilah lagi"*, akibatnya sampah tetap tercampur dan langsung dibuang ke TPS.
 - **Aksi Lanjutan Terdekat:** Pertemuan ditutup dengan koordinasi nomor kontak **Ketua RW 03 (Pak Ateng)** untuk menjadwalkan edukasi lapangan dari tahap pemilahan hingga pembuatan kompos atau budidaya maggot sesuai kebutuhan wilayahnya.
+
+---
+
+## 6. Rencana Kegiatan KKNT Sampah Tuntas Mahasiswa
+
+### 6.1 Tujuan Kegiatan
+
+- Mengedukasi warga (prioritas RW yang belum berstatus RW KBS: RW 01, RW 03, RW 04, RW 05, RW 06, RW 09) tentang **pemilahan dari sumber**, **pengolahan sampah organik** (kompos dan/atau budidaya maggot), serta **pemanfaatan hasil** (kompos untuk media tanam, POC untuk tanaman).
+- Mendampingi warga dan petugas (Gober, Gaslah) dalam **membuat dan mengelola media kompos mandiri** sesuai ketersediaan sarana wilayah: bata terawang/rumah daun, komposter buis beton/*compost pit*, drum komposter, loseda, dan ember tumpuk.
+
+### 6.2 Media Edukasi yang Dibagikan
+
+- **Flyer ringkas (1 lembar)** untuk sosialisasi cepat: langkah pemilahan (organik/anorganik/residu), do & don't pengisian komposter, serta kontak pendamping. Flyer disusun dari ringkasan materi proyek `tuntas-sampah-main`.
+- **Buku saku (*pocket book*)** sebagai panduan lapangan yang dapat dibawa petugas/warga: disusun dari `projects/tuntas-sampah-main/drafts/book-metode.md` (panduan metode: Bata Terawang, Komposter Buis Beton/*Compost Pit*, Drum Komposter, Loseda, Ember Tumpuk) dan `projects/tuntas-sampah-main/drafts/book-praktik.md` (pemahaman praktik: 4 unsur, perawatan, dekomposisi vs fermentasi POC, pengelolaan air lindi, *troubleshooting*).
+- **Format:** PDF/digital (dicetak sesuai kebutuhan) dengan slot foto dokumentasi lapangan; bahasa sederhana, langsung ke aksi (baca → paham → praktik), tanpa istilah internal program.
+- **Pembagian:** flyer dibagikan saat sosialisasi awal (per rumah/RT); buku saku diberikan ke pengurus RW, petugas Gober/Gaslah, dan warga yang berkomitmen mengelola komposter sendiri; versi digital disebar via grup WhatsApp RW.
+
+### 6.3 Peran & Pembagian Tugas Mahasiswa
+
+- **Koordinator lapangan:** jadwal, izin, dan dokumentasi kegiatan.
+- **Fasilitator edukasi:** menyampaikan materi dan demo pembuatan media kompos.
+- **Pendamping teknis:** membantu warga membuat/mengelola komposter, mencatat kendala lapangan.
+- **Dokumentasi & evaluasi:** foto/video, catatan temuan, dan perbaikan materi/flyer.
+
+### 6.4 Catatan & Keterbatasan
+
+- Materi buku masih draft; finalisasi dan keputusan cetak/digital oleh pengguna.
+- Kebutuhan foto dokumentasi lapangan disediakan oleh tim/mahasiswa (bukan generate).
+- Edukasi disesuaikan kebutuhan wilayah (kompos, maggot, atau kombinasi).
+

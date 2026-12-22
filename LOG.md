@@ -10,6 +10,17 @@
 
 ## History
 
+### #41 · 2026-12-22 · refine dk5-KumpulRW2: drop Perlinsos/maggot demo lines, add section 6 plan
+
+Refine `dk5-KumpulRW2.md`: hapus baris Perlinsos dan demonstrasi maggot, sederhanakan fokus pertemuan dan judul sesi praktik, serta tambahkan bagian 6 (Rencana Kegiatan KKNT Sampah Tuntas Mahasiswa) dengan tujuan, media edukasi (flyer + buku saku dari `tuntas-sampah-main`), peran mahasiswa, dan catatan/keterbatasan.
+
+**Files**
+- `projects/kegiatan-docs/notes/dk5-KumpulRW2.md` — 1,436 words (+219)
+
+_52,118 words total (+219)_
+
+---
+
 ### #40 · 2026-12-20 · fix generator ABOUT-PROJECTS: rewrite link relatif README ke path root
 
 Perbaiki generator indeks proyek agar link relatif di README tidak rusak saat masuk ke `ABOUT-PROJECTS.md`.

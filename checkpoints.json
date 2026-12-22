@@ -4003,6 +4003,148 @@
           "delta": 0
         }
       }
+    },
+    {
+      "id": 41,
+      "date": "2026-12-22",
+      "label": "refine dk5-KumpulRW2: drop Perlinsos/maggot demo lines, add section 6 plan",
+      "notes": "Refine `dk5-KumpulRW2.md`: hapus baris Perlinsos dan demonstrasi maggot, sederhanakan fokus pertemuan dan judul sesi praktik, serta tambahkan bagian 6 (Rencana Kegiatan KKNT Sampah Tuntas Mahasiswa) dengan tujuan, media edukasi (flyer + buku saku dari `tuntas-sampah-main`), peran mahasiswa, dan catatan/keterbatasan.",
+      "totalWords": 52118,
+      "wordDelta": 219,
+      "files": {
+        "projects/kegiatan-docs/drafts/main.md": {
+          "words": 77,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk2-diskusiInternalAwal.md": {
+          "words": 1814,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk3-koordinasiAwal.md": {
+          "words": 2676,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk4-koordinasiKedua.md": {
+          "words": 2253,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/dk5-KumpulRW2.md": {
+          "words": 1436,
+          "delta": 219
+        },
+        "projects/kegiatan-docs/notes/k3-koordinasiAwal.md": {
+          "words": 4641,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/k4-koodinasiKedua.md": {
+          "words": 7164,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/k5-KumpulRW2.md": {
+          "words": 1948,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/notes/notes.md": {
+          "words": 133,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/outline.md": {
+          "words": 101,
+          "delta": 0
+        },
+        "projects/kegiatan-docs/README.md": {
+          "words": 127,
+          "delta": 0
+        },
+        "projects/log-docs/drafts/main.md": {
+          "words": 5,
+          "delta": 0
+        },
+        "projects/log-docs/notes/log-real.md": {
+          "words": 327,
+          "delta": 0
+        },
+        "projects/log-docs/notes/log-template.md": {
+          "words": 71,
+          "delta": 0
+        },
+        "projects/log-docs/notes/notes.md": {
+          "words": 24,
+          "delta": 0
+        },
+        "projects/log-docs/outline.md": {
+          "words": 92,
+          "delta": 0
+        },
+        "projects/log-docs/README.md": {
+          "words": 80,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/book-metode.md": {
+          "words": 3983,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/book-praktik.md": {
+          "words": 1519,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/guide-book.md": {
+          "words": 0,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/drafts/main.md": {
+          "words": 6,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/compressed-mynotes.md": {
+          "words": 2671,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/guide-ilmupratekbook.md": {
+          "words": 706,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/guide-metodebook.md": {
+          "words": 910,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/informasi-metode.md": {
+          "words": 2305,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/mynotes.md": {
+          "words": 9018,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/mynotes2.md": {
+          "words": 3385,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/notes.md": {
+          "words": 1261,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/Rangkuman Analisis dan Peluang Inovasi KKN Cipamokolan.md": {
+          "words": 0,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/rangkuman-info.md": {
+          "words": 2308,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/notes/reference.md": {
+          "words": 600,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/outline.md": {
+          "words": 325,
+          "delta": 0
+        },
+        "projects/tuntas-sampah-main/README.md": {
+          "words": 152,
+          "delta": 0
+        }
+      }
     }
   ]
 }
